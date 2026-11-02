@@ -20,7 +20,7 @@
       ],
       "createdAt": "2026-10-23T12:42:15.912Z",
       "updatedAt": "2026-10-23T12:42:15.912Z",
-      "lastAccessedAt": "2026-10-23T15:06:30.405Z",
+      "lastAccessedAt": "2026-10-24T16:03:45.941Z",
       "revision": 1,
       "contentHash": "da6ac9a17c79986a6353a355f257579c3f12299aa09913a896202f00d99d3d0f",
       "sizeBytes": 4444,
@@ -47,7 +47,7 @@
       ],
       "createdAt": "2026-10-23T14:14:08.738Z",
       "updatedAt": "2026-10-23T14:14:08.738Z",
-      "lastAccessedAt": "2026-10-24T07:41:32.309Z",
+      "lastAccessedAt": "2026-10-24T16:03:45.941Z",
       "revision": 1,
       "contentHash": "ebfb574b42106f3f4c984f83dbd5f685d63b4fdad6e219c9763e72d136e3ed73",
       "sizeBytes": 5613,
@@ -68,7 +68,7 @@
       ],
       "createdAt": "2026-10-23T15:06:37.574Z",
       "updatedAt": "2026-10-23T15:06:37.574Z",
-      "lastAccessedAt": "2026-10-24T08:03:31.381Z",
+      "lastAccessedAt": "2026-11-01T15:34:09.422Z",
       "revision": 1,
       "contentHash": "bb2638518913f242969827495d249dd7a28e765ea87f732a3d60607473dd4f70",
       "sizeBytes": 4394,
@@ -87,7 +87,7 @@
       ],
       "createdAt": "2026-10-23T15:55:23.845Z",
       "updatedAt": "2026-10-23T15:55:23.845Z",
-      "lastAccessedAt": "2026-10-24T08:03:31.381Z",
+      "lastAccessedAt": "2026-10-24T11:10:28.341Z",
       "revision": 1,
       "contentHash": "03e965b452365e823c79221ede492210b89586d705a8cddd0c65c2080494cb6f",
       "sizeBytes": 5074,
@@ -109,7 +109,7 @@
       ],
       "createdAt": "2026-10-23T16:48:00.663Z",
       "updatedAt": "2026-10-23T16:48:00.663Z",
-      "lastAccessedAt": "2026-10-23T16:48:00.663Z",
+      "lastAccessedAt": "2026-11-01T15:34:09.422Z",
       "revision": 1,
       "contentHash": "7d7f92b77b8795d77ed6cdb2ed7564322b64df431bc0d266283f86bbdf400d4d",
       "sizeBytes": 6723,
@@ -135,7 +135,7 @@
       ],
       "createdAt": "2026-10-24T03:15:27.562Z",
       "updatedAt": "2026-10-24T03:15:27.562Z",
-      "lastAccessedAt": "2026-10-24T08:03:31.381Z",
+      "lastAccessedAt": "2026-11-02T12:44:34.656Z",
       "revision": 1,
       "contentHash": "90e7d1e61ff03497a66a8201fa9b258f6edb216582419e2b78807249d6e08060",
       "sizeBytes": 6470,
@@ -156,7 +156,7 @@
       ],
       "createdAt": "2026-10-24T07:41:44.745Z",
       "updatedAt": "2026-10-24T07:41:44.745Z",
-      "lastAccessedAt": "2026-10-24T08:03:31.381Z",
+      "lastAccessedAt": "2026-10-24T11:28:38.981Z",
       "revision": 1,
       "contentHash": "7d82c24871a364f4722c6c6d3ed6a5feea3310db847bc23b5321012cecdd0bf5",
       "sizeBytes": 5115,
@@ -183,10 +183,491 @@
       ],
       "createdAt": "2026-10-24T08:03:53.974Z",
       "updatedAt": "2026-10-24T08:03:53.974Z",
-      "lastAccessedAt": "2026-10-24T08:03:53.974Z",
+      "lastAccessedAt": "2026-10-24T10:11:15.047Z",
       "revision": 1,
       "contentHash": "a67891d46fda6b9e7e9da341e52190842b6a9d2f18218843dbf2a5e52dbdf0c4",
       "sizeBytes": 6820,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ddccc86a-5da4-4e61-b096-174780fdc009",
+      "title": "在 Windows 上安装第三方 Agent Skill 到 DSH（以 caveman 三件套 + Edge 扩展为例）",
+      "description": "DSH 手动安装第三方 SKILL.md 的完整步骤与坑：技能目录在工作区外受 workspace-write 拦截需 elevated 写入、frontmatter description 含冒号导致技能不加载、DSH 无 hook 故非默认常开、官方 npx 安装器不支持 DSH；另含 D 盘 caveman 浏览器扩展（Edge 手动加载）与「扩展≠skill」的辨别方法。",
+      "status": "active",
+      "filename": "windows-agent-skill-dsh-caveman-edge-ddccc86a.md",
+      "relativePath": "documents/active/windows-agent-skill-dsh-caveman-edge-ddccc86a.md",
+      "sourcePaths": [
+        "caveman-staging/caveman/SKILL.md",
+        "caveman-staging/ultracave/SKILL.md",
+        "caveman-staging/megacave/SKILL.md"
+      ],
+      "sessionIds": [
+        "3d24fa89-6ed4-4894-aac8-078cbbdda662"
+      ],
+      "createdAt": "2026-10-24T08:22:35.130Z",
+      "updatedAt": "2026-10-24T08:22:35.130Z",
+      "lastAccessedAt": "2026-10-24T11:10:28.341Z",
+      "revision": 1,
+      "contentHash": "86f3c207b2eb33d7824f20c444664f7cd4e482755c4b2bc9c2bf7ac06c961aa1",
+      "sizeBytes": 5824,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "26715c66-afd5-4f5c-905e-e1fb6e3601af",
+      "title": "schannel 故障下的 HTTPS 下载绕行与本机 Obsidian Agent Skills 安装（kepano/obsidian-skills 六件套）",
+      "description": "本机 TLS 客户端 schannel SEC_E_NO_CREDENTIALS 导致 curl/git/Invoke-WebRequest/node fetch 全部失败的现象、node 关闭证书校验 + codeload 下载 + git hash-object 校验的绕行流程，以及 kepano/obsidian-skills 六个技能装到 .dsh/skills 后的清单与「不装桌面应用能用几个」的结论。",
+      "status": "active",
+      "filename": "schannel-https-obsidian-agent-skills-kepano-obsi-26715c66.md",
+      "relativePath": "documents/active/schannel-https-obsidian-agent-skills-kepano-obsi-26715c66.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "184b3c2e-0514-49ea-8982-9a0a41f63683"
+      ],
+      "createdAt": "2026-10-24T08:38:09.458Z",
+      "updatedAt": "2026-10-24T08:38:09.458Z",
+      "lastAccessedAt": "2026-10-24T10:21:22.345Z",
+      "revision": 1,
+      "contentHash": "ea0da4b88c92b4dcadba638a745ea75cba5c1aa6766252403a4426adc420262c",
+      "sizeBytes": 5677,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9f1c0b6a-36af-49c5-845c-615df6eb6ba1",
+      "title": "Windows 上安装 SkillHub 商店（安装目录放到 D 盘、绕开 install.sh、DSH 技能热加载）",
+      "description": "SkillHub CLI 2026.8.5 在本机 Windows 的手动安装流程：为何不跑官方 install.sh、用 D:\\SkillHub + ~/.skillhub junction 满足 D 盘安装要求、skillhub.cmd 包装与 PATH、两个技能装到 ~/.dsh/skills、以及 install --dir 必带等使用注意。",
+      "status": "active",
+      "filename": "windows-skillhub-d-install-sh-dsh-9f1c0b6a.md",
+      "relativePath": "documents/active/windows-skillhub-d-install-sh-dsh-9f1c0b6a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "92660310-f20a-47f8-b48b-6529413b0451"
+      ],
+      "createdAt": "2026-10-24T09:26:13.411Z",
+      "updatedAt": "2026-10-24T09:26:13.411Z",
+      "lastAccessedAt": "2026-10-24T14:38:06.961Z",
+      "revision": 1,
+      "contentHash": "d9eff6f6a61608b1a53df90e9b533be6597609aced81bf23cccbe96706f8b650",
+      "sizeBytes": 5532,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "050145ac-8256-48a0-ac4b-3513435fbb3c",
+      "title": "DSH 技能合并为 skill-install 与技能目录清理（.trash 残留、重复副本、改名校验）",
+      "description": "B 组两个技能合并为 ~/.dsh/skills/skill-install 的过程与验收，7 个疑似残留技能目录的清理（.trash 里仍有真实内容），删除技能目录前先查 profiles/node_modules 活副本，以及 qrcode 合法却不进技能表的未解问题。",
+      "status": "active",
+      "filename": "dsh-skill-install-trash-050145ac.md",
+      "relativePath": "documents/active/dsh-skill-install-trash-050145ac.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "68c1fe6b-d30d-4380-ab00-212eb77a8f56"
+      ],
+      "createdAt": "2026-10-24T10:11:30.036Z",
+      "updatedAt": "2026-10-24T10:11:30.036Z",
+      "lastAccessedAt": "2026-10-24T15:42:32.186Z",
+      "revision": 1,
+      "contentHash": "33e113dae37296a0d8c7773646f07e64d3181b7a9952f8a9ceee5f5fdeebcb1b",
+      "sizeBytes": 4208,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0e158e0b-1e70-4ad9-8c4f-ab27ae5b2f47",
+      "title": "qrcode 技能从「不进技能表」到跑通的全过程（frontmatter YAML 根因、sharp/qrcode 安装、WORKSPACE_ROOT 硬编码缺陷）",
+      "description": "修复 ~/.dsh/skills/qrcode 不被加载的 YAML 根因、21 个技能全量 frontmatter 校验方法、本机安装 qrcode/sharp（含 npm.ps1 与 libvips TLS 绕行）、三格式端到端验收，以及 generate.mjs 把 workspace root 硬编码成 ~/.dsh 的未决缺陷。",
+      "status": "active",
+      "filename": "qrcode-frontmatter-yaml-sharp-qrcode-workspace-r-0e158e0b.md",
+      "relativePath": "documents/active/qrcode-frontmatter-yaml-sharp-qrcode-workspace-r-0e158e0b.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "3c9adf52-3ec6-4a1f-b2f8-c89ddccb49da"
+      ],
+      "createdAt": "2026-10-24T10:21:42.807Z",
+      "updatedAt": "2026-10-24T10:21:42.807Z",
+      "lastAccessedAt": "2026-10-24T10:56:58.495Z",
+      "revision": 1,
+      "contentHash": "d143d09cfdcacd7298d0cb3da89be4e48cd0fd31b4b8c2ac4c5db814b796c26e",
+      "sizeBytes": 6639,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "87a59871-3fbe-497b-a4c3-31cfe74ca063",
+      "title": "F 组技能合并：find-skills + skillhub-preference → skills-router（触发词迭代与实机验证）",
+      "description": "把 find-skills 与 skillhub-preference 合并为 skills-router 的过程记录：功能映射、触发词三轮收敛（删裸「技能」、装技能→安装 skillhub 技能）、Step 0 PATH 陈旧与 Step 4 缺 --namespace 两处缺陷修复、实机验证证据与未测分支。",
+      "status": "active",
+      "filename": "f-find-skills-skillhub-preference-skills-router-87a59871.md",
+      "relativePath": "documents/active/f-find-skills-skillhub-preference-skills-router-87a59871.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "f57c6ed2-e4d5-4613-b6ee-bed04802d70e"
+      ],
+      "createdAt": "2026-10-24T10:57:09.787Z",
+      "updatedAt": "2026-10-24T10:57:09.787Z",
+      "lastAccessedAt": "2026-10-24T11:33:31.716Z",
+      "revision": 1,
+      "contentHash": "2583955971eb09feb754421a2710b1c3dd2dc7371d5bebf07553c795edbad651",
+      "sizeBytes": 5458,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "24bb08fe-97a5-4bdd-92dd-9965c1c593d3",
+      "title": "Windows + Python 3.15 下 skillhub install 报 WinError 5 的成因与 shim 绕法（附 find-skills 装载与 skills-router 分工收窄）",
+      "description": "skillhub install 在本机因 Python 3.15.1 tempfile 的 mkdir(mode=0o700) 生成真实 ACL、创建者反被锁出而失败；给出 runpy+os.mkdir 强制 0o777 的 shim、工作区 staging 后再提权复制到 ~/.dsh/skills 的两段式装载，以及商店版 find-skills 1.7.0 与 skills-router 的触发词分工收窄、YAML 双引号反斜杠导致技能静默消失的证据。",
+      "status": "active",
+      "filename": "windows-python-3-15-skillhub-install-winerror-5--24bb08fe.md",
+      "relativePath": "documents/active/windows-python-3-15-skillhub-install-winerror-5--24bb08fe.md",
+      "sourcePaths": [
+        "skillhub-shim.py",
+        "backup-skills-router-SKILL.md"
+      ],
+      "sessionIds": [
+        "9c2de4d1-dc2b-4dad-8d80-155d3804a89c"
+      ],
+      "createdAt": "2026-10-24T11:10:40.516Z",
+      "updatedAt": "2026-10-24T11:10:40.516Z",
+      "lastAccessedAt": "2026-10-24T11:18:32.035Z",
+      "revision": 1,
+      "contentHash": "e1223e697809fdaedd1fbdc2a14bc59780d2f2caecaa25567aa9fc0b9486e8e8",
+      "sizeBytes": 6649,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "967f0e1d-3c28-4bad-b7bf-a347bb396c94",
+      "title": "skill-merge 并入 skills-router 与 find-skills 1.7.0 在 Windows/DSH 的可用性审计",
+      "description": "第二轮本地技能收口记录：skill-merge 功能迁移进 skills-router（Step 5、whenToUse、删旧目录）并实机验收；同时审计商店版 find-skills 1.7.0 在 Windows/DSH 下三层失效、装到 ~/.workbuddy 不可见的影响。",
+      "status": "active",
+      "filename": "skill-merge-skills-router-find-skills-1-7-0-wind-967f0e1d.md",
+      "relativePath": "documents/active/skill-merge-skills-router-find-skills-1-7-0-wind-967f0e1d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "b0352271-c07b-4814-81c9-167b62c62f5b"
+      ],
+      "createdAt": "2026-10-24T11:18:49.612Z",
+      "updatedAt": "2026-10-24T11:18:49.612Z",
+      "lastAccessedAt": "2026-10-24T11:41:45.021Z",
+      "revision": 1,
+      "contentHash": "bef83f884501bf4eb7c2de2d000e987007af8519d61e2c72d2af6d1968206c0b",
+      "sizeBytes": 5106,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a70dee7a-4b23-4da8-bfa5-28af3ee96f1e",
+      "title": "find-skills 改造成 Windows/DSH 版：路径、编码、GitHub 代理与 skillhub PATH 陈旧四个实证修复",
+      "description": "把商店版 find-skills 1.7.0（WorkBuddy 路径）改写成本机 DSH 可用的技能发现器：~/.dsh/skills 扫描与安装落点、先建已装集合去重、PowerShell 5.1 中文乱码根因与 Invoke-JsonUtf8、GitHub 只能走 Invoke-RestMethod、skillhub 命令假性不存在的 PATH 重载口径，附实测输出与未实测项。",
+      "status": "active",
+      "filename": "find-skills-windows-dsh-github-skillhub-path-a70dee7a.md",
+      "relativePath": "documents/active/find-skills-windows-dsh-github-skillhub-path-a70dee7a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "199b8703-474b-4e14-b753-17ad58d19fb9"
+      ],
+      "createdAt": "2026-10-24T11:23:50.627Z",
+      "updatedAt": "2026-10-24T11:23:50.627Z",
+      "lastAccessedAt": "2026-10-24T11:41:45.021Z",
+      "revision": 1,
+      "contentHash": "510cd2d54a1109683ec83fa86b089afdd9978754064cbd1c6c5b75637d09373d",
+      "sizeBytes": 5990,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f52559c4-fb45-486f-babb-6b7b8479c4e2",
+      "title": "find-skills 的 GitHub 搜索配额口径与令牌接入：search 10/分 vs 30/分、预检与 ok 判定、Get-GhToken 三级读取",
+      "description": "2026-10-24 实测的 GitHub 限流口径（core/search/code_search 匿名与带令牌差别）、限流与真空结果的区分方法、令牌只存用户级 GITHUB_TOKEN 与注册表兜底读取、以及令牌已在聊天明文出现的处置建议。",
+      "status": "active",
+      "filename": "find-skills-github-search-10-vs-30-ok-get-ghtoke-f52559c4.md",
+      "relativePath": "documents/active/find-skills-github-search-10-vs-30-ok-get-ghtoke-f52559c4.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "227aacfa-48d9-4906-89bf-3f144272075c"
+      ],
+      "createdAt": "2026-10-24T11:28:50.825Z",
+      "updatedAt": "2026-10-24T11:28:50.825Z",
+      "lastAccessedAt": "2026-10-24T11:28:50.825Z",
+      "revision": 1,
+      "contentHash": "9ae915f0ec11474ef408c500f89217a36c81fac54bd0acba07bf147ae31dccb9",
+      "sizeBytes": 3979,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ccbe0f0b-9f91-4430-9475-df4026148319",
+      "title": "find-skills 验证实测：DSH 只加载一层技能目录、skillhub install 落点、canonicalName 去重四个 bug 修复",
+      "description": "对已改造的 find-skills 技能做端到端可用性验证（2026-10-24）：frontmatter 加载、本地 24 技能扫描、三个远程源实搜结果矩阵，以及验证中暴露并已修好的 4 个真 bug（裸 install 装到 CWD、--dir 落成两层导致 DSH 不加载、按 slug 去重压掉不同作者、虾评英文「恒空」结论有误），附证据强度分级与未测通道。",
+      "status": "active",
+      "filename": "find-skills-dsh-skillhub-install-canonicalname-b-ccbe0f0b.md",
+      "relativePath": "documents/active/find-skills-dsh-skillhub-install-canonicalname-b-ccbe0f0b.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "d0f6dac2-4b4b-4510-b26c-db7f4008c4b1"
+      ],
+      "createdAt": "2026-10-24T11:33:50.380Z",
+      "updatedAt": "2026-10-24T11:33:50.380Z",
+      "lastAccessedAt": "2026-10-24T14:38:06.961Z",
+      "revision": 1,
+      "contentHash": "f15376c6c7ae41f14692779b4b3391b66f2d45808323ed2707eae85b404859b3",
+      "sizeBytes": 6420,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fd54446c-0ada-4b01-9fd8-1beb8cbe4b4b",
+      "title": "修补 SkillHub CLI 安装落点：社区/企业/批量三条路径扁平化到 ~/.dsh/skills（根因在 DSH 加载器只扫一层）",
+      "description": "2026-10-24 实测：DSH 技能加载器每根只 readdir 一层，故 skillhub 落成 @namespace/slug 两层永远不加载。记录 CLI 补丁（默认根改为 ~/.dsh/skills、新增 _dsh_flat_install_dir、安装与 update 共用）的改点、端到端验收输出、回归结果，以及升级覆盖/显式 --dir 保留/锁文件被删三条风险。是 find-skills 文档体系的根因修复版。",
+      "status": "active",
+      "filename": "skillhub-cli-dsh-skills-dsh-fd54446c.md",
+      "relativePath": "documents/active/skillhub-cli-dsh-skills-dsh-fd54446c.md",
+      "sourcePaths": [
+        "patch-skillhub-flat.py"
+      ],
+      "sessionIds": [
+        "ec401bbf-1917-429c-ab77-293f9be98cb6"
+      ],
+      "createdAt": "2026-10-24T11:41:55.761Z",
+      "updatedAt": "2026-10-24T11:41:55.761Z",
+      "lastAccessedAt": "2026-10-24T11:41:55.761Z",
+      "revision": 1,
+      "contentHash": "d47f223c23caf87a89e2f6d04cf12c6cd195ac99ec7ec2d1a205ed7ea711cfb7",
+      "sizeBytes": 5091,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3ba8b3de-fafd-49af-a5b3-727d40cfa972",
+      "title": "手动把插件装进 DSH desktop profile（Electron 版）：junction + bundles + lockfile + loadProfile 验证",
+      "description": "dsh plugin CLI 装不了 desktop profile 时的等价手工安装流程（node_modules junction、package.json link 依赖、dsh.profile.bundles、pnpm-lock importer 条目、备份），用 @deepseek-ai/dsh-app-boot 的 loadProfile 验收，含 skippedBundles 容错行为与 agnes 双插件链接失效残留。",
+      "status": "active",
+      "filename": "dsh-desktop-profile-electron-junction-bundles-lo-3ba8b3de.md",
+      "relativePath": "documents/active/dsh-desktop-profile-electron-junction-bundles-lo-3ba8b3de.md",
+      "sourcePaths": [
+        "dsh-chat-wallpaper/package.json",
+        "dsh-chat-wallpaper/cordis.patch.yml",
+        "_verify-profile.mjs"
+      ],
+      "sessionIds": [
+        "dee7ac0a-95b2-49fa-9cfe-494c7ffd030b"
+      ],
+      "createdAt": "2026-10-24T14:38:18.934Z",
+      "updatedAt": "2026-10-24T14:38:18.934Z",
+      "lastAccessedAt": "2026-10-24T16:03:45.941Z",
+      "revision": 1,
+      "contentHash": "5f5e28691bb8fe1d3c96aaf561af088bf9cbc1f395503ed65722688a0992948e",
+      "sizeBytes": 4775,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "aae12f9a-1ec4-4653-a756-3919fb82a248",
+      "title": "DSH desktop profile：清掉悬空 link 插件、升 agency-agents、装 dsh-agnes-studio 并配 AGNES_API_KEY 的实操记录",
+      "description": "desktop profile 维护手册：link 依赖四位置清除法、minimumReleaseAgeExclude 与 pnpm 供应链策略的冲突、dsh-agnes-studio 挂进 bundles、宿主 .env 只在启动时加载 AGNES_API_KEY，以及 loadProfile 验收证据。",
+      "status": "active",
+      "filename": "dsh-desktop-profile-link-agency-agents-dsh-agnes-aae12f9a.md",
+      "relativePath": "documents/active/dsh-desktop-profile-link-agency-agents-dsh-agnes-aae12f9a.md",
+      "sourcePaths": [
+        "_verify-profile.mjs"
+      ],
+      "sessionIds": [
+        "99fcf205-8305-4b46-98f1-b3c379b7069a"
+      ],
+      "createdAt": "2026-10-24T16:04:00.435Z",
+      "updatedAt": "2026-10-24T16:04:00.435Z",
+      "lastAccessedAt": "2026-10-24T16:04:00.435Z",
+      "revision": 1,
+      "contentHash": "e032d93cf1cb37811312ea31389de3d76e2a83a9833af15d84d3e1a098d1c6ad",
+      "sizeBytes": 5631,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "56fb9c41-c25f-447d-bd79-84e56dda237f",
+      "title": "G-Helper 抢走 Fn+F11 音量键：FX506HM 上 M1=自定义空命令 的排查结论与修法",
+      "description": "真机案例：ASUS TUF F15 FX506HM 上 G-Helper 全局注册 VK_VOLUME_DOWN（m1 动作非空即注册）、而 config.json 里 m1=custom 且无自定义命令，导致音量减键被吞；含源码证据行号、NoMKeys 机型判定、界面标签被改写为 FN+F2 的坑，以及界面改回音量减小 / 改 config.json 两种修法。",
+      "status": "active",
+      "filename": "g-helper-fn-f11-fx506hm-m1-56fb9c41.md",
+      "relativePath": "documents/active/g-helper-fn-f11-fx506hm-m1-56fb9c41.md",
+      "sourcePaths": [
+        "recon2.ps1",
+        "recon3.ps1",
+        "InputDispatcher.cs",
+        "Extra.cs",
+        "AppConfig.cs",
+        "Settings.cs",
+        "MKeyControl.cs",
+        "KeyboardListener.cs"
+      ],
+      "sessionIds": [
+        "b7fd7ef7-da42-4b84-acce-416668b83133"
+      ],
+      "createdAt": "2026-11-01T13:17:12.730Z",
+      "updatedAt": "2026-11-01T13:17:12.730Z",
+      "lastAccessedAt": "2026-11-02T12:55:32.807Z",
+      "revision": 1,
+      "contentHash": "8881568f0905843056560325a961c695b1308154b6c22b407faf2ab661c61e75",
+      "sizeBytes": 5022,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "955bd4d4-9bca-4d06-a64a-94791f92b2a6",
+      "title": "Windows 10「一键休眠」快捷方式 1 秒后自动恢复的诊断与修复（hiberfil.sys 缺失）",
+      "description": "一键休眠快捷方式 1～2 秒即恢复的根因（hiberfil.sys 缺失）、事件日志与 powercfg 取证、shutdown /h 改法与待验证步骤，含提权脚本踩坑。",
+      "status": "active",
+      "filename": "windows-10-1-hiberfil-sys-955bd4d4.md",
+      "relativePath": "documents/active/windows-10-1-hiberfil-sys-955bd4d4.md",
+      "sourcePaths": [
+        "sleepdiag.ps1",
+        "sleepdiag2.ps1",
+        "launch.ps1",
+        "launch2.ps1",
+        "sleepdiag.log",
+        "energy-report.html"
+      ],
+      "sessionIds": [
+        "43f4af63-eb7b-4fec-936d-a634e4287c2e"
+      ],
+      "createdAt": "2026-11-01T15:34:21.796Z",
+      "updatedAt": "2026-11-01T15:34:21.796Z",
+      "lastAccessedAt": "2026-11-02T14:01:24.217Z",
+      "revision": 1,
+      "contentHash": "4c2a929ceaa67cf92fccc34d8cf92ab78df825543423ac840e9ae78270958064",
+      "sizeBytes": 5256,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "80ca9b50-1fb8-46d8-8876-f3ce290d3f21",
+      "title": "「一键休眠」二次诊断：hiberfil 存在、真休眠过、20:23 转换卡在 40 秒后黑屏返回",
+      "description": "推翻前一份「hiberfil.sys 缺失」结论的取证记录：hiberfil/注册表实测、Kernel-Power 42/107 与 Kernel-Boot 时间线、RTD3 与 PnP 219 证据、待用户回答的分支与三步方案。",
+      "status": "active",
+      "filename": "hiberfil-20-23-40-80ca9b50.md",
+      "relativePath": "documents/active/hiberfil-20-23-40-80ca9b50.md",
+      "sourcePaths": [
+        "probe2.ps1",
+        "probe3.ps1",
+        "probe4.ps1",
+        "probe5.ps1",
+        "launch8.ps1"
+      ],
+      "sessionIds": [
+        "c86ee3a6-c2df-42a6-9f17-8f10de96c308"
+      ],
+      "createdAt": "2026-11-02T12:29:25.052Z",
+      "updatedAt": "2026-11-02T12:29:25.052Z",
+      "lastAccessedAt": "2026-11-02T14:01:24.217Z",
+      "revision": 1,
+      "contentHash": "941091ae417710e5fb0c2b7bf96345aeeebfc972c0b2dba2f9a58198744e75f3",
+      "sizeBytes": 6645,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a758f4ea-ee69-4351-9f3e-e0261dd4d162",
+      "title": "「一键休眠」20:23 事件分支定论：转换卡死（风扇/电源灯未停）与现场复测探针",
+      "description": "用户实测回答把 20:23 休眠故障从「唤醒后黑屏」改判为「S4 转换卡死」；记录新证据（GHelper 运行、OrayIddDriver、RTD3/PNP 219、显卡驱动版本）、hangwatch 探针方法、改向后的修复路径与仍未定的疑点。",
+      "status": "active",
+      "filename": "20-23-a758f4ea.md",
+      "relativePath": "documents/active/20-23-a758f4ea.md",
+      "sourcePaths": [
+        "hangwatch.ps1",
+        "launch10.ps1",
+        "probe9.ps1"
+      ],
+      "sessionIds": [
+        "9458e462-c3fb-447b-a8b2-4a435323e58e"
+      ],
+      "createdAt": "2026-11-02T12:44:51.181Z",
+      "updatedAt": "2026-11-02T12:44:51.181Z",
+      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "revision": 1,
+      "contentHash": "3b1e14cbf0e200028387dcd78fd50ded49b1c83a2aee47a93a8e576c09e3ae60",
+      "sizeBytes": 5322,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4d1c149b-d11e-41ca-ab39-3ef5e6157a41",
+      "title": "「一键休眠」20:46 现场复测：S4 已进入并冻结 192 秒，首次电源键被吞（修正「转换卡死」判断）",
+      "description": "2026-11-02 20:46 实机复测的事件日志与用户观察：休眠转换完成、S4 持续约 3 分 12 秒、第一次电源键与 Win+Ctrl+Shift+B 无效、第二次电源键才恢复；据此修正此前「转换卡死」结论，并记录待做的 3 分钟观察测试与两条修复分支。",
+      "status": "active",
+      "filename": "20-46-s4-192-4d1c149b.md",
+      "relativePath": "documents/active/20-46-s4-192-4d1c149b.md",
+      "sourcePaths": [
+        "probe10.ps1",
+        "hangwatch.ps1",
+        "launch10.ps1",
+        "probe9.ps1"
+      ],
+      "sessionIds": [
+        "fd586e49-8e77-4932-bc44-3fd31a8059e7"
+      ],
+      "createdAt": "2026-11-02T12:55:58.400Z",
+      "updatedAt": "2026-11-02T12:55:58.400Z",
+      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "revision": 1,
+      "contentHash": "5691ebf69c2c0bfabc1e300fb9a7e43bd89c6bc2e76fd2d6e232f6cfec3bfa72",
+      "sizeBytes": 7187,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c8fa7bed-0116-484b-b560-0d01199f5f1f",
+      "title": "「一键休眠」三段式诊断：S4 已成功但平台延迟约 3 分钟才断电（G-Helper / 雷电 / 向日葵已排除）",
+      "description": "2026-11-02 21:45 阶段的取证与结论：休眠链路正常、断电延迟约 3 分钟的现场复测，G-Helper 与 Thunderbolt 控制器做减法无变化，向日葵服务实为 Stopped 的更正，以及下一步「关机对照」判别实验与备选减法顺序。",
+      "status": "active",
+      "filename": "s4-3-g-helper-c8fa7bed.md",
+      "relativePath": "documents/active/s4-3-g-helper-c8fa7bed.md",
+      "sourcePaths": [
+        "probe9.ps1",
+        "probe10.ps1",
+        "hangwatch.ps1",
+        "launch10.ps1"
+      ],
+      "sessionIds": [
+        "70929cd5-5f2a-40e9-8699-88b33fda7129"
+      ],
+      "createdAt": "2026-11-02T13:46:37.181Z",
+      "updatedAt": "2026-11-02T13:46:37.181Z",
+      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "revision": 1,
+      "contentHash": "520516d2d1442e42cfbe5432d120865a6fbd955fb3e3099252909c181b730154",
+      "sizeBytes": 6811,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6571048a-5999-4ef7-aa38-bef20f796d23",
+      "title": "「一键休眠」第三阶段：关机即时断电 vs S4 延迟 3 分钟——判别实验结论与 Hyper-V 假设测试（待重启验证）",
+      "description": "2026-11-02 22:00 阶段：关机（S5）对照实测为立刻断电，确认延迟仅发生在 S4；风扇转速在禁用雷电控制器前后由全速转为缓降；用户指认问题始于安装 DSH；已提权执行 bcdedit hypervisorlaunchtype off（待重启复测），含回滚命令与剩余候选。",
+      "status": "active",
+      "filename": "vs-s4-3-hyper-v-6571048a.md",
+      "relativePath": "documents/active/vs-s4-3-hyper-v-6571048a.md",
+      "sourcePaths": [
+        "probe9.ps1",
+        "probe10.ps1",
+        "hangwatch.ps1",
+        "hvex.ps1",
+        "launch_hv.ps1"
+      ],
+      "sessionIds": [
+        "11a9f62b-5608-4065-9666-fa908ae49ab4"
+      ],
+      "createdAt": "2026-11-02T14:01:36.234Z",
+      "updatedAt": "2026-11-02T14:01:36.234Z",
+      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "revision": 1,
+      "contentHash": "559addeada3fc7de949bcea1a0edfa1a83c2a4389a3f8c762dab74f1bc085203",
+      "sizeBytes": 4803,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d04a6328-75b0-4546-8021-9568b3a42311",
+      "title": "「一键休眠」S4 断电延迟：Hyper-V 与用户态软件全部排除后的固件层归因（2026-11-02 22:04 后）",
+      "description": "本机 ASUS FX506HM 休眠后约 3 分钟才断电的最终排除表：Hyper-V 关闭后问题依旧、干净开机复测无变化，Windows 侧排查穷尽，归因固件 EC/BIOS 的 S4 断电交接；含 S3 替代方案、待做的拔电测试与 BIOS 更新选项，以及用户暂缓的小工具提案。",
+      "status": "active",
+      "filename": "s4-hyper-v-2026-11-02-22-04-d04a6328.md",
+      "relativePath": "documents/active/s4-hyper-v-2026-11-02-22-04-d04a6328.md",
+      "sourcePaths": [
+        "probe10.ps1",
+        "probe9.ps1",
+        "hvex.ps1",
+        "launch_hv.ps1",
+        "hangwatch.ps1"
+      ],
+      "sessionIds": [
+        "dfc74fe8-53c8-42ee-b7a7-7da8f55a3160"
+      ],
+      "createdAt": "2026-11-02T14:15:49.275Z",
+      "updatedAt": "2026-11-02T14:15:49.275Z",
+      "lastAccessedAt": "2026-11-02T14:15:49.275Z",
+      "revision": 1,
+      "contentHash": "186c36df0bd7fad75240085a5c90bc8507ef40a9c94cba43dc099931d39e7e08",
+      "sizeBytes": 4624,
       "memoryBodyIds": []
     }
   ]
