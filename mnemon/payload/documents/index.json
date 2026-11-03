@@ -68,7 +68,7 @@
       ],
       "createdAt": "2026-10-23T15:06:37.574Z",
       "updatedAt": "2026-10-23T15:06:37.574Z",
-      "lastAccessedAt": "2026-11-01T15:34:09.422Z",
+      "lastAccessedAt": "2026-11-02T14:38:35.065Z",
       "revision": 1,
       "contentHash": "bb2638518913f242969827495d249dd7a28e765ea87f732a3d60607473dd4f70",
       "sizeBytes": 4394,
@@ -87,7 +87,7 @@
       ],
       "createdAt": "2026-10-23T15:55:23.845Z",
       "updatedAt": "2026-10-23T15:55:23.845Z",
-      "lastAccessedAt": "2026-10-24T11:10:28.341Z",
+      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
       "revision": 1,
       "contentHash": "03e965b452365e823c79221ede492210b89586d705a8cddd0c65c2080494cb6f",
       "sizeBytes": 5074,
@@ -109,7 +109,7 @@
       ],
       "createdAt": "2026-10-23T16:48:00.663Z",
       "updatedAt": "2026-10-23T16:48:00.663Z",
-      "lastAccessedAt": "2026-11-01T15:34:09.422Z",
+      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
       "revision": 1,
       "contentHash": "7d7f92b77b8795d77ed6cdb2ed7564322b64df431bc0d266283f86bbdf400d4d",
       "sizeBytes": 6723,
@@ -156,7 +156,7 @@
       ],
       "createdAt": "2026-10-24T07:41:44.745Z",
       "updatedAt": "2026-10-24T07:41:44.745Z",
-      "lastAccessedAt": "2026-10-24T11:28:38.981Z",
+      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
       "revision": 1,
       "contentHash": "7d82c24871a364f4722c6c6d3ed6a5feea3310db847bc23b5321012cecdd0bf5",
       "sizeBytes": 5115,
@@ -206,7 +206,7 @@
       ],
       "createdAt": "2026-10-24T08:22:35.130Z",
       "updatedAt": "2026-10-24T08:22:35.130Z",
-      "lastAccessedAt": "2026-10-24T11:10:28.341Z",
+      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
       "revision": 1,
       "contentHash": "86f3c207b2eb33d7824f20c444664f7cd4e482755c4b2bc9c2bf7ac06c961aa1",
       "sizeBytes": 5824,
@@ -361,7 +361,7 @@
       ],
       "createdAt": "2026-10-24T11:23:50.627Z",
       "updatedAt": "2026-10-24T11:23:50.627Z",
-      "lastAccessedAt": "2026-10-24T11:41:45.021Z",
+      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
       "revision": 1,
       "contentHash": "510cd2d54a1109683ec83fa86b089afdd9978754064cbd1c6c5b75637d09373d",
       "sizeBytes": 5990,
@@ -566,7 +566,7 @@
       ],
       "createdAt": "2026-11-02T12:44:51.181Z",
       "updatedAt": "2026-11-02T12:44:51.181Z",
-      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
       "revision": 1,
       "contentHash": "3b1e14cbf0e200028387dcd78fd50ded49b1c83a2aee47a93a8e576c09e3ae60",
       "sizeBytes": 5322,
@@ -590,7 +590,7 @@
       ],
       "createdAt": "2026-11-02T12:55:58.400Z",
       "updatedAt": "2026-11-02T12:55:58.400Z",
-      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
       "revision": 1,
       "contentHash": "5691ebf69c2c0bfabc1e300fb9a7e43bd89c6bc2e76fd2d6e232f6cfec3bfa72",
       "sizeBytes": 7187,
@@ -668,6 +668,91 @@
       "revision": 1,
       "contentHash": "186c36df0bd7fad75240085a5c90bc8507ef40a9c94cba43dc099931d39e7e08",
       "sizeBytes": 4624,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7c4c3bad-a41e-41ac-8813-e7bffae2d240",
+      "title": "Ollama 嵌入服务再次失效的复发根因与修复：死链自启 VBS + 沙箱内起 serve 的两个坑",
+      "description": "11434 端口再次不可用的复发排查：Run 键指向已删除安装目录导致自启静默失败、VBS 迁到 AppData\\Local\\Ollama 的修复与重启模拟验收、以及会话沙箱内启动 ollama serve 会报 pipe Access is denied 的限制。",
+      "status": "active",
+      "filename": "ollama-vbs-serve-7c4c3bad.md",
+      "relativePath": "documents/active/ollama-vbs-serve-7c4c3bad.md",
+      "sourcePaths": [
+        "ollama-install/start-ollama-hidden.vbs"
+      ],
+      "sessionIds": [
+        "709adf93-753d-4d93-a9bb-7efb7358c052"
+      ],
+      "createdAt": "2026-11-02T14:38:48.262Z",
+      "updatedAt": "2026-11-02T14:38:48.262Z",
+      "lastAccessedAt": "2026-11-02T15:02:20.664Z",
+      "revision": 1,
+      "contentHash": "7b20ec28ff1c7ac0295d57900acad5872c88ac6fd9fca624ecd52fa996464589",
+      "sizeBytes": 5155,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "40f23357-3312-4141-96c0-31d66969216d",
+      "title": "Ollama 嵌入服务看门狗：DSH 在跑时 15 秒自愈、退出 300 秒后停止（Windows 用户态方案）",
+      "description": "在 DSH 运行时守护 11434 端口的 ollama serve：15 秒轮询、检测 DeepSeek*Harness* 进程、DSH 全部退出满 300 秒后杀掉 ollama/llama-server、DSH 回来后再拉起；含脚本路径、Run 键、命名互斥量、实测证据与三个易错点。",
+      "status": "active",
+      "filename": "ollama-dsh-15-300-windows-40f23357.md",
+      "relativePath": "documents/active/ollama-dsh-15-300-windows-40f23357.md",
+      "sourcePaths": [
+        "ollama-install/test-watchdog.ps1",
+        "ollama-install/test-grace.ps1",
+        "ollama-install/start-ollama-hidden.vbs"
+      ],
+      "sessionIds": [
+        "65668d54-b7d3-405a-99e1-acf49f4a5b1f"
+      ],
+      "createdAt": "2026-11-02T14:47:42.778Z",
+      "updatedAt": "2026-11-02T14:47:42.778Z",
+      "lastAccessedAt": "2026-11-02T15:02:20.664Z",
+      "revision": 1,
+      "contentHash": "c64a78f1df4db9ddeb9b23d22c274a19563b41ca140adc9af22d35c294c6f3e0",
+      "sizeBytes": 6247,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b4778562-70c0-4a62-b225-8c0396e11fa0",
+      "title": "记忆空间「存入记忆」失败根因：scoped 策略未开放 memory-spaces 的召回与写入通道",
+      "description": "DSH dsh-mnemon 中点「存入记忆」报「当前视图未开放任何记忆空间写入通道」的根因、scoped 策略 sourceKeys/writableSourceKeys 的约束、A/C 两方案取舍与验收步骤；附带 mnemon CLI 版本门槛 0.2.13 与看门狗 WMI 脱离 DSH 进程树的修复结论。",
+      "status": "active",
+      "filename": "scoped-memory-spaces-b4778562.md",
+      "relativePath": "documents/active/scoped-memory-spaces-b4778562.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "298c4e84-54af-4984-96fe-56b19894f477"
+      ],
+      "createdAt": "2026-11-02T15:02:31.864Z",
+      "updatedAt": "2026-11-02T15:02:31.864Z",
+      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
+      "revision": 1,
+      "contentHash": "fc4c0f95d2006c0b900b3ac54fef65500565cd7d50a392e0faaecd51198abc27",
+      "sizeBytes": 6296,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fce2b6c4-386a-4840-902f-f3f7bdeb8f93",
+      "title": "Mnemon 记忆系统 project-archive「facts() failed」根因：工作区路径失效（2026-11-03 排查）",
+      "description": "定位 dsh-mnemon 0.5.37 在旧会话里打开「项目档案」报 facts() failed 的机制：documents 源把 workspaceId 当真实目录校验抛错、外层吞掉原始消息；附失效 cwd 清单、探针脚本与待确认的三步修复方案。",
+      "status": "active",
+      "filename": "mnemon-project-archive-facts-failed-2026-11-03-fce2b6c4.md",
+      "relativePath": "documents/active/mnemon-project-archive-facts-failed-2026-11-03-fce2b6c4.md",
+      "sourcePaths": [
+        "ollama-install/probe-docs-ws.mjs",
+        "ollama-install/probe-session-cwds.mjs"
+      ],
+      "sessionIds": [
+        "b965e7e5-bdb9-4405-8391-f9bee04a725b"
+      ],
+      "createdAt": "2026-11-03T12:49:15.257Z",
+      "updatedAt": "2026-11-03T12:49:15.257Z",
+      "lastAccessedAt": "2026-11-03T12:49:15.257Z",
+      "revision": 1,
+      "contentHash": "9cb18f1c9ddcbbe4cda02c21dbd476dd45f8c36efb98c9d62237d44a69ce95a3",
+      "sizeBytes": 4190,
       "memoryBodyIds": []
     }
   ]
