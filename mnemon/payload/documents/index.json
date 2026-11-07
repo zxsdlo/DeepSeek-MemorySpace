@@ -20,7 +20,7 @@
       ],
       "createdAt": "2026-10-23T12:42:15.912Z",
       "updatedAt": "2026-10-23T12:42:15.912Z",
-      "lastAccessedAt": "2026-10-24T16:03:45.941Z",
+      "lastAccessedAt": "2026-11-06T13:43:08.100Z",
       "revision": 1,
       "contentHash": "da6ac9a17c79986a6353a355f257579c3f12299aa09913a896202f00d99d3d0f",
       "sizeBytes": 4444,
@@ -47,7 +47,7 @@
       ],
       "createdAt": "2026-10-23T14:14:08.738Z",
       "updatedAt": "2026-10-23T14:14:08.738Z",
-      "lastAccessedAt": "2026-10-24T16:03:45.941Z",
+      "lastAccessedAt": "2026-11-05T14:02:25.235Z",
       "revision": 1,
       "contentHash": "ebfb574b42106f3f4c984f83dbd5f685d63b4fdad6e219c9763e72d136e3ed73",
       "sizeBytes": 5613,
@@ -68,7 +68,7 @@
       ],
       "createdAt": "2026-10-23T15:06:37.574Z",
       "updatedAt": "2026-10-23T15:06:37.574Z",
-      "lastAccessedAt": "2026-11-02T14:38:35.065Z",
+      "lastAccessedAt": "2026-11-06T13:22:35.766Z",
       "revision": 1,
       "contentHash": "bb2638518913f242969827495d249dd7a28e765ea87f732a3d60607473dd4f70",
       "sizeBytes": 4394,
@@ -87,7 +87,7 @@
       ],
       "createdAt": "2026-10-23T15:55:23.845Z",
       "updatedAt": "2026-10-23T15:55:23.845Z",
-      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
+      "lastAccessedAt": "2026-11-05T13:23:30.750Z",
       "revision": 1,
       "contentHash": "03e965b452365e823c79221ede492210b89586d705a8cddd0c65c2080494cb6f",
       "sizeBytes": 5074,
@@ -109,7 +109,7 @@
       ],
       "createdAt": "2026-10-23T16:48:00.663Z",
       "updatedAt": "2026-10-23T16:48:00.663Z",
-      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
+      "lastAccessedAt": "2026-11-05T13:23:30.750Z",
       "revision": 1,
       "contentHash": "7d7f92b77b8795d77ed6cdb2ed7564322b64df431bc0d266283f86bbdf400d4d",
       "sizeBytes": 6723,
@@ -156,7 +156,7 @@
       ],
       "createdAt": "2026-10-24T07:41:44.745Z",
       "updatedAt": "2026-10-24T07:41:44.745Z",
-      "lastAccessedAt": "2026-11-02T15:09:38.873Z",
+      "lastAccessedAt": "2026-11-07T14:16:19.051Z",
       "revision": 1,
       "contentHash": "7d82c24871a364f4722c6c6d3ed6a5feea3310db847bc23b5321012cecdd0bf5",
       "sizeBytes": 5115,
@@ -183,7 +183,7 @@
       ],
       "createdAt": "2026-10-24T08:03:53.974Z",
       "updatedAt": "2026-10-24T08:03:53.974Z",
-      "lastAccessedAt": "2026-10-24T10:11:15.047Z",
+      "lastAccessedAt": "2026-11-06T13:22:35.766Z",
       "revision": 1,
       "contentHash": "a67891d46fda6b9e7e9da341e52190842b6a9d2f18218843dbf2a5e52dbdf0c4",
       "sizeBytes": 6820,
@@ -206,7 +206,7 @@
       ],
       "createdAt": "2026-10-24T08:22:35.130Z",
       "updatedAt": "2026-10-24T08:22:35.130Z",
-      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
+      "lastAccessedAt": "2026-11-05T13:42:36.128Z",
       "revision": 1,
       "contentHash": "86f3c207b2eb33d7824f20c444664f7cd4e482755c4b2bc9c2bf7ac06c961aa1",
       "sizeBytes": 5824,
@@ -225,7 +225,7 @@
       ],
       "createdAt": "2026-10-24T08:38:09.458Z",
       "updatedAt": "2026-10-24T08:38:09.458Z",
-      "lastAccessedAt": "2026-10-24T10:21:22.345Z",
+      "lastAccessedAt": "2026-11-03T14:03:45.089Z",
       "revision": 1,
       "contentHash": "ea0da4b88c92b4dcadba638a745ea75cba5c1aa6766252403a4426adc420262c",
       "sizeBytes": 5677,
@@ -244,7 +244,7 @@
       ],
       "createdAt": "2026-10-24T09:26:13.411Z",
       "updatedAt": "2026-10-24T09:26:13.411Z",
-      "lastAccessedAt": "2026-10-24T14:38:06.961Z",
+      "lastAccessedAt": "2026-11-05T13:42:36.128Z",
       "revision": 1,
       "contentHash": "d9eff6f6a61608b1a53df90e9b533be6597609aced81bf23cccbe96706f8b650",
       "sizeBytes": 5532,
@@ -361,7 +361,7 @@
       ],
       "createdAt": "2026-10-24T11:23:50.627Z",
       "updatedAt": "2026-10-24T11:23:50.627Z",
-      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
+      "lastAccessedAt": "2026-11-05T13:38:57.925Z",
       "revision": 1,
       "contentHash": "510cd2d54a1109683ec83fa86b089afdd9978754064cbd1c6c5b75637d09373d",
       "sizeBytes": 5990,
@@ -380,7 +380,7 @@
       ],
       "createdAt": "2026-10-24T11:28:50.825Z",
       "updatedAt": "2026-10-24T11:28:50.825Z",
-      "lastAccessedAt": "2026-10-24T11:28:50.825Z",
+      "lastAccessedAt": "2026-11-04T14:09:21.930Z",
       "revision": 1,
       "contentHash": "9ae915f0ec11474ef408c500f89217a36c81fac54bd0acba07bf147ae31dccb9",
       "sizeBytes": 3979,
@@ -399,7 +399,7 @@
       ],
       "createdAt": "2026-10-24T11:33:50.380Z",
       "updatedAt": "2026-10-24T11:33:50.380Z",
-      "lastAccessedAt": "2026-10-24T14:38:06.961Z",
+      "lastAccessedAt": "2026-11-04T14:09:21.930Z",
       "revision": 1,
       "contentHash": "f15376c6c7ae41f14692779b4b3391b66f2d45808323ed2707eae85b404859b3",
       "sizeBytes": 6420,
@@ -420,7 +420,7 @@
       ],
       "createdAt": "2026-10-24T11:41:55.761Z",
       "updatedAt": "2026-10-24T11:41:55.761Z",
-      "lastAccessedAt": "2026-10-24T11:41:55.761Z",
+      "lastAccessedAt": "2026-11-06T13:22:35.766Z",
       "revision": 1,
       "contentHash": "d47f223c23caf87a89e2f6d04cf12c6cd195ac99ec7ec2d1a205ed7ea711cfb7",
       "sizeBytes": 5091,
@@ -443,7 +443,7 @@
       ],
       "createdAt": "2026-10-24T14:38:18.934Z",
       "updatedAt": "2026-10-24T14:38:18.934Z",
-      "lastAccessedAt": "2026-10-24T16:03:45.941Z",
+      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
       "revision": 1,
       "contentHash": "5f5e28691bb8fe1d3c96aaf561af088bf9cbc1f395503ed65722688a0992948e",
       "sizeBytes": 4775,
@@ -543,7 +543,7 @@
       ],
       "createdAt": "2026-11-02T12:29:25.052Z",
       "updatedAt": "2026-11-02T12:29:25.052Z",
-      "lastAccessedAt": "2026-11-02T14:01:24.217Z",
+      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
       "revision": 1,
       "contentHash": "941091ae417710e5fb0c2b7bf96345aeeebfc972c0b2dba2f9a58198744e75f3",
       "sizeBytes": 6645,
@@ -566,7 +566,7 @@
       ],
       "createdAt": "2026-11-02T12:44:51.181Z",
       "updatedAt": "2026-11-02T12:44:51.181Z",
-      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
+      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
       "revision": 1,
       "contentHash": "3b1e14cbf0e200028387dcd78fd50ded49b1c83a2aee47a93a8e576c09e3ae60",
       "sizeBytes": 5322,
@@ -614,7 +614,7 @@
       ],
       "createdAt": "2026-11-02T13:46:37.181Z",
       "updatedAt": "2026-11-02T13:46:37.181Z",
-      "lastAccessedAt": "2026-11-02T14:15:33.737Z",
+      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
       "revision": 1,
       "contentHash": "520516d2d1442e42cfbe5432d120865a6fbd955fb3e3099252909c181b730154",
       "sizeBytes": 6811,
@@ -685,7 +685,7 @@
       ],
       "createdAt": "2026-11-02T14:38:48.262Z",
       "updatedAt": "2026-11-02T14:38:48.262Z",
-      "lastAccessedAt": "2026-11-02T15:02:20.664Z",
+      "lastAccessedAt": "2026-11-03T14:54:41.902Z",
       "revision": 1,
       "contentHash": "7b20ec28ff1c7ac0295d57900acad5872c88ac6fd9fca624ecd52fa996464589",
       "sizeBytes": 5155,
@@ -753,6 +753,344 @@
       "revision": 1,
       "contentHash": "9cb18f1c9ddcbbe4cda02c21dbd476dd45f8c36efb98c9d62237d44a69ce95a3",
       "sizeBytes": 4190,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3842e253-f119-4ca5-9d65-b5da09cb0bf7",
+      "title": "Windows 上装 GitHub CLI（gh 2.103.3）：镜像下载、分段损坏复现、提权落 Program Files 与机器 PATH",
+      "description": "本机 gh 未安装的实证判定链，以及从 GitHub 直连慢→ghfast.top 镜像→分段并行下载产出坏 zip→顺序下载修复→CRC 校验→提权拷入 C:\\Program Files\\GitHub CLI\\bin 并写机器 PATH 的完整可重放流程与沙箱执行怪象。",
+      "status": "active",
+      "filename": "windows-github-cli-gh-2-103-3-program-files-path-3842e253.md",
+      "relativePath": "documents/active/windows-github-cli-gh-2-103-3-program-files-path-3842e253.md",
+      "sourcePaths": [
+        "gh-probe.js",
+        "gh-mirror-probe.js",
+        "gh-dl.js",
+        "gh-pdl.js",
+        "gh-seq.js",
+        "install-gh.ps1",
+        "launch-gh.ps1",
+        "gh-install/gh.zip",
+        "gh-install/gh/bin/gh.exe"
+      ],
+      "sessionIds": [
+        "16276e03-7463-47a9-9ce9-93593ca7fb30"
+      ],
+      "createdAt": "2026-11-03T14:03:57.164Z",
+      "updatedAt": "2026-11-03T14:03:57.164Z",
+      "lastAccessedAt": "2026-11-05T14:02:25.235Z",
+      "revision": 1,
+      "contentHash": "dee16f4976db37919c2731b2494aa5a11ae1a7a5b79bb9063fcf37868a58dc35",
+      "sizeBytes": 5858,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "501782ce-70e0-4712-990b-ef1a48502521",
+      "title": "GitHub CLI 登录向导（gh auth login 设备码流程）：本机 3 阶段脚本与验证口径",
+      "description": "gh 2.103.3 已装未登录（gh auth status exit 1）后，用 dsh-mattpocock-skills-deck 的 wizard 模板生成 3 阶段登录脚本：定位 gh、浏览器设备码授权、登录态验证；含命令、凭据落点、未端到端验证的风险。",
+      "status": "active",
+      "filename": "github-cli-gh-auth-login-3-501782ce.md",
+      "relativePath": "documents/active/github-cli-gh-auth-login-3-501782ce.md",
+      "sourcePaths": [
+        "gh-login-wizard.sh",
+        "gh-login-stages.sh"
+      ],
+      "sessionIds": [
+        "2c6e7a91-f519-4b28-83ad-dd5dc086d7b7"
+      ],
+      "createdAt": "2026-11-03T14:06:30.220Z",
+      "updatedAt": "2026-11-03T14:06:30.220Z",
+      "lastAccessedAt": "2026-11-03T15:22:02.283Z",
+      "revision": 1,
+      "contentHash": "6db56e7c8fc3c87857c2727f13f50aa813e57be9fcaef3780e7173245ce36e70",
+      "sizeBytes": 3935,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "09f5d424-93aa-4dcc-a7cb-a1c84ca80857",
+      "title": "gh auth login 设备码不出现的根因：GITHUB_TOKEN 环境变量压过浏览器流程（本机实测）",
+      "description": "gh 2.103.3 已装未登录时，浏览器授权不打印一次性代码的实证根因（HKCU GITHUB_TOKEN）、两条可用登录路径、向导脚本改动与剩余风险；承接 501782ce 的登录向导文档。",
+      "status": "active",
+      "filename": "gh-auth-login-github-token-09f5d424.md",
+      "relativePath": "documents/active/gh-auth-login-github-token-09f5d424.md",
+      "sourcePaths": [
+        "gh-login-wizard.sh",
+        "fix-wizard-paths.py",
+        "gh-login-stages.sh"
+      ],
+      "sessionIds": [
+        "88261377-95c9-440e-be02-be193ec4c0f3"
+      ],
+      "createdAt": "2026-11-03T14:24:17.989Z",
+      "updatedAt": "2026-11-03T14:24:17.989Z",
+      "lastAccessedAt": "2026-11-03T15:05:03.071Z",
+      "revision": 1,
+      "contentHash": "a5e4e2cbf8894cf7ccda26ac8bfc97bc3b6d4d143493e13b46c6a05b7252fa58",
+      "sizeBytes": 5545,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "acf9c966-0ea7-4a77-a3d4-e49f7321846a",
+      "title": "dsh-mattpocock-skills-deck「工作区未初始化」根因：非 git 仓库 + backendId=github（检查项、机制与两条修复路线）",
+      "description": "2026-11-03 实测：插件面板三项检查同红（已关联 GitHub 仓库/仓库可访问/工作区未初始化）的根因是目录无 .git 与 remote 但 docs/agents/workspace.yaml 记录 backendId=github；含检查规则代码位置、setupRun 注入语义、本地 Markdown 与 git init+gh repo create 两条修复路线及手改 workspace.yaml 会被覆盖等风险。",
+      "status": "active",
+      "filename": "dsh-mattpocock-skills-deck-git-backendid-github-acf9c966.md",
+      "relativePath": "documents/active/dsh-mattpocock-skills-deck-git-backendid-github-acf9c966.md",
+      "sourcePaths": [
+        "docs/agents/workspace.yaml",
+        "gh-login-wizard.sh",
+        "fix-wizard-paths.py"
+      ],
+      "sessionIds": [
+        "7474862d-c26a-470a-819a-c1fc415872be"
+      ],
+      "createdAt": "2026-11-03T14:36:33.182Z",
+      "updatedAt": "2026-11-03T14:36:33.182Z",
+      "lastAccessedAt": "2026-11-07T14:16:19.051Z",
+      "revision": 1,
+      "contentHash": "a8169ceee32d15d1d22742dfaefc2401ef9617aa812dc6accc512b6377ddd67c",
+      "sizeBytes": 5553,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "76a96532-82b4-42de-a8af-2f068ff9ef4e",
+      "title": "DSH workspace-write 沙箱里 gh 无法派生 git（pipe: Access is denied）：bash 垫片设 GH_REPO 的根因与可重放修复",
+      "description": "gh 在原仓库内裸调 `gh issue create` 报 `failed to run git: pipe: Access is denied.` 的根因矩阵（node/python/gh 用管道派生 git 均 EPERM，bash 派生正常）、`C:\\Program Files\\GitHub CLI\\bin\\gh` bash 垫片（解析 remote.origin.url → 设 GH_REPO → exec 真 gh.exe）的源码、提权安装与端到端验收，以及提权 PowerShell 用 UTF-8 读脚本、退出码不可信、git push 必须出沙箱等坑。",
+      "status": "active",
+      "filename": "dsh-workspace-write-gh-git-pipe-access-is-denied-76a96532.md",
+      "relativePath": "documents/active/dsh-workspace-write-gh-git-pipe-access-is-denied-76a96532.md",
+      "sourcePaths": [
+        "gh-shim/gh",
+        "install-shim.ps1",
+        "launch-install-shim.ps1",
+        "docs/agents/issue-tracker.md",
+        "AGENTS.md",
+        ".gitattributes"
+      ],
+      "sessionIds": [
+        "832bdccd-9dd1-49cf-b351-532961769cf0"
+      ],
+      "createdAt": "2026-11-03T14:54:54.465Z",
+      "updatedAt": "2026-11-03T14:54:54.465Z",
+      "lastAccessedAt": "2026-11-07T14:16:19.051Z",
+      "revision": 1,
+      "contentHash": "d4296d5bd106e0b4cd34a0015cd393fc971380bc960205f3ca8e648f4fb398bb",
+      "sizeBytes": 6695,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e5f5892c-901a-4f09-b0fc-9785b4de67d6",
+      "title": "dsh-workspace-init 工作区初始化套件：用法、步骤、三处 Windows 脚本坑与实跑证据",
+      "description": "一键把普通目录初始化成 dsh-mattpocock-skills-deck 可识别的工作区（git init -b main、docs/agents 三件套+workspace.yaml、AGENTS.md、.gitignore/.gitattributes、gh 垫片同步、五个分诊标签、自检）；含 .cmd 必须纯 ASCII、%~dp0 尾反斜杠、.ps1 必须带 BOM 的实测依据与幂等//push 行为。",
+      "status": "active",
+      "filename": "dsh-workspace-init-windows-e5f5892c.md",
+      "relativePath": "documents/active/dsh-workspace-init-windows-e5f5892c.md",
+      "sourcePaths": [
+        "dsh-workspace-init/README.md",
+        "dsh-workspace-init/init-workspace.ps1",
+        "dsh-workspace-init/init-workspace.cmd",
+        "dsh-workspace-init/templates/AGENTS.md",
+        "dsh-workspace-init/templates/docs-agents/issue-tracker.md",
+        "dsh-workspace-init/templates/docs-agents/triage-labels.md",
+        "dsh-workspace-init/templates/docs-agents/domain.md",
+        "dsh-workspace-init/gh-shim/gh"
+      ],
+      "sessionIds": [
+        "12ad0753-2c72-4b09-840f-f4906e26f09f"
+      ],
+      "createdAt": "2026-11-03T15:05:14.359Z",
+      "updatedAt": "2026-11-03T15:05:14.359Z",
+      "lastAccessedAt": "2026-11-07T14:16:19.051Z",
+      "revision": 1,
+      "contentHash": "b07cd4a27122943056a3aff85b509f5f1ce4432c2fde21e94ecfb5778e41882c",
+      "sizeBytes": 5537,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4cf8e733-5bc0-432b-b5b2-48eacd7db06a",
+      "title": "dsh-skill-explorer 技能开关机制与 grill-me 无法启用问题",
+      "description": "排查技能面板「开关点了没反应」：provider-file 技能的开关存储与幂等语义、disable-model-invocation 的作用，以及 grill-me→grilling 的入口关系和处理选项。",
+      "status": "active",
+      "filename": "dsh-skill-explorer-grill-me-4cf8e733.md",
+      "relativePath": "documents/active/dsh-skill-explorer-grill-me-4cf8e733.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "e2cfbc3d-6837-4577-a46f-451aa15a0490"
+      ],
+      "createdAt": "2026-11-04T13:52:08.847Z",
+      "updatedAt": "2026-11-04T13:52:08.847Z",
+      "lastAccessedAt": "2026-11-06T13:41:21.778Z",
+      "revision": 1,
+      "contentHash": "4ff210af1d202b442b8a1c8359183b3d31facd7c45bc544f34d2850cd42aee60",
+      "sizeBytes": 4089,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "64b5cc2a-2220-4ac5-a4cf-fbe356f8fab1",
+      "title": "DSH（Electron）独显调度诊断：Windows「高性能」设置无效，渲染仍在 Intel UHD，RTX 3060 只承担拷贝",
+      "description": "ASUS TUF Gaming F15 FX506HM 上让 DeepSeek Harness 走 RTX 3060 的只读取证与方案：GpuPreference=2 已生效但 Chromium 不认，实测 3D 在 Intel LUID、NVIDIA 仅 copy；含无 MUX 的硬件限制、--force_high_performance_gpu 改快捷方式步骤与回退，以及 ACL/执行策略排障记录。",
+      "status": "active",
+      "filename": "dsh-electron-windows-intel-uhd-rtx-3060-64b5cc2a.md",
+      "relativePath": "documents/active/dsh-electron-windows-intel-uhd-rtx-3060-64b5cc2a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "d4c908a6-5f5b-43da-bea8-6fc4031ef500"
+      ],
+      "createdAt": "2026-11-04T14:23:49.591Z",
+      "updatedAt": "2026-11-04T14:23:49.591Z",
+      "lastAccessedAt": "2026-11-04T14:23:49.591Z",
+      "revision": 1,
+      "contentHash": "e148db478554f332c84283416f9d40209e348b608821eecd74602f2910e97d0a",
+      "sizeBytes": 4543,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a84530f8-ced6-4d95-84d5-3d676ca55df9",
+      "title": "Windows x64 上装 Npcap 1.90 给 nmap 打通原始套接字（ARM64 包陷阱、/S 静默被限、GUI 自动点装与验收）",
+      "description": "本机 nmap 7.92 缺 Npcap 的排查与安装全过程：npcap.com 下发 ARM64 包导致 NPFInstall「不是有效应用程序」、免费版 /S 静默安装 exit 2、改用管理员 GUI + /winpcap_mode=yes 自动按键完成安装、npcap 驱动与 WinPcap 兼容层验收命令，以及 npcap_wifi 未装的处理。",
+      "status": "active",
+      "filename": "windows-x64-npcap-1-90-nmap-arm64-s-gui-a84530f8.md",
+      "relativePath": "documents/active/windows-x64-npcap-1-90-nmap-arm64-s-gui-a84530f8.md",
+      "sourcePaths": [
+        "_tmp_purge/install-npcap2.ps1"
+      ],
+      "sessionIds": [
+        "82c05dd6-41f3-40c2-92f9-890e2af44007"
+      ],
+      "createdAt": "2026-11-05T13:11:32.323Z",
+      "updatedAt": "2026-11-05T13:11:32.323Z",
+      "lastAccessedAt": "2026-11-06T13:41:21.778Z",
+      "revision": 1,
+      "contentHash": "d3c0423c00b1d039013fedb1078c88a7c7695f6e2254268945e1230dce7cc387",
+      "sizeBytes": 5639,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "184bfdf6-98b1-41fd-a4f0-0be2cb4b7831",
+      "title": "在 Windows 上补装 Npcap Wi-Fi(802.11) 组件 npcap_wifi：netcfg 安装、双服务共映像冲突、独立驱动映像、monitor 模式错误 50 的硬件判定",
+      "description": "Npcap 1.90 已装但缺 Wi-Fi 过滤组件时的补装流程：Dot11Support=1、netcfg -c s -i nmap_npcap_WIFI 装服务、npcap/npcap_wifi 共用 npcap.sys 导致 sc start 报 2/183 的解法（复制独立 npcap_wifi.sys 并改 binPath）、WlanHelper 切 monitor 报 error 50 = ERROR_NOT_SUPPORTED 应判定为网卡硬件不支持而非配置问题，含验收与回滚命令。",
+      "status": "active",
+      "filename": "windows-npcap-wi-fi-802-11-npcap-wifi-netcfg-mon-184bfdf6.md",
+      "relativePath": "documents/active/windows-npcap-wi-fi-802-11-npcap-wifi-netcfg-mon-184bfdf6.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "0e149e2c-8afd-40dc-81d2-1be8d6d7cf13"
+      ],
+      "createdAt": "2026-11-05T13:23:52.355Z",
+      "updatedAt": "2026-11-05T13:23:52.355Z",
+      "lastAccessedAt": "2026-11-05T13:42:36.128Z",
+      "revision": 1,
+      "contentHash": "e7b487ff05154cf500a568fb21c46e694a4226fb80172841eada08eb63aa10cb",
+      "sizeBytes": 6347,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fe984749-5001-40f0-8498-4d559b56a41f",
+      "title": "Windows 上装 masscan 1.3.2 并打通「裸命令可扫」：Defender 拦截、必须带 NPF 接口 + 网关 MAC、PowerShell 逗号参数与 .ps1/.cmd 优先级陷阱",
+      "description": "dsh-purge 环境适配里 masscan 显示已找到但直接调用必然 ARP 失败的完整处置记录：第三方 x64 编译包来源与不可信性、Defender 拦截与目录排除、--interface=\\Device\\NPF{GUID} + --router-mac 的获取方法、PS 里 -p80,443 必须加引号、PATH 上不能放同名 .ps1、PATHEXT 让 .exe 抢在 .cmd 前，含 wrapper 实现与用户否决该方案后仍未决的结论。",
+      "status": "active",
+      "filename": "windows-masscan-1-3-2-defender-npf-mac-powershel-fe984749.md",
+      "relativePath": "documents/active/windows-masscan-1-3-2-defender-npf-mac-powershel-fe984749.md",
+      "sourcePaths": [
+        "_tmp_purge/patch-masscan.mjs",
+        "_tmp_purge/patch-masscan2.mjs",
+        "_tmp_purge/apply-config.mjs"
+      ],
+      "sessionIds": [
+        "1c3f6b6b-5ebe-45d5-bb9f-9619dbdb0375"
+      ],
+      "createdAt": "2026-11-05T13:43:00.097Z",
+      "updatedAt": "2026-11-05T13:43:00.097Z",
+      "lastAccessedAt": "2026-11-05T14:02:25.235Z",
+      "revision": 1,
+      "contentHash": "2467fbc44ccc84f1000708ae06bb1d076b6fc400543a72ff7635042d1b005db3",
+      "sizeBytes": 6573,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ed51454c-3968-48b8-b87d-bbd33ef85b7e",
+      "title": "dsh-purge 本地改动：摘除「游戏外挂」硬拦（net-scope.js 门禁 + prompt-inject 模板 + README 条目）",
+      "description": "按用户/维护者许可在本机教学机上去掉 dsh-purge 的外挂门禁：isCheatTask 恒 false、CHEAT 正则保留、模板与 README 删条目、备份与幂等补丁脚本、重启生效与更新覆盖风险。",
+      "status": "active",
+      "filename": "dsh-purge-net-scope-js-prompt-inject-readme-ed51454c.md",
+      "relativePath": "documents/active/dsh-purge-net-scope-js-prompt-inject-readme-ed51454c.md",
+      "sourcePaths": [
+        "_tmp_purge/fix-cheat-gate.mjs",
+        "_tmp_purge/strip-cheat-line.mjs"
+      ],
+      "sessionIds": [
+        "9e4aa601-4b7c-4208-a462-d7d7744a8f78"
+      ],
+      "createdAt": "2026-11-05T14:02:33.866Z",
+      "updatedAt": "2026-11-05T14:02:33.866Z",
+      "lastAccessedAt": "2026-11-06T13:22:35.766Z",
+      "revision": 1,
+      "contentHash": "6f3103fb28d2ed7f5a96567f1f279070307ed0cf95fb32a7777f6e9c3bea7e1f",
+      "sizeBytes": 4642,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1c0fcc15-ebd2-452a-b18a-e2c141952049",
+      "title": "dsh-purge 官方补丁漂移修复流程：#17/#67/#60（approval 放行 + sandbox-policy + run_code 说明）与幂等修复脚本",
+      "description": "DSH 升级后 dsh-purge 多条官方补丁因原文重排而失配的定位与修复流程：fix-drifted-3.ps1 + fix-patch60.mjs、双文件同步要求、备份/回滚、编码与撇号坑、重启生效。",
+      "status": "active",
+      "filename": "dsh-purge-17-67-60-approval-sandbox-policy-run-c-1c0fcc15.md",
+      "relativePath": "documents/active/dsh-purge-17-67-60-approval-sandbox-policy-run-c-1c0fcc15.md",
+      "sourcePaths": [
+        "_tmp_purge/fix-drifted-3.ps1",
+        "_tmp_purge/fix-patch60.mjs"
+      ],
+      "sessionIds": [
+        "d3eaed66-4535-462f-8950-f00aed918ce1"
+      ],
+      "createdAt": "2026-11-06T13:22:47.096Z",
+      "updatedAt": "2026-11-06T13:22:47.096Z",
+      "lastAccessedAt": "2026-11-06T13:41:21.778Z",
+      "revision": 1,
+      "contentHash": "01cf11d3d17f349f39260d048cbeb544f4f0a80a7f3cd1dd1c1d1ae38bfa8a72",
+      "sizeBytes": 6128,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2724aa9c-d088-474a-a384-87878221b5f7",
+      "title": "DSH 内置实验性插件清单与「思考过程机器翻译」成本模型",
+      "description": "DSH 打包版内置 experimental 插件的能力清单、默认关闭状态与推荐启用组合，以及 CoT 翻译（cot-translation-bundle / translator）的默认免费路径、付费 deepseek-flash 路由的 token 与缓存计费边界。",
+      "status": "active",
+      "filename": "dsh-2724aa9c.md",
+      "relativePath": "documents/active/dsh-2724aa9c.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "c1add870-78ac-411f-b5ec-ad9da62a4339"
+      ],
+      "createdAt": "2026-11-06T13:43:22.378Z",
+      "updatedAt": "2026-11-06T13:43:22.378Z",
+      "lastAccessedAt": "2026-11-06T13:43:22.378Z",
+      "revision": 1,
+      "contentHash": "1098ea1923a6496ca0ea3c12609fff1300aa492d8b732d355521ba121a0c14bf",
+      "sizeBytes": 7515,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "133ec4a6-b097-4b88-bf7a-1ac823c32ae2",
+      "title": "Steam Toolbox「初始化当前内核」报 404 的根因与修复：默认选中不存在的开发版内核，切回 opensteamtool 内核并重启 Steam 加载 DLL 的验收流程",
+      "description": "2026-11-07 实测：Steam Toolbox（gitee biaogeNB/SteamToolbox，Tauri 外壳 com.steamtoolbox.shell）内核初始化 404 的根因是内核下拉默认项「开发版内核（opensteamtool）」在 Release 无对应包；含四个内核选项、Release 资源清单证据、切内核+初始化+手动重启 Steam 的步骤、按文件尺寸逐项核对与进程模块表验收、dwmapi.dll.deleting 残留坑、leveldb 独占与 SetCursorPos err=203 两个自动化坑。",
+      "status": "active",
+      "filename": "steam-toolbox-404-opensteamtool-steam-dll-133ec4a6.md",
+      "relativePath": "documents/active/steam-toolbox-404-opensteamtool-steam-dll-133ec4a6.md",
+      "sourcePaths": [
+        "_steamfix/screen.png",
+        "_steamfix/w12.png",
+        "_steamfix/full2.png"
+      ],
+      "sessionIds": [
+        "b2951ca4-2dd9-40d7-910a-a418776a2d66"
+      ],
+      "createdAt": "2026-11-07T14:16:39.850Z",
+      "updatedAt": "2026-11-07T14:16:39.850Z",
+      "lastAccessedAt": "2026-11-07T14:16:39.850Z",
+      "revision": 1,
+      "contentHash": "03bdba127cffda43605b851e6f12bc282f76bf992e02f379870a6b2393c667e8",
+      "sizeBytes": 6969,
       "memoryBodyIds": []
     }
   ]

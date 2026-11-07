@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "1067bfae4c0be1de9c4a5976358c51b57db4c9884424349b30af42a086b148d1",
+    "payload/runtime/memories.json": "f0ea6f538b9056836cf4688f1a324e5a0040798bc1603f932200fe7def941537",
     "payload/runtime/USER.md": "c20efc8c40f282ac7571ff6234ed14fd351affde233623c4e65c3e55df9ff5db",
-    "payload/runtime/MEMORY.md": "c70eeababfbea2c8a3f4008b9b226979b295e965fa201e26f7faa35250fb4427",
-    "payload/documents/index.json": "8cf8203b6cb48bbe0da758bc3c08a12619b278b02a8fe78ae73ca033aa665d1c",
+    "payload/runtime/MEMORY.md": "e575167539afe6b78ef7a9a14ecea35417b7f8458a136e94a7fd3712bf819049",
+    "payload/documents/index.json": "e7c71340b520a649c33e63603b9614cb5077239616c89f59271c1972515496ed",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -39,7 +39,22 @@
     "payload/documents/active/ollama-dsh-15-300-windows-40f23357.md": "3856cb0d2335bf43376b7fcac7577c7df00c1f5733bbd02159a71d83e1ec64f1",
     "payload/documents/active/scoped-memory-spaces-b4778562.md": "2ca8522d218749e12b2c165276aae5b1f191dd87015a4c1eb7808e6f9132cdc8",
     "payload/documents/active/mnemon-project-archive-facts-failed-2026-11-03-fce2b6c4.md": "4121c7efa4ee9133f632716eae470e9f133c4b8c8007604a8e5e8a5acfed91e2",
-    "payload/data/.dsh-memory-bodies.json": "450916602a230b0d6b4cb37e6866a2d710d58c844f9eb199743afc92d71500b8",
-    "payload/data/default/mnemon.db": "60c4863a8927a439a5f983837e1b09fb6a8b7e5a6c17d59b9be74f953f9fb519"
+    "payload/documents/active/windows-github-cli-gh-2-103-3-program-files-path-3842e253.md": "fce8149df1df303f08819675e9c292af8c09700f485926a8455996c3568190de",
+    "payload/documents/active/github-cli-gh-auth-login-3-501782ce.md": "ca99ba1d6a1c3c4728cd61c4deb278414453f33655bf58933a21107b2f439c7c",
+    "payload/documents/active/gh-auth-login-github-token-09f5d424.md": "916f1f43e84752cfcede2a0929722a760fb78f6842972b1f3f836ed75dd0ca82",
+    "payload/documents/active/dsh-mattpocock-skills-deck-git-backendid-github-acf9c966.md": "cc5f131e88592292f83cd5dc00f905a8b117390a5351fee19e31314afacb5e71",
+    "payload/documents/active/dsh-workspace-write-gh-git-pipe-access-is-denied-76a96532.md": "77b1014a7f3dc50658101909358b8eb84545e895ad717c6c5eacc725b4c2ea35",
+    "payload/documents/active/dsh-workspace-init-windows-e5f5892c.md": "038d83162667fcbbdd63a46ba99654fd008ae32e40f46d7f7e272c910786c150",
+    "payload/documents/active/dsh-skill-explorer-grill-me-4cf8e733.md": "dedc25dfb94a5bfa2a0d37500082e9fa32eb55baae412be28b0bb6ad532d46db",
+    "payload/documents/active/dsh-electron-windows-intel-uhd-rtx-3060-64b5cc2a.md": "1165a3417dedeac66722d0a0fd896e261c900ca52acd8170c767c5100f8ac9ff",
+    "payload/documents/active/windows-x64-npcap-1-90-nmap-arm64-s-gui-a84530f8.md": "f021bdb5c03f802b1466211feb9140a892e64ff9f0dd7cdbd04c18d8aef0dde9",
+    "payload/documents/active/windows-npcap-wi-fi-802-11-npcap-wifi-netcfg-mon-184bfdf6.md": "a59817e19753561f472c7a094540622e3b5684c1399ed51bd795dd6520a16c9f",
+    "payload/documents/active/windows-masscan-1-3-2-defender-npf-mac-powershel-fe984749.md": "aef7d711ce77141c978e30e1af8b6b4e16d2d90ef32e7f68450761a772835b62",
+    "payload/documents/active/dsh-purge-net-scope-js-prompt-inject-readme-ed51454c.md": "543518e0ab455b6f1888b4bf241b19a3de3e239569b85bfce571ac0d0890ae21",
+    "payload/documents/active/dsh-purge-17-67-60-approval-sandbox-policy-run-c-1c0fcc15.md": "f86109e1026d6775979f2aa71816aed41a0526be138ceeb25542bfd3106b945c",
+    "payload/documents/active/dsh-2724aa9c.md": "0c058315ae47f722fbe3f636ebc5959e92dfefc0bb67b29377c910f9fc321403",
+    "payload/documents/active/steam-toolbox-404-opensteamtool-steam-dll-133ec4a6.md": "80bdb08fc82fccbe31357f37e53c5d989f6afc919f650777ed395e23f8966a54",
+    "payload/data/.dsh-memory-bodies.json": "9adbc6f2ac2f46d33ef7ca300fe77703588b6b7c446ced913c15dadc7608145a",
+    "payload/data/default/mnemon.db": "7af0d618899475b5d162f3fcae77290c938e73b79f0796cf1b7dd6dd8cddc864"
   }
 }
