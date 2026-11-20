@@ -20,7 +20,7 @@
       ],
       "createdAt": "2026-10-23T12:42:15.912Z",
       "updatedAt": "2026-10-23T12:42:15.912Z",
-      "lastAccessedAt": "2026-11-06T13:43:08.100Z",
+      "lastAccessedAt": "2026-11-15T09:59:26.673Z",
       "revision": 1,
       "contentHash": "da6ac9a17c79986a6353a355f257579c3f12299aa09913a896202f00d99d3d0f",
       "sizeBytes": 4444,
@@ -47,7 +47,7 @@
       ],
       "createdAt": "2026-10-23T14:14:08.738Z",
       "updatedAt": "2026-10-23T14:14:08.738Z",
-      "lastAccessedAt": "2026-11-05T14:02:25.235Z",
+      "lastAccessedAt": "2026-11-16T13:06:36.093Z",
       "revision": 1,
       "contentHash": "ebfb574b42106f3f4c984f83dbd5f685d63b4fdad6e219c9763e72d136e3ed73",
       "sizeBytes": 5613,
@@ -135,7 +135,7 @@
       ],
       "createdAt": "2026-10-24T03:15:27.562Z",
       "updatedAt": "2026-10-24T03:15:27.562Z",
-      "lastAccessedAt": "2026-11-02T12:44:34.656Z",
+      "lastAccessedAt": "2026-11-16T13:46:47.185Z",
       "revision": 1,
       "contentHash": "90e7d1e61ff03497a66a8201fa9b258f6edb216582419e2b78807249d6e08060",
       "sizeBytes": 6470,
@@ -206,7 +206,7 @@
       ],
       "createdAt": "2026-10-24T08:22:35.130Z",
       "updatedAt": "2026-10-24T08:22:35.130Z",
-      "lastAccessedAt": "2026-11-05T13:42:36.128Z",
+      "lastAccessedAt": "2026-11-15T18:51:58.608Z",
       "revision": 1,
       "contentHash": "86f3c207b2eb33d7824f20c444664f7cd4e482755c4b2bc9c2bf7ac06c961aa1",
       "sizeBytes": 5824,
@@ -225,7 +225,7 @@
       ],
       "createdAt": "2026-10-24T08:38:09.458Z",
       "updatedAt": "2026-10-24T08:38:09.458Z",
-      "lastAccessedAt": "2026-11-03T14:03:45.089Z",
+      "lastAccessedAt": "2026-11-08T13:26:29.464Z",
       "revision": 1,
       "contentHash": "ea0da4b88c92b4dcadba638a745ea75cba5c1aa6766252403a4426adc420262c",
       "sizeBytes": 5677,
@@ -244,7 +244,7 @@
       ],
       "createdAt": "2026-10-24T09:26:13.411Z",
       "updatedAt": "2026-10-24T09:26:13.411Z",
-      "lastAccessedAt": "2026-11-05T13:42:36.128Z",
+      "lastAccessedAt": "2026-11-15T13:45:42.221Z",
       "revision": 1,
       "contentHash": "d9eff6f6a61608b1a53df90e9b533be6597609aced81bf23cccbe96706f8b650",
       "sizeBytes": 5532,
@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-10-24T10:11:30.036Z",
       "updatedAt": "2026-10-24T10:11:30.036Z",
-      "lastAccessedAt": "2026-10-24T15:42:32.186Z",
+      "lastAccessedAt": "2026-11-15T09:16:13.184Z",
       "revision": 1,
       "contentHash": "33e113dae37296a0d8c7773646f07e64d3181b7a9952f8a9ceee5f5fdeebcb1b",
       "sizeBytes": 4208,
@@ -361,7 +361,7 @@
       ],
       "createdAt": "2026-10-24T11:23:50.627Z",
       "updatedAt": "2026-10-24T11:23:50.627Z",
-      "lastAccessedAt": "2026-11-05T13:38:57.925Z",
+      "lastAccessedAt": "2026-11-08T14:21:05.455Z",
       "revision": 1,
       "contentHash": "510cd2d54a1109683ec83fa86b089afdd9978754064cbd1c6c5b75637d09373d",
       "sizeBytes": 5990,
@@ -380,7 +380,7 @@
       ],
       "createdAt": "2026-10-24T11:28:50.825Z",
       "updatedAt": "2026-10-24T11:28:50.825Z",
-      "lastAccessedAt": "2026-11-04T14:09:21.930Z",
+      "lastAccessedAt": "2026-11-08T13:26:29.464Z",
       "revision": 1,
       "contentHash": "9ae915f0ec11474ef408c500f89217a36c81fac54bd0acba07bf147ae31dccb9",
       "sizeBytes": 3979,
@@ -399,7 +399,7 @@
       ],
       "createdAt": "2026-10-24T11:33:50.380Z",
       "updatedAt": "2026-10-24T11:33:50.380Z",
-      "lastAccessedAt": "2026-11-04T14:09:21.930Z",
+      "lastAccessedAt": "2026-11-15T12:34:51.696Z",
       "revision": 1,
       "contentHash": "f15376c6c7ae41f14692779b4b3391b66f2d45808323ed2707eae85b404859b3",
       "sizeBytes": 6420,
@@ -420,7 +420,7 @@
       ],
       "createdAt": "2026-10-24T11:41:55.761Z",
       "updatedAt": "2026-10-24T11:41:55.761Z",
-      "lastAccessedAt": "2026-11-06T13:22:35.766Z",
+      "lastAccessedAt": "2026-11-09T05:06:03.160Z",
       "revision": 1,
       "contentHash": "d47f223c23caf87a89e2f6d04cf12c6cd195ac99ec7ec2d1a205ed7ea711cfb7",
       "sizeBytes": 5091,
@@ -443,7 +443,7 @@
       ],
       "createdAt": "2026-10-24T14:38:18.934Z",
       "updatedAt": "2026-10-24T14:38:18.934Z",
-      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
+      "lastAccessedAt": "2026-11-15T13:12:48.549Z",
       "revision": 1,
       "contentHash": "5f5e28691bb8fe1d3c96aaf561af088bf9cbc1f395503ed65722688a0992948e",
       "sizeBytes": 4775,
@@ -464,7 +464,7 @@
       ],
       "createdAt": "2026-10-24T16:04:00.435Z",
       "updatedAt": "2026-10-24T16:04:00.435Z",
-      "lastAccessedAt": "2026-10-24T16:04:00.435Z",
+      "lastAccessedAt": "2026-11-15T13:12:48.549Z",
       "revision": 1,
       "contentHash": "e032d93cf1cb37811312ea31389de3d76e2a83a9833af15d84d3e1a098d1c6ad",
       "sizeBytes": 5631,
@@ -614,7 +614,7 @@
       ],
       "createdAt": "2026-11-02T13:46:37.181Z",
       "updatedAt": "2026-11-02T13:46:37.181Z",
-      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
+      "lastAccessedAt": "2026-11-16T13:46:47.185Z",
       "revision": 1,
       "contentHash": "520516d2d1442e42cfbe5432d120865a6fbd955fb3e3099252909c181b730154",
       "sizeBytes": 6811,
@@ -846,7 +846,7 @@
       ],
       "createdAt": "2026-11-03T14:36:33.182Z",
       "updatedAt": "2026-11-03T14:36:33.182Z",
-      "lastAccessedAt": "2026-11-07T14:16:19.051Z",
+      "lastAccessedAt": "2026-11-15T09:54:00.985Z",
       "revision": 1,
       "contentHash": "a8169ceee32d15d1d22742dfaefc2401ef9617aa812dc6accc512b6377ddd67c",
       "sizeBytes": 5553,
@@ -919,7 +919,7 @@
       ],
       "createdAt": "2026-11-04T13:52:08.847Z",
       "updatedAt": "2026-11-04T13:52:08.847Z",
-      "lastAccessedAt": "2026-11-06T13:41:21.778Z",
+      "lastAccessedAt": "2026-11-15T09:33:31.486Z",
       "revision": 1,
       "contentHash": "4ff210af1d202b442b8a1c8359183b3d31facd7c45bc544f34d2850cd42aee60",
       "sizeBytes": 4089,
@@ -938,7 +938,7 @@
       ],
       "createdAt": "2026-11-04T14:23:49.591Z",
       "updatedAt": "2026-11-04T14:23:49.591Z",
-      "lastAccessedAt": "2026-11-04T14:23:49.591Z",
+      "lastAccessedAt": "2026-11-16T13:06:36.093Z",
       "revision": 1,
       "contentHash": "e148db478554f332c84283416f9d40209e348b608821eecd74602f2910e97d0a",
       "sizeBytes": 4543,
@@ -1023,7 +1023,7 @@
       ],
       "createdAt": "2026-11-05T14:02:33.866Z",
       "updatedAt": "2026-11-05T14:02:33.866Z",
-      "lastAccessedAt": "2026-11-06T13:22:35.766Z",
+      "lastAccessedAt": "2026-11-16T13:06:36.093Z",
       "revision": 1,
       "contentHash": "6f3103fb28d2ed7f5a96567f1f279070307ed0cf95fb32a7777f6e9c3bea7e1f",
       "sizeBytes": 4642,
@@ -1045,7 +1045,7 @@
       ],
       "createdAt": "2026-11-06T13:22:47.096Z",
       "updatedAt": "2026-11-06T13:22:47.096Z",
-      "lastAccessedAt": "2026-11-06T13:41:21.778Z",
+      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
       "revision": 1,
       "contentHash": "01cf11d3d17f349f39260d048cbeb544f4f0a80a7f3cd1dd1c1d1ae38bfa8a72",
       "sizeBytes": 6128,
@@ -1064,7 +1064,7 @@
       ],
       "createdAt": "2026-11-06T13:43:22.378Z",
       "updatedAt": "2026-11-06T13:43:22.378Z",
-      "lastAccessedAt": "2026-11-06T13:43:22.378Z",
+      "lastAccessedAt": "2026-11-15T18:51:58.608Z",
       "revision": 1,
       "contentHash": "1098ea1923a6496ca0ea3c12609fff1300aa492d8b732d355521ba121a0c14bf",
       "sizeBytes": 7515,
@@ -1087,10 +1087,879 @@
       ],
       "createdAt": "2026-11-07T14:16:39.850Z",
       "updatedAt": "2026-11-07T14:16:39.850Z",
-      "lastAccessedAt": "2026-11-07T14:16:39.850Z",
+      "lastAccessedAt": "2026-11-17T14:05:04.545Z",
       "revision": 1,
       "contentHash": "03bdba127cffda43605b851e6f12bc282f76bf992e02f379870a6b2393c667e8",
       "sizeBytes": 6969,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ed0189e5-57f5-436e-b2f2-5c343a28ca75",
+      "title": "本机技能来源盘点：dsh-mnemon 生成 vs 外部下载的账本判定法（用户级 35 + 项目级 10）",
+      "description": "以 ~/.mnemon/skills/ledger.json 的 installs/versions/suggestions、SHA256 与账本版本哈希比对、_meta.json 商店元数据、repositories.json 跟踪仓库、.trash 时间戳为证据链，判定 ~/.dsh/skills 下每个技能是 mnemon 演化生成、外部下载，还是混血；含三处易错点。",
+      "status": "active",
+      "filename": "dsh-mnemon-vs-35-10-ed0189e5.md",
+      "relativePath": "documents/active/dsh-mnemon-vs-35-10-ed0189e5.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-f4f8fbab-18c4-4baf-9ba9-8ba6619d5dca"
+      ],
+      "createdAt": "2026-11-08T13:26:47.515Z",
+      "updatedAt": "2026-11-08T13:26:47.515Z",
+      "lastAccessedAt": "2026-11-09T04:48:14.810Z",
+      "revision": 1,
+      "contentHash": "d9b6ac367cd1cf4b76cec5e20200fbab7c5de039acb5157d56d0c7178f062117",
+      "sizeBytes": 5459,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9669d66d-a64e-4366-ac5e-7f2d90faae82",
+      "title": "dsh-skills-manager 更新技能显示「同名冲突」的根因与安全解法（以 caveman 为例）",
+      "description": "排查 dsh-skills-manager 1.1.x 仓库技能无法更新、状态恒为「同名冲突」：根因是 repositories.json 的 installs 账本为空（技能由别的路径写入），源码证据（repositories.js 484/497/918/593、CHANGELOG 1.1.15），以及「移走→刷新仓库→重装登记→此后可更新」的正规流程与手工补账本的失效原因。",
+      "status": "active",
+      "filename": "dsh-skills-manager-caveman-9669d66d.md",
+      "relativePath": "documents/active/dsh-skills-manager-caveman-9669d66d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-fb21ddc5-5e12-4366-a921-c2c2b5259976"
+      ],
+      "createdAt": "2026-11-08T13:37:32.238Z",
+      "updatedAt": "2026-11-08T13:37:32.238Z",
+      "lastAccessedAt": "2026-11-15T12:33:13.547Z",
+      "revision": 1,
+      "contentHash": "1edba1ef445f16fb599d00d988bf1c20bffd7e6628cde6f01710ef7d0ddc8efd",
+      "sizeBytes": 5625,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0cabe6b4-538b-4eae-825c-335c513b7962",
+      "title": "dsh-skills-manager 批量添加仓库订阅：直接 import lib/repositories.js 的操作流程与 ppt-master 1000 文件上限排除",
+      "description": "把 6 个 GitHub 技能源加进 dsh-skills-manager 的可复用做法：REST 401（桌面版走 Electron IPC）→ 直接 import 插件模块调用 add()/refresh()，备份与校验命令，7 仓库 55 技能的最终状态，以及 hugohe3/ppt-master 因单技能 13090 文件触及 1e3 硬上限被移除的判定依据。",
+      "status": "active",
+      "filename": "dsh-skills-manager-import-lib-repositories-js-pp-0cabe6b4.md",
+      "relativePath": "documents/active/dsh-skills-manager-import-lib-repositories-js-pp-0cabe6b4.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-f011ef8e-b20a-4d05-8a9b-13e14b8c4ee4"
+      ],
+      "createdAt": "2026-11-08T14:21:27.310Z",
+      "updatedAt": "2026-11-08T14:21:27.310Z",
+      "lastAccessedAt": "2026-11-09T05:55:11.342Z",
+      "revision": 1,
+      "contentHash": "2cc8311b323e73cb5f6f956073505661e1c52714d3538d11d90ff59c3642e311",
+      "sizeBytes": 6423,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d7ef06c4-21b0-47a6-8785-2efaf3d91ff0",
+      "title": "本机 14 个同名技能的逐文件 sha256 审计结果与分组处置方案（A/B/C）",
+      "description": "对 dsh-skills-manager 中 8 个仓库订阅、14 个与本地同名的技能做逐文件 sha256 比对，得出 8 SAME / 6 DIFF 分组（含 qrcode 1530→3、baoyu 10 处本地修补），并论证「不移动文件只补登记」为何不可行（repositories.js:918/484），给出方案 A/B/C 与执行顺序。",
+      "status": "active",
+      "filename": "14-sha256-a-b-c-d7ef06c4.md",
+      "relativePath": "documents/active/14-sha256-a-b-c-d7ef06c4.md",
+      "sourcePaths": [
+        "AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a472c6e1-d5e0-435d-aa9e-4f407a99f687"
+      ],
+      "createdAt": "2026-11-09T04:48:41.858Z",
+      "updatedAt": "2026-11-09T04:48:41.858Z",
+      "lastAccessedAt": "2026-11-15T10:35:07.398Z",
+      "revision": 1,
+      "contentHash": "5e0c3a53bec74d91473591e79de491e0f2b5b39a59c8d92617abf4bf85b6d1cb",
+      "sizeBytes": 7513,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f91be7be-4a0e-479d-9fa8-2edf8479107f",
+      "title": "dsh-skills-manager 13 个技能补登记后的更新/漂移/回滚语义与 caveman、grill-me 换上游实测",
+      "description": "补账执行结果（installs 0→13、8 仓库、备份目录），repository-updates.js 的 prepare/replace 控制流（localModified:107、overwrite 拦截:112、备份改名:131-132、rollback 校验:88-94），baoyu-slide-deck 改回本地版后长期 DRIFTED、caveman 三档仅 YAML 折叠差异、grill-me 换上游丢失自动触发，以及开销评估与未装的三档附带技能。",
+      "status": "active",
+      "filename": "dsh-skills-manager-13-caveman-grill-me-f91be7be.md",
+      "relativePath": "documents/active/dsh-skills-manager-13-caveman-grill-me-f91be7be.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-0bf89318-5cf8-4656-a274-85bc9140a32a"
+      ],
+      "createdAt": "2026-11-09T05:06:28.227Z",
+      "updatedAt": "2026-11-09T05:06:28.227Z",
+      "lastAccessedAt": "2026-11-15T12:33:13.547Z",
+      "revision": 1,
+      "contentHash": "b4a2391bc8630e6fce6c691c91ab7b99a800a3c5b4fa13917aa88e83d6345357",
+      "sizeBytes": 7181,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d971bbdd-9eb6-4574-9944-6570c44f5ea8",
+      "title": "grill-me 恢复自动触发（本地补丁 + 幂等修复脚本）与 skills-manager 备份/占用实测清理",
+      "description": "把上游 grill-me 改回模型可自动触发的两处必要改动与幂等脚本 restore-grill-me-auto.mjs，以及 skills-manager 备份生成时机（仅 update 写 repository-backups）、手工备份核对后删除的实测数字、各目录占用与安全清理命令。",
+      "status": "active",
+      "filename": "grill-me-skills-manager-d971bbdd.md",
+      "relativePath": "documents/active/grill-me-skills-manager-d971bbdd.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-24477cf2-74a3-499a-8bbf-b56f2b37c0ba"
+      ],
+      "createdAt": "2026-11-09T05:19:57.907Z",
+      "updatedAt": "2026-11-09T05:19:57.907Z",
+      "lastAccessedAt": "2026-11-15T09:33:31.486Z",
+      "revision": 1,
+      "contentHash": "7097d16f087844f6080a9f60f6738278429776ae6f11ef1ef68ecf5ba3efce5b",
+      "sizeBytes": 5910,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4d600b1b-61fb-4ba3-8dc4-b8ba1da4ed15",
+      "title": "DSH 技能触发机制实测：无自动触发，只有 /skill-name 手势注入与模型主动调用",
+      "description": "从 dsh-tool-skill/lib/index.js 反查技能被调用的两条路径（SKILL_GESTURE 正则与 pre-step 注入、模型读目录主动调 skill 工具），catalog digest 去重与 500 字符截断，以及\"技能从不被调用\"的四个成因与压缩目录、改写首句、项目指令强制扫描的处置方案。",
+      "status": "active",
+      "filename": "dsh-skill-name-4d600b1b.md",
+      "relativePath": "documents/active/dsh-skill-name-4d600b1b.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-21fe9e66-1910-4ae1-9d65-1e434523d50f"
+      ],
+      "createdAt": "2026-11-09T05:55:27.361Z",
+      "updatedAt": "2026-11-09T05:55:27.361Z",
+      "lastAccessedAt": "2026-11-15T09:54:00.985Z",
+      "revision": 1,
+      "contentHash": "628e0270b4cb7f2e44f1970ee0ce121f850cd0366749cb7868db0cb600a88859",
+      "sizeBytes": 5456,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9e8fe69f-7d41-466f-a7fe-82bd23580fd6",
+      "title": "被控服务/公网通 APK 授权闸门本地补丁实测（LicenseManager + TunnelApi，apktool→uber-apk-signer）",
+      "description": "对 com.xlfd.gongwangtong 1.3.0 客户端做四处 smali 补丁解除本地授权限制的完整流程、精确方法位置、重建签名校验结果，以及服务端按 device_id 403 的实测证据与自建 nps 服务端替代路线。",
+      "status": "active",
+      "filename": "apk-licensemanager-tunnelapi-apktool-uber-apk-si-9e8fe69f.md",
+      "relativePath": "documents/active/apk-licensemanager-tunnelapi-apktool-uber-apk-si-9e8fe69f.md",
+      "sourcePaths": [
+        "gwt_crack/out/smali_classes2/com/xlfd/gongwangtong/license/TunnelApi.smali",
+        "gwt_crack/out/smali_classes2/com/xlfd/gongwangtong/license/LicenseManager.smali",
+        "gwt_crack/out/smali_classes2/com/xlfd/gongwangtong/PreferencesKey.smali",
+        "gwt_crack/signed2/patched2-aligned-debugSigned.apk"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-ef71ca90-d49d-4418-a1ce-33f60e21edc5"
+      ],
+      "createdAt": "2026-11-15T02:09:06.536Z",
+      "updatedAt": "2026-11-15T02:09:06.536Z",
+      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "revision": 1,
+      "contentHash": "c1d9949c4a560c15c40aa43bbbea3e9bc485fc690c1876e6cd033a74062df49c",
+      "sizeBytes": 6516,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d5d22e08-363e-4c42-a3e0-978d3dd20b38",
+      "title": "DSH 技能目录瘦身实操与调用率基线（85→26 白名单、oh-story provider 补丁、prompt-inject 路由段、2026-11 版本 office/dsh-doc 合并）",
+      "description": "记录 2026-11 对 DSH 技能目录的瘦身操作（85 个 SKILL.md 扫描、26 条白名单、~96 条 disable-model-invocation）、oh-story provider 的 invocation 补丁、prompt-inject.md 加的 SKILL ROUTING 段、1117 个会话的调用率基线（40 次/23 个技能），以及新版 office→单技能+三工具、official-plugins→dsh-doc、personalized-pages 移除的排查结论与回滚方式。",
+      "status": "active",
+      "filename": "dsh-85-26-oh-story-provider-prompt-inject-2026-1-d5d22e08.md",
+      "relativePath": "documents/active/dsh-85-26-oh-story-provider-prompt-inject-2026-1-d5d22e08.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-1486787d-3014-49e0-aa4e-3c71694d033e"
+      ],
+      "createdAt": "2026-11-15T09:16:36.837Z",
+      "updatedAt": "2026-11-15T09:16:36.837Z",
+      "lastAccessedAt": "2026-11-16T13:06:36.093Z",
+      "revision": 1,
+      "contentHash": "b9979204f64d513dd5d5518614c9642d6e0dbe149564c948204e0edbded33e02",
+      "sizeBytes": 8885,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a931d76f-6c85-4ac6-abc1-c60409311523",
+      "title": "dsh-skill-router 设计共识：pre-step 关键词匹配并注入 SKILL.md（Q1–Q11 决策、护栏与实测依据）",
+      "description": "为“技能从不被自动调用”设计的本地插件 dsh-skill-router 的方案共识：通道强度、目录取数、匹配引擎、可选范围、去重配额、护栏观测、目录同步与手动新增技能识别，含 7+4 题取舍、代码落点与三条未验证风险。承接 4d600b1b 的机制实测。",
+      "status": "active",
+      "filename": "dsh-skill-router-pre-step-skill-md-q1-q11-a931d76f.md",
+      "relativePath": "documents/active/dsh-skill-router-pre-step-skill-md-q1-q11-a931d76f.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-dc111793-cd36-42a3-a240-bc383d093452"
+      ],
+      "createdAt": "2026-11-15T09:33:49.367Z",
+      "updatedAt": "2026-11-15T09:33:49.367Z",
+      "lastAccessedAt": "2026-11-16T10:54:50.398Z",
+      "revision": 1,
+      "contentHash": "0ff3cdad56ae889208a36adc24c5fb18ce3fe3d357091aaa04494c1d9600ac69",
+      "sizeBytes": 8481,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "65b5146b-237e-4e0d-8e76-d5b34504bae7",
+      "title": "dsh-skill-router 落地实现：8 文件插件、打分与护栏参数、31+16 用例全绿、待重启验证真注入",
+      "description": "dsh-skill-router 从设计共识到实际装箱的结果记录：agent/pre-step 打分注入链路、config/state/score/render/log 模块职责与关键数值（0.3/0.52/1.45/2.2/1.6/0.5^count 14 天半衰）、会话去重与每轮配额、skill_router 工具动作、autoPenalty 与轮次指纹两个修复、测试结论与三条未验证风险、重启后验收判据与别名表维护口子。承接 a931d76f 的设计共识。",
+      "status": "active",
+      "filename": "dsh-skill-router-8-31-16-65b5146b.md",
+      "relativePath": "documents/active/dsh-skill-router-8-31-16-65b5146b.md",
+      "sourcePaths": [
+        "_router_test/test.mjs",
+        "_router_test/e2e.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-029b5285-5007-4e8b-9abd-1347b934b2f3"
+      ],
+      "createdAt": "2026-11-15T09:54:13.910Z",
+      "updatedAt": "2026-11-15T09:54:13.910Z",
+      "lastAccessedAt": "2026-11-16T11:09:48.387Z",
+      "revision": 1,
+      "contentHash": "3d3b07f8323dd1f38eeef0b64abd2533a6bf5c3f45f61dea4c7cd3a356b58f61",
+      "sizeBytes": 6802,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "210758ed-6b28-4f71-93fe-c30e1ccbd78e",
+      "title": "DSH plugin-manager 把本地插件判成 not-a-bundle / 未运行：dsh.bundle 契约与插件自带 patch 写法",
+      "description": "诊断 desktop profile 里 link 进 node_modules 的插件在插件管理页显示 not-a-bundle/未运行 的根因（manifest.dsh.bundle 缺失，lib/index.js:869），给出 package.json dsh 字段契约、插件自带 patch「只声明 - id 不 insert」的写法、manager 的 PROTECTED/HIDDEN/EXTENSION bundle 名单与错误码索引，附 dsh-skill-router 的已执行修复与未验证项。",
+      "status": "active",
+      "filename": "dsh-plugin-manager-not-a-bundle-dsh-bundle-patch-210758ed.md",
+      "relativePath": "documents/active/dsh-plugin-manager-not-a-bundle-dsh-bundle-patch-210758ed.md",
+      "sourcePaths": [
+        "dsh/node_modules/@deepseek-ai/dsh-plugin-manager/lib/index.js",
+        "dsh/node_modules/@deepseek-ai/dsh-official-bundles/src/plugin-manager.ts",
+        "dsh/node_modules/@deepseek-ai/dsh-client-ui-plugin-manager/locale/zh.json"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a38d4307-c392-4b4e-a2ae-b8bc86654a75"
+      ],
+      "createdAt": "2026-11-15T09:59:51.127Z",
+      "updatedAt": "2026-11-15T09:59:51.127Z",
+      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
+      "revision": 1,
+      "contentHash": "65297d6632266840b25a8b7d5bac11bfecc87da36830b20a5f3fd7c7ab2caaae",
+      "sizeBytes": 7876,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bf0c10f3-4a41-4c53-9fcb-c16b7f4cd3ed",
+      "title": "dsh-skill-router 自学习别名系统：Q1–Q9 决策共识（静态推导+历史信号、候选池分级、污点淘汰）",
+      "description": "在 a931d76f 的既有路由设计之上，新增“别名自动化与自学习”这一层的九项决策：来源/代价/存储/种子、可信信号筛选、离线整理触发、候选词只到 hint、切断自我强化、污点式手写词淘汰，含被否方案的理由与两处未验证数字。",
+      "status": "active",
+      "filename": "dsh-skill-router-q1-q9-bf0c10f3.md",
+      "relativePath": "documents/active/dsh-skill-router-q1-q9-bf0c10f3.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-0e3a7299-0fb0-4796-b390-7fdbebbe36fd"
+      ],
+      "createdAt": "2026-11-15T10:30:42.379Z",
+      "updatedAt": "2026-11-15T10:30:42.379Z",
+      "lastAccessedAt": "2026-11-15T12:26:50.788Z",
+      "revision": 1,
+      "contentHash": "4ec22929996bfd58d33f959290dd886adb950a64ae01a61b1a22dd9b0ed67a56",
+      "sizeBytes": 5345,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cf66f51b-8b83-459e-aebc-d5b87870759c",
+      "title": "dsh-skill-router 自学习别名（Q10 定案 + 三步落地计划）：ctx.llm 实测可用、teach/learnt/learn/forget 四动作、双份代码目录联接合并",
+      "description": "承接 bf0c10f3 的 Q1–Q9 决策与 65b5146b 的基础实现，记录 Q10“能否真调模型”的实测定案（ctx.llm.stream + text-delta、agentDefaultModel.currentSelection、pre-step 自带 modelSelection）、自学习功能的三步执行顺序（先探针后开发最后合并装机）、文件级改动表、四个新工具动作、8 条测试路径、以及 node_modules 与 plugin-sources 两份代码未合并这个必须先解决的前置问题。",
+      "status": "active",
+      "filename": "dsh-skill-router-q10-ctx-llm-teach-learnt-learn--cf66f51b.md",
+      "relativePath": "documents/active/dsh-skill-router-q10-ctx-llm-teach-learnt-learn--cf66f51b.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router",
+        "node_modules/dsh-skill-router"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-00874691-8717-49f2-9076-79828830a6c7"
+      ],
+      "createdAt": "2026-11-15T10:35:21.540Z",
+      "updatedAt": "2026-11-15T10:35:21.540Z",
+      "lastAccessedAt": "2026-11-16T11:09:48.387Z",
+      "revision": 1,
+      "contentHash": "ecf99421fe96b796059c45d782fb94a47d3261563cc9bbda8f3bb0366ad41d6b",
+      "sizeBytes": 6436,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "64dcabb2-dda3-45d8-b112-1f58fd981cb1",
+      "title": "dsh-skill-router 自学习层已实现：四表别名池、hint 档候选、硬链接同步坑、21+31 用例全绿待重启验收",
+      "description": "记录自学习别名层从计划到落地的执行结果：learn.js/distill.js/index.js 增补与四表结构（正式/候选/污点/禁用，3 次验证晋升、3 次污点淘汰、上限 6/技能）、三个关键设计判断（候选只到 hint 破死锁、验证解耦 lastInjected、自调且未注入才算正样本）、无 llm 时零生成的理由、两份代码目录硬链接导致 cpSync ERR_FS_CP_EINVAL 的修法、host 插件无 watcher 必须重启、测试 21/0 与 31/0、重启后三个待验证点。承接 cf66f51b 的计划、bf0c10f3 的 Q1–Q9、65b5146b 的基线路由。",
+      "status": "active",
+      "filename": "dsh-skill-router-hint-21-31-64dcabb2.md",
+      "relativePath": "documents/active/dsh-skill-router-hint-21-31-64dcabb2.md",
+      "sourcePaths": [
+        "node_modules/dsh-skill-router",
+        "plugin-sources/dsh-skill-router",
+        "_router_test/e2e2.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-8a3a9d07-255a-4a4a-9837-f2933f1433fa"
+      ],
+      "createdAt": "2026-11-15T11:52:12.014Z",
+      "updatedAt": "2026-11-15T11:52:12.014Z",
+      "lastAccessedAt": "2026-11-16T11:09:48.387Z",
+      "revision": 1,
+      "contentHash": "4112eb4ac2eeef5ce663ac788c8e78b85754eb5e5dd84889d7ed0ae939c0b217",
+      "sizeBytes": 6245,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b7aa9a28-b19c-49c3-8611-079a77dbaac7",
+      "title": "dsh-skill-router 技能组（groups）上线 + 日志真实性重构：inject-group、隐藏技能可注入、commit(over) 拦截点回写",
+      "description": "记录「一句话带出多个技能」的技能组机制落地：groups 配置与匹配口径、绕过 maxPerTurn:1、经 ctx.skills.get 注入 disable-model-invocation 隐藏技能、inject-group 日志形状；以及日志会撒谎的顺序 bug 根因与 commit(over) 修法、distill 预算 2400 诊断；含实测数字与三个待验点，承接 64dcabb2。",
+      "status": "active",
+      "filename": "dsh-skill-router-groups-inject-group-commit-over-b7aa9a28.md",
+      "relativePath": "documents/active/dsh-skill-router-groups-inject-group-commit-over-b7aa9a28.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router",
+        "_router_test/e2e2.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-be772a9b-b5fc-4add-91eb-2fab1a09b840"
+      ],
+      "createdAt": "2026-11-15T12:09:19.856Z",
+      "updatedAt": "2026-11-15T12:09:19.856Z",
+      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "revision": 1,
+      "contentHash": "b7701f0a61f4b06510c61f1945c569c152013914c04e56ac01c047d4cb099b3c",
+      "sizeBytes": 8260,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f15f43f3-f04d-47db-9ca7-3c0971f9f2f7",
+      "title": "dsh-skill-router 场景化技能加载（scenes.json）设计契约与真实实现状态",
+      "description": "记录「按场景自动加载技能」的 /grilling 设计树已定决策（Q1–Q15 真实用户答案）、待答的 Q16–Q19、冷启动场景表草案，以及文件系统复核得到的真实状态（场景代码尚未存在）与父会话编造叙事的证据告警。承接 b7aa9a28 的 groups 技能组。",
+      "status": "active",
+      "filename": "dsh-skill-router-scenes-json-f15f43f3.md",
+      "relativePath": "documents/active/dsh-skill-router-scenes-json-f15f43f3.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router",
+        "_router_test/e2e2.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-01c82772-d833-482d-859d-a8b86f5267b6"
+      ],
+      "createdAt": "2026-11-15T12:35:15.730Z",
+      "updatedAt": "2026-11-15T12:35:15.730Z",
+      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "revision": 1,
+      "contentHash": "d3dfb19fc46ab4d2e0617e1f46e98b02a198d1012f60f29ef8b090a4ad64a0e7",
+      "sizeBytes": 11568,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e2c5eb7e-7915-4d47-966a-92574d5f4d8d",
+      "title": "dsh-skill-router 场景表落地：groups 退役、inject-scene 前置判定、漏判回收 inject-judged、23+39+31 全绿待重启验收",
+      "description": "记录场景化技能加载从设计契约变成真实代码的执行结果：lib/scenes.js 新增与 index.js/config.js/README 改造、scenes.json 10 场景实测 10/10 零误判、场景整串命中取代单技能打分与 maxPerTurn、漏判回收三条件+封顶 6+当场注入+候选攒 3 晋升、mtime 热重载、测试 23/0 与 39/0 与 31/0、两份代码 14 文件 hash 全等、重启后三条验收命令。承接 f15f43f3 的设计契约与 64dcabb2 的自学习层。",
+      "status": "active",
+      "filename": "dsh-skill-router-groups-inject-scene-inject-judg-e2c5eb7e.md",
+      "relativePath": "documents/active/dsh-skill-router-groups-inject-scene-inject-judg-e2c5eb7e.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/scenes.js",
+        "plugin-sources/dsh-skill-router/lib/index.js",
+        "plugin-sources/dsh-skill-router/lib/config.js",
+        "plugin-sources/dsh-skill-router/README.md",
+        "_router_test/scenes.test.mjs",
+        "_router_test/e2e2.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-6f388217-14d8-4000-b521-0b0992945f26"
+      ],
+      "createdAt": "2026-11-15T12:46:51.076Z",
+      "updatedAt": "2026-11-15T12:46:51.076Z",
+      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "revision": 1,
+      "contentHash": "62deeb264a173838d89e9522e9802d5b403ab894bf9861da981537b4914e485c",
+      "sizeBytes": 10192,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3cd82fad-e917-4b4e-9f11-324db5afcae9",
+      "title": "dsh-skill-router 重启后验收：场景表四条全过、archify 坏引用修复（做图→修图）、scenes.json 编写契约",
+      "description": "记录场景化技能加载插件重启后的真实验收结果（scenes/why 正负样本/status/mtime 热重载实测）、发现并修复的 archify 坏引用缺陷（场景「做图」改名「修图」）、以及 scenes.json 增改场景的字段契约与三个坑。承接 e2c5eb7e 的实现落地与待重启验收状态。",
+      "status": "active",
+      "filename": "dsh-skill-router-archify-scenes-json-3cd82fad.md",
+      "relativePath": "documents/active/dsh-skill-router-archify-scenes-json-3cd82fad.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/scenes.js",
+        "plugin-sources/dsh-skill-router/lib/index.js",
+        "plugin-sources/dsh-skill-router/README.md",
+        "_router_test/scenes.test.mjs",
+        "_router_test/e2e2.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-eabb4ae2-2d89-42da-ad76-f0eb2392eae2"
+      ],
+      "createdAt": "2026-11-15T12:59:05.490Z",
+      "updatedAt": "2026-11-15T12:59:05.490Z",
+      "lastAccessedAt": "2026-11-16T11:28:32.181Z",
+      "revision": 1,
+      "contentHash": "c21ac1c72ca1407728c39194aa8ab106c8e3e207c442ba85047384361b2c5dee",
+      "sizeBytes": 7249,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fdd293f9-9cf1-42a8-9aa5-cf8dcf9c493a",
+      "title": "dsh-skill-router 可视化界面：宿主侧边栏接入证据、主题 token 与设计基线（尚未开工）",
+      "description": "从 agent 侧判定转向 client 侧界面的第一篇：已核实的 DSH 侧边栏注册机制（dsh.client + slots.inject/register + layout.selectPanel）、49 个 --dsw-* 主题 token、frontend-design 技能落点，以及 /grilling 第一轮 Q1–Q4 未决的界面设计基线（判定条主视觉、六 tab、一期只读、不开新包）。",
+      "status": "active",
+      "filename": "dsh-skill-router-token-fdd293f9.md",
+      "relativePath": "documents/active/dsh-skill-router-token-fdd293f9.md",
+      "sourcePaths": [
+        "_probe-slots.mjs",
+        "plugin-sources/dsh-skill-router"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-0ae7da47-2f88-4118-ac23-dab79d2704b5"
+      ],
+      "createdAt": "2026-11-15T13:15:03.855Z",
+      "updatedAt": "2026-11-15T13:15:03.855Z",
+      "lastAccessedAt": "2026-11-15T13:51:58.718Z",
+      "revision": 1,
+      "contentHash": "225e905f397a2ce091132d4c37dfe7d973ab6fdebe549f7f18bede7e19e2ca11",
+      "sizeBytes": 8670,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "041c482c-9f38-44bc-8613-5b8b1c9367fc",
+      "title": "dsh-skill-router 一期界面落地：手写 __ModuleLoader__ 的 client.js、rpc.js 七个 endpoint 与 mock 验证口径",
+      "description": "从「界面尚未开工」到一期代码落地的实现记录：client.js 手写加载格式与 exports/name 约定、rpc.js 的 host↔client 通道与 payload 契约（ping/status/scenes/log┬unknown endpoint）、package.json 1.1.0 的 exports[\"./client\"] 与 dsh.client.inject、16 文件同步与 23 用例全绿、runtime.state.penalties 崩溃修复，以及三条真机未验证风险。",
+      "status": "active",
+      "filename": "dsh-skill-router-moduleloader-client-js-rpc-js-e-041c482c.md",
+      "relativePath": "documents/active/dsh-skill-router-moduleloader-client-js-rpc-js-e-041c482c.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/client.js",
+        "plugin-sources/dsh-skill-router/lib/rpc.js",
+        "plugin-sources/dsh-skill-router/lib/index.js",
+        "plugin-sources/dsh-skill-router/package.json"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-935bf940-12c4-494e-9556-2bfc0b711840"
+      ],
+      "createdAt": "2026-11-15T13:29:58.631Z",
+      "updatedAt": "2026-11-15T13:29:58.631Z",
+      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
+      "revision": 1,
+      "contentHash": "e0a4f03f3ac4ac27a3a84c1da07e2f4556d6bf6e84049037e21b5f2ecdbc25c5",
+      "sizeBytes": 6467,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "00263619-c30c-4a70-ab8e-9652b99b1a55",
+      "title": "dsh-skill-router 面板手动增删场景/技能：scene-save 建改合一、scene-delete、catalog 下拉（rpc.js 落点与重启要求）",
+      "description": "记录 dsh-skill-router 面板「场景和技能手动添加」这一次落地：lib/rpc.js 中 scene-save 建改合一语义、新增 scene-delete、scenes payload 增 catalog 字段、SceneDrawer 内技能与说法可增删即刻写盘、mock runtime 自测结果、以及改 host 端 rpc.js 必须重启 DSH 才生效的验收前提。承接 e2c5eb7e 的场景表后端落地。",
+      "status": "active",
+      "filename": "dsh-skill-router-scene-save-scene-delete-catalog-00263619.md",
+      "relativePath": "documents/active/dsh-skill-router-scene-save-scene-delete-catalog-00263619.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/rpc.js"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-cdf99229-3ac8-4b31-aee4-0d3c0cc3603f"
+      ],
+      "createdAt": "2026-11-15T13:46:00.258Z",
+      "updatedAt": "2026-11-15T13:46:00.258Z",
+      "lastAccessedAt": "2026-11-16T11:40:47.171Z",
+      "revision": 1,
+      "contentHash": "930f2de6ac6dfc6aefa1ee33a40cce2ab0cc60000b22a66d51ca47a633c2adaf",
+      "sizeBytes": 4543,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8b2ab99c-4dba-4afc-b108-f9733069293d",
+      "title": "dsh-skill-router 面板排障：RPC 相对 URL 致 405、container-type 宽度塌陷、场景配色与容器宽度收列",
+      "description": "记录 dsh-skill-router 面板两次真机故障的根因与修法：DSH 内置 rpc.call 用相对 URL 导致 405（改为绝对 URL 自建 fetch）、container-type:inline-size 让 .sr-main 作为 flex 子项宽度塌到 0（改用 ResizeObserver + data-narrow）、六色调场景配色与交互细节、host 端改动需重启而 client 端仅需刷新，以及 Windows 下 /tmp 被解析成 C:\\tmp 的坑。",
+      "status": "active",
+      "filename": "dsh-skill-router-rpc-url-405-container-type-8b2ab99c.md",
+      "relativePath": "documents/active/dsh-skill-router-rpc-url-405-container-type-8b2ab99c.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/client.js",
+        "plugin-sources/dsh-skill-router/lib/rpc.js"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-61438c2b-e464-442e-888c-c7ece3c20cf2"
+      ],
+      "createdAt": "2026-11-15T13:52:13.385Z",
+      "updatedAt": "2026-11-15T13:52:13.385Z",
+      "lastAccessedAt": "2026-11-15T13:57:00.828Z",
+      "revision": 1,
+      "contentHash": "e8b0eb0ab66832e6aa3c7167b5a2536f44a8043bcc7fefecc2fe0e84014bf71c",
+      "sizeBytes": 5507,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "38007234-5bac-4cd1-8874-57d77907ac53",
+      "title": "dsh-skill-router 面板：ctx.skills.snapshot 异步契约修正（坏引用全列误报）、技能手动输入与 Linear 风格视觉收敛",
+      "description": "记录 dsh-skill-router 面板一轮验收后的三项落地：skills.snapshot 异步且返回 {skills} 导致“坏引用”整列误报的根因与修法（skillNames/statusPayload/aliasesPayload 改 async、空集不判坏、runtime.skillCache）、抽屉技能下拉加“手动输入技能名”以支持 catalog 之外的全部技能、左内边距 24→32px 的比例修正，以及按 Linear 设计系统（近纯灰阶+单一强调色）收敛的选中/行高/chips 视觉决策；含 host 端改动必须重启、client 端刷新即可的生效判据。承接 00263619 与 8b2ab99c。",
+      "status": "active",
+      "filename": "dsh-skill-router-ctx-skills-snapshot-linear-38007234.md",
+      "relativePath": "documents/active/dsh-skill-router-ctx-skills-snapshot-linear-38007234.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/rpc.js",
+        "plugin-sources/dsh-skill-router/lib/index.js",
+        "plugin-sources/dsh-skill-router/lib/client.js"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-7ddacbad-37e6-4210-a720-152c4f317f15"
+      ],
+      "createdAt": "2026-11-15T13:57:18.063Z",
+      "updatedAt": "2026-11-15T13:57:18.063Z",
+      "lastAccessedAt": "2026-11-15T19:09:30.165Z",
+      "revision": 1,
+      "contentHash": "51ded3ada953810656df3f5e452a45e8bbb4ee39fc863f6429e1f939ac002130",
+      "sizeBytes": 5553,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ab47da64-df7b-4f79-9ea7-dbd54908850b",
+      "title": "dsh-skill-router：12 项审计整改落地（98 测试全过）+ 技能分类（categories.json）设计契约",
+      "description": "记录 dsh-skill-router 插件第二轮审计 12 项整改的真实修法与验证结果（configPath/prune/readLog 缓存/MAX_SCENE_SKILLS=8/死代码清零，31+23+39+5 全过、双份 15 文件一致），以及新增「技能分类」功能的前置实测事实（snapshot 与 frontmatter 均无 category 字段）、Q1–Q7 用户已定决策、三个已识别冲突点与三步施工计划。承接 f15f43f3 设计树、e2c5eb7e 场景落地、3cd82fad 重启验收、64dcabb2 自学习层。",
+      "status": "active",
+      "filename": "dsh-skill-router-12-98-categories-json-ab47da64.md",
+      "relativePath": "documents/active/dsh-skill-router-12-98-categories-json-ab47da64.md",
+      "sourcePaths": [
+        "_router_test/limit.test.mjs",
+        "_router_test/e2e2.mjs",
+        "_router_test/scenes.test.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-2aaf6f15-1bfa-4323-95e4-bbf2b1e97c3c"
+      ],
+      "createdAt": "2026-11-15T18:49:48.137Z",
+      "updatedAt": "2026-11-15T18:49:48.137Z",
+      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "revision": 1,
+      "contentHash": "417d6a33be17176c91c65242ff479c5a50c2128e88d300a922e631ce88dad7ea",
+      "sizeBytes": 8415,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "335623b9-a8b9-4b1c-a9bc-b316659d6536",
+      "title": "DSH 主机插件清单实测快照：26 装 / 22 生效 / 4 关闭，技能「22 个目录 vs 9 个模型可见」",
+      "description": "2026-11-16 对当前主机 DSH desktop profile 的第三方插件、bundle 层、本地技能可见性与 3 个易错点的实测归类结果，含取证位置与未确认项。",
+      "status": "active",
+      "filename": "dsh-26-22-4-22-vs-9-335623b9.md",
+      "relativePath": "documents/active/dsh-26-22-4-22-vs-9-335623b9.md",
+      "sourcePaths": [
+        "node_modules/@tt-a1i/archify-dsh/skills",
+        "node_modules/dsh-purge/skills"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-2ff9bbf8-92ed-4f56-82b3-0e56d77b4d6d"
+      ],
+      "createdAt": "2026-11-15T18:52:11.015Z",
+      "updatedAt": "2026-11-15T18:52:11.015Z",
+      "lastAccessedAt": "2026-11-15T18:52:11.015Z",
+      "revision": 1,
+      "contentHash": "75ec87ef89bd131077bd8420362416d735183b1bcf79829b22e2ec38e8bea37a",
+      "sizeBytes": 6439,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7635755e-c11d-4907-a5bb-fe505e5b3b6e",
+      "title": "dsh-skill-router：注入正文到期失效（去重永久化 + ACP 压缩）与分类翻译故障定位，重注入设计 Q1–Q4 已定 / Q5–Q8 待答",
+      "description": "记录 dsh-skill-router 两个真实缺陷的根因与验证证据：①技能正文只注入一次（hash 去重永久 + ACP 压缩吃掉正文），产出「每轮短提示 + 每 10 轮补全文」的重注入设计（Q1–Q4 用户已定，Q5–Q8 已提问未答）；②分类页中文翻译一次都没成功的三层 bug（route 非 null、错误被吞、reasoning 模型 token 被思考吃光）与 maxTokens 8000/三档降级修法。承接 f15f43f3、ab47da64。",
+      "status": "active",
+      "filename": "dsh-skill-router-acp-q1-q4-q5-q8-7635755e.md",
+      "relativePath": "documents/active/dsh-skill-router-acp-q1-q4-q5-q8-7635755e.md",
+      "sourcePaths": [
+        "_router_test/translate.rpc.test.mjs",
+        "_router_test/translate.test.mjs",
+        "plugin-sources/dsh-skill-router"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-c9cd5ea7-df35-4473-8f6f-dc227c1ad482"
+      ],
+      "createdAt": "2026-11-16T10:55:12.053Z",
+      "updatedAt": "2026-11-16T10:55:12.053Z",
+      "lastAccessedAt": "2026-11-16T11:16:05.273Z",
+      "revision": 1,
+      "contentHash": "748c433274fc4b9e9f64fcffb511c399680a35f70316169e40ee9ef84ea6aee8",
+      "sizeBytes": 10656,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6b3beae6-bc04-48c0-a324-05cdaa59654c",
+      "title": "dsh-skill-router 两缺陷修复（中文 token 估算 / 每轮 3 条 hint 合并）+ 热路径实测基线与 A/B/C 优化分级（未实施）",
+      "description": "记录 dsh-skill-router 本次两个缺陷的根因与修法（estimateTokens 按字符类型估算、stale 提示合并为单条），以及用真实 49 份 SKILL.md 做的热路径分件计时（读盘 2.859ms/70%、buildIndex 0.832ms/20%、全链路 4.092ms）与真实日志 67 轮 token 审计（11 次注入/24224 token/362 per turn、judge 15 次），并固化按性价比排序的 A1–A3/B1–B2/C 不做的优化决策与待用户点头的两处行为变更。",
+      "status": "active",
+      "filename": "dsh-skill-router-token-3-hint-a-b-c-6b3beae6.md",
+      "relativePath": "documents/active/dsh-skill-router-token-3-hint-a-b-c-6b3beae6.md",
+      "sourcePaths": [
+        "node_modules/dsh-skill-router",
+        "plugin-sources/dsh-skill-router",
+        "_router_test/reinject.test.mjs",
+        "_router_test/estimate.test.mjs",
+        "_router_test/e2e2.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-be19f060-16b7-4e78-95bc-538d4644f2a7"
+      ],
+      "createdAt": "2026-11-16T11:10:06.228Z",
+      "updatedAt": "2026-11-16T11:10:06.228Z",
+      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
+      "revision": 1,
+      "contentHash": "5741e08a77f896898852cd90ad1ece2ee912021c27d3a6b3b7808a7bb3643806",
+      "sizeBytes": 9643,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3853cab5-2f4a-44c8-864f-8daadf027ea8",
+      "title": "dsh-skill-router：A1–A3 性能档落地验收（242 测试全过）+ 两个实现级坑 + 后续只做 judge 缓存",
+      "description": "记录用户批准 A 档后 judgeScene 耗时打点、shouldJudge 触发收紧、judgeTimeoutMs 可配三项的真实实施结果与验收（242 测试全过、17 文件 hash 全等、需重启），两条实现级踩坑（config num 三参夹取、名词白名单必然漏判），以及「4ms CPU 不值得优化、只有 judge 结果缓存值得做」的后续判断；取代 6b3beae6 中「A/B/C 未实施」的状态。",
+      "status": "active",
+      "filename": "dsh-skill-router-a1-a3-242-judge-3853cab5.md",
+      "relativePath": "documents/active/dsh-skill-router-a1-a3-242-judge-3853cab5.md",
+      "sourcePaths": [
+        "node_modules/dsh-skill-router/lib/index.js",
+        "node_modules/dsh-skill-router/lib/config.js",
+        "node_modules/dsh-skill-router/README.md",
+        "_router_test/judge.test.mjs",
+        "_router_test/e2e2.mjs",
+        "plugin-sources/dsh-skill-router"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-2880da11-680f-4ad0-9609-7652c70374a1"
+      ],
+      "createdAt": "2026-11-16T11:16:22.211Z",
+      "updatedAt": "2026-11-16T11:16:22.211Z",
+      "lastAccessedAt": "2026-11-16T11:28:32.181Z",
+      "revision": 1,
+      "contentHash": "2a321bdc75b26980659d24b73bd23d13dbe4cfc4361e1a3ec04179a35caf9728",
+      "sizeBytes": 5358,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "85bc238d-6a86-4db2-a234-4e4b56416aad",
+      "title": "dsh-skill-router 配置污染事故：bench/测试脚本改写 router.config.json 未回滚 → 线上数据「全没了」的根因、复位与 process.on(\"exit\") 守卫",
+      "description": "记录用户质问「修着修着把其他东西都修没了」后定位的真实根因：6 个会临时改写 router.config.json 的脚本因中途崩溃未执行回滚，导致 5 个数据路径永久指向 %TEMP%\\sr-bench-*，面板读空目录显示 0 场景/技能全未分类；含真实数据盘点、复位结果、退出钩子守卫做法与验证、仍需重启才生效的 A1–A3 遗留状态。",
+      "status": "active",
+      "filename": "dsh-skill-router-bench-router-config-json-proces-85bc238d.md",
+      "relativePath": "documents/active/dsh-skill-router-bench-router-config-json-proces-85bc238d.md",
+      "sourcePaths": [
+        "node_modules/dsh-skill-router/router.config.json",
+        "node_modules/dsh-skill-router/lib/config.js",
+        "node_modules/dsh-skill-router/lib/index.js",
+        "_router_test/e2e.mjs",
+        "_router_test/e2e2.mjs",
+        "_router_test/limit.test.mjs",
+        "_router_test/reinject.test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-d8f6c1e5-ce23-4ec4-9dfb-5480a481183a"
+      ],
+      "createdAt": "2026-11-16T11:28:53.513Z",
+      "updatedAt": "2026-11-16T11:28:53.513Z",
+      "lastAccessedAt": "2026-11-16T11:38:36.059Z",
+      "revision": 1,
+      "contentHash": "4cb31d0263703abbf9595cffcc9ae6b23775da225121f7ce838dbe130e483d4a",
+      "sizeBytes": 6216,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ff0c792d-ff66-45a3-b49b-7e2df0d67ace",
+      "title": "ForgeTax（Unity IL2CPP）CE CT 表改造：侦察结论、存档字段落点与功能矩阵",
+      "description": "ForgeTax 游戏逆向侦察：Unity 6000.5.5f1 + IL2CPP + Obfuz 混淆、global-metadata 明文、存档明文 JSON 字段清单、A/B/C 三档功能与工时估计、CT 表交付规格与待用户拍板的 5 个问题。",
+      "status": "active",
+      "filename": "forgetax-unity-il2cpp-ce-ct-ff0c792d.md",
+      "relativePath": "documents/active/forgetax-unity-il2cpp-ce-ct-ff0c792d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-7400ecb2-8b05-420a-96dc-3cf7ace94bc4"
+      ],
+      "createdAt": "2026-11-16T13:06:55.173Z",
+      "updatedAt": "2026-11-16T13:06:55.173Z",
+      "lastAccessedAt": "2026-11-16T13:46:47.185Z",
+      "revision": 1,
+      "contentHash": "9ed5ece7b82edc44c3288abf02bb5fef8f821ae524aa4c19e813a72d37be75ff",
+      "sizeBytes": 7067,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "41cb821a-14fa-438e-a20b-c27eff8fbc07",
+      "title": "ForgeTax IL2CPP 运行时取证：ForgeCampaign 对象布局、写内存坑与 [reg+0x214] 静态定位（大成功改造）",
+      "description": "ForgeTax（Unity IL2CPP）实机调试阶段的已验证结论：ForgeCampaign 对象定址与字段偏移、记录副本步长、强制结果字段的静态写点反汇编、CE/WriteProcessMemory 权限坑与断点方法论、存档路径与元数据头部。",
+      "status": "active",
+      "filename": "forgetax-il2cpp-forgecampaign-reg-0x214-41cb821a.md",
+      "relativePath": "documents/active/forgetax-il2cpp-forgecampaign-reg-0x214-41cb821a.md",
+      "sourcePaths": [
+        "forgetax/MemScan.cs",
+        "forgetax/inspect_objs.ps1",
+        "forgetax/md2.ps1",
+        "forgetax/test_write.ps1",
+        "forgetax/obj_base.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-5830ecab-9604-4e71-a7e7-c86709e14bb5"
+      ],
+      "createdAt": "2026-11-16T13:23:45.410Z",
+      "updatedAt": "2026-11-16T13:23:45.410Z",
+      "lastAccessedAt": "2026-11-16T13:46:47.185Z",
+      "revision": 1,
+      "contentHash": "5178cad86a18301ba8cdafb00c511944905aeb96b13ec365fe9a774c9f452287",
+      "sizeBytes": 8013,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "53db532c-331a-4f90-b7ec-5f13a9c7f2c3",
+      "title": "ForgeTax「永远大成功」CE 表交付：forcedNextResult=4 + 50ms 抢写、签名定位与实机验证",
+      "description": "ForgeTax（Unity IL2CPP）作弊表实现阶段的结论与交付规格：ForgeCampaign+0x214 写 4 强制大成功、游戏消费后回 -1 故需定时器持续抢写、[+0x210]=0/+0x214=-1/+0x218=2 签名扫候选 + klass→[klass+0x10] 类名校验去重、CT 表单条目 + Ctrl+F6 热键、以及「greatEvents 单调涨而 damage/hold 冻结」的验证判据。",
+      "status": "active",
+      "filename": "forgetax-ce-forcednextresult-4-50ms-53db532c.md",
+      "relativePath": "documents/active/forgetax-ce-forcednextresult-4-50ms-53db532c.md",
+      "sourcePaths": [
+        "forgetax/ForgeTax.CT",
+        "forgetax/README.md",
+        "forgetax/MemScan.cs",
+        "forgetax/ptrpath.ps1",
+        "forgetax/find_swords.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-bc660c04-b38e-448f-a033-37097c202fae"
+      ],
+      "createdAt": "2026-11-16T13:47:00.934Z",
+      "updatedAt": "2026-11-16T13:47:00.934Z",
+      "lastAccessedAt": "2026-11-16T13:47:00.934Z",
+      "revision": 1,
+      "contentHash": "3f25ec227ea6999f47559f30914a88d000e57985d40ec032fd3873cb8c8ba1d6",
+      "sizeBytes": 4526,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "31b1a18f-555d-4413-884f-9eabd5903253",
+      "title": "被控服务（com.xlfd.gongwangtong）公网中继隧道\"未注册\"判定流程：lsftp.site 远端端口探活证据与排查路径",
+      "description": "iQOO 双机无线远控（Screen Remote + 被控服务）故障定位：从公网侧探测 lsftp.site:26557 判定被控端隧道是否注册，含实测端口表、frp remote_port 语义、逐步排查判据与用户场景约束。",
+      "status": "active",
+      "filename": "com-xlfd-gongwangtong-lsftp-site-31b1a18f.md",
+      "relativePath": "documents/active/com-xlfd-gongwangtong-lsftp-site-31b1a18f.md",
+      "sourcePaths": [
+        "portprobe.ps1",
+        "portprobe2.ps1",
+        "portprobe3.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-d8b4dfca-f21c-49a5-a274-bae9dfb66fb7"
+      ],
+      "createdAt": "2026-11-17T13:17:37.945Z",
+      "updatedAt": "2026-11-17T13:17:37.945Z",
+      "lastAccessedAt": "2026-11-17T14:36:46.340Z",
+      "revision": 1,
+      "contentHash": "06a9f376ca2d8447659d7de27016cc963e7694af1d651d614c1b63708f6d4b58",
+      "sizeBytes": 6209,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "259cdc0b-67cf-483c-ba3e-07ad5d65890d",
+      "title": "被控服务 1.3.x 公网地址分配失败根因：/api/adbtunnel 返回 trial_expired，改走自建 frp / ZeroTier 中继的落地方案",
+      "description": "修正\"授权非故障原因\"的旧前提：APK 静态证据显示 lsftp.site/api/adbtunnel 是唯一外网地址来源且客户端校验服务端授权签名，trial_expired 导致服务端不开 26557；附公网探活证据、被排除项清单，以及自建 frps(VPS)+Termux frpc 或 ZeroTier 复用本地 adbd 的配置与判据。",
+      "status": "active",
+      "filename": "1-3-x-api-adbtunnel-trial-expired-frp-zerotier-259cdc0b.md",
+      "relativePath": "documents/active/1-3-x-api-adbtunnel-trial-expired-frp-zerotier-259cdc0b.md",
+      "sourcePaths": [
+        "apk_scan.py",
+        "apk_urls.py",
+        "apk_cn.py",
+        "portprobe.ps1",
+        "portprobe2.ps1",
+        "portprobe3.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-7c5afc2d-b351-4f01-bf58-b3a18f31b7b7"
+      ],
+      "createdAt": "2026-11-17T13:38:12.629Z",
+      "updatedAt": "2026-11-17T13:38:12.629Z",
+      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "revision": 1,
+      "contentHash": "6257edb8310f0b3fd50a3ef576cf58062c03c54f649fce4bcde95fcdecf4c302",
+      "sizeBytes": 6640,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7971ba2b-7c53-465e-8e68-7edf21ea857d",
+      "title": "双机远控中继选型修正：ZeroTier 安卓端分发渠道全不可得 → Tailscale（GitHub 直下 + vivo adb 安装 + 手机侧授权）；蜂窝 IPv6 直连负结果与 Screen Remote 固定地址结论",
+      "description": "iQOO 11/15 远控中继方案在 2026-11-17 的实测修正：ZeroTier Android 包在所有可达渠道缺失（vivo 商店「暂不提供下载」、应用宝/小米/华为/酷安无包、apkpure/apkcombo/uptodown/apkmirror 超时、F-Droid 清华镜像索引无包、官方站只发 Win/Mac/Linux）；两机蜂窝 5G 均无 IPv6 默认路由故 IPv6 直连作废；改 Tailscale 1.104.6 universal APK（GitHub release 105 MB，12 线程镜像下载 42s）+ vivo 安装弹窗点击 + 手机侧登录授权；Screen Remote 目标填 100.x 虚地址:5555 且长期不变。",
+      "status": "active",
+      "filename": "zerotier-tailscale-github-vivo-adb-ipv6-screen-r-7971ba2b.md",
+      "relativePath": "documents/active/zerotier-tailscale-github-vivo-adb-ipv6-screen-r-7971ba2b.md",
+      "sourcePaths": [
+        "tailscale-1.104.6.apk",
+        "base.apk"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-5ae7b9a3-8527-4b55-9cd5-6401fdf1b6a2"
+      ],
+      "createdAt": "2026-11-17T14:05:21.389Z",
+      "updatedAt": "2026-11-17T14:05:21.389Z",
+      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "revision": 1,
+      "contentHash": "955e7963cfb2909f0ed1c5b518372c6bcb9a95faaf097f627c6d5928cdaffa1b",
+      "sizeBytes": 8024,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "270ef065-e6ba-4c21-b501-d59e3a584243",
+      "title": "双机远控（iQOO 11/15）Tailscale 链路打通与端到端验证：scrcpy 服务端取证、FLAG_SECURE 反截图障碍、vivo 常开 VPN 写入差异",
+      "description": "iQOO 11（被控）/ iQOO 15（控制）经 Tailscale + adbd 5555 打通 Screen Remote 的最终可用状态、会话地址填写流程、在被控端进程侧验证流是否出帧的方法，以及 vivo 机型常开 VPN 可写性差异与 FLAG_SECURE 导致的截图/UI 抓取失效。",
+      "status": "active",
+      "filename": "iqoo-11-15-tailscale-scrcpy-flag-secure-vivo-vpn-270ef065.md",
+      "relativePath": "documents/active/iqoo-11-15-tailscale-scrcpy-flag-secure-vivo-vpn-270ef065.md",
+      "sourcePaths": [
+        "ui.py",
+        "s11c.png",
+        "s15e.png"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-df541a22-0bd8-4319-8aa0-38fc305bee18"
+      ],
+      "createdAt": "2026-11-17T14:17:46.654Z",
+      "updatedAt": "2026-11-17T14:17:46.654Z",
+      "lastAccessedAt": "2026-11-17T14:36:46.340Z",
+      "revision": 1,
+      "contentHash": "98ba84e921ebbc981f89a83edf729ba95763cfc6b9c02ca32bcc6d6b069e4585",
+      "sizeBytes": 5712,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fe83293a-2f29-4b9e-bea4-c972348f9d9e",
+      "title": "dsh-windows-mcp 桥接配置漂移修复：patch 0.25 vs settings 0.75 与 Computer Use 会话开关不落盘",
+      "description": "desktop profile 里 dsh-windows-mcp 面板长时间「重启生效」且截图缩放不符的根因（cordis.patch.yml 机器写入块与 settings.json 不一致）、bridgeSettingsMatch 复核口径、备份回滚、managed toolchain 与 uv tool 两条安装路径辨析，以及会话级 Computer Use 授权只能人工点开的结论与未验证风险。",
+      "status": "active",
+      "filename": "dsh-windows-mcp-patch-0-25-vs-settings-0-75-comp-fe83293a.md",
+      "relativePath": "documents/active/dsh-windows-mcp-patch-0-25-vs-settings-0-75-comp-fe83293a.md",
+      "sourcePaths": [
+        "_tmp_probe/mcp-probe.mjs",
+        "_tmp_probe/verify.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-41143d88-649b-4ff7-9d13-2e3a17bddf28"
+      ],
+      "createdAt": "2026-11-18T13:38:10.432Z",
+      "updatedAt": "2026-11-18T13:38:10.432Z",
+      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "revision": 1,
+      "contentHash": "532393ca3ace9f819000bc2c10459340fe3a6cc991f26fc2dd8cf8efc863acdd",
+      "sizeBytes": 6651,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a8b0b7da-d6e1-4af1-938b-d05d069af57a",
+      "title": "dsh-windows-mcp「AI 控制电脑」实测授权判定：doctor 的 OFF 是误报，真凶是 lazyTools 只放行入口工具",
+      "description": "纠正上一份 patch 漂移文档中「Computer Use 会话开关只能人工点开」的结论：用 ControlStatus/Screenshot 与 pill 三重证据证明 grant 已开启，windows_mcp_doctor 的 OFF 源于 grantedFor 在 agent.session 为空时 return false，而真正阻断工具发现的是 lazyTools 惰性工具机制；附 pill 位置、窄窗 CSS 隐藏规则与不落盘事实。",
+      "status": "active",
+      "filename": "dsh-windows-mcp-ai-doctor-off-lazytools-a8b0b7da.md",
+      "relativePath": "documents/active/dsh-windows-mcp-ai-doctor-off-lazytools-a8b0b7da.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-67c6253e-17db-43f2-8375-134fe681ba50"
+      ],
+      "createdAt": "2026-11-18T13:42:51.101Z",
+      "updatedAt": "2026-11-18T13:42:51.101Z",
+      "lastAccessedAt": "2026-11-18T13:42:51.101Z",
+      "revision": 1,
+      "contentHash": "3709e507aa375ee746aecb33f7a8c1066a56b391172f00201edc387f97d18f18",
+      "sizeBytes": 6020,
       "memoryBodyIds": []
     }
   ]

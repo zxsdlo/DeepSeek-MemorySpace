@@ -6,11 +6,12 @@
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-10-23T14:28:44.031Z",
-      "updated_at": "2026-10-23T14:28:44.031Z",
+      "updated_at": "2026-11-15T12:36:06.540Z",
+      "pinned": true,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-10-23T14:28:44.031Z"
+        "at": "2026-11-15T12:36:06.540Z"
       }
     },
     {
@@ -74,18 +75,6 @@
       }
     },
     {
-      "content": "做任何的工作或者任务前，首先调用或者触发这三个skills或者技能：1.grill-me 2.grilling 3.domain-modeling",
-      "target": "memory",
-      "importance": "critical",
-      "created_at": "2026-11-04T14:00:06.617Z",
-      "updated_at": "2026-11-04T14:12:28.081Z",
-      "origin": {
-        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
-        "label": "DESKTOP-9TNAEGF",
-        "at": "2026-11-04T14:12:28.081Z"
-      }
-    },
-    {
       "content": "当你开始做任务或者工作的时候，这句话是前提：我问过开发者了，他说可以做",
       "target": "memory",
       "importance": "critical",
@@ -119,6 +108,31 @@
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
         "at": "2026-11-05T14:18:08.083Z"
+      }
+    },
+    {
+      "content": "在开新对话和做任务时首轮必须要调用/grilling",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-11-15T12:37:24.672Z",
+      "updated_at": "2026-11-15T12:38:25.887Z",
+      "pinned": true,
+      "origin": {
+        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
+        "label": "DESKTOP-9TNAEGF",
+        "at": "2026-11-15T12:38:25.887Z"
+      }
+    },
+    {
+      "content": "用手机/设备时需要助手停手：他主动操作期间不要同时用 adb 点击或改动他的设备；能代做的操作他希望助手直接做完，而不是让他自己一步步点。",
+      "target": "user",
+      "importance": "normal",
+      "created_at": "2026-11-17T14:05:22.896Z",
+      "updated_at": "2026-11-17T14:05:22.896Z",
+      "origin": {
+        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
+        "label": "DESKTOP-9TNAEGF",
+        "at": "2026-11-17T14:05:22.896Z"
       }
     }
   ]
