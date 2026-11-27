@@ -225,7 +225,7 @@
       ],
       "createdAt": "2026-10-24T08:38:09.458Z",
       "updatedAt": "2026-10-24T08:38:09.458Z",
-      "lastAccessedAt": "2026-11-08T13:26:29.464Z",
+      "lastAccessedAt": "2026-11-26T13:53:31.158Z",
       "revision": 1,
       "contentHash": "ea0da4b88c92b4dcadba638a745ea75cba5c1aa6766252403a4426adc420262c",
       "sizeBytes": 5677,
@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-10-24T10:11:30.036Z",
       "updatedAt": "2026-10-24T10:11:30.036Z",
-      "lastAccessedAt": "2026-11-15T09:16:13.184Z",
+      "lastAccessedAt": "2026-11-25T14:05:19.636Z",
       "revision": 1,
       "contentHash": "33e113dae37296a0d8c7773646f07e64d3181b7a9952f8a9ceee5f5fdeebcb1b",
       "sizeBytes": 4208,
@@ -282,7 +282,7 @@
       ],
       "createdAt": "2026-10-24T10:21:42.807Z",
       "updatedAt": "2026-10-24T10:21:42.807Z",
-      "lastAccessedAt": "2026-10-24T10:56:58.495Z",
+      "lastAccessedAt": "2026-11-21T07:12:47.095Z",
       "revision": 1,
       "contentHash": "d143d09cfdcacd7298d0cb3da89be4e48cd0fd31b4b8c2ac4c5db814b796c26e",
       "sizeBytes": 6639,
@@ -361,7 +361,7 @@
       ],
       "createdAt": "2026-10-24T11:23:50.627Z",
       "updatedAt": "2026-10-24T11:23:50.627Z",
-      "lastAccessedAt": "2026-11-08T14:21:05.455Z",
+      "lastAccessedAt": "2026-11-25T14:05:19.636Z",
       "revision": 1,
       "contentHash": "510cd2d54a1109683ec83fa86b089afdd9978754064cbd1c6c5b75637d09373d",
       "sizeBytes": 5990,
@@ -420,7 +420,7 @@
       ],
       "createdAt": "2026-10-24T11:41:55.761Z",
       "updatedAt": "2026-10-24T11:41:55.761Z",
-      "lastAccessedAt": "2026-11-09T05:06:03.160Z",
+      "lastAccessedAt": "2026-11-26T13:56:01.713Z",
       "revision": 1,
       "contentHash": "d47f223c23caf87a89e2f6d04cf12c6cd195ac99ec7ec2d1a205ed7ea711cfb7",
       "sizeBytes": 5091,
@@ -443,7 +443,7 @@
       ],
       "createdAt": "2026-10-24T14:38:18.934Z",
       "updatedAt": "2026-10-24T14:38:18.934Z",
-      "lastAccessedAt": "2026-11-15T13:12:48.549Z",
+      "lastAccessedAt": "2026-11-24T13:44:08.729Z",
       "revision": 1,
       "contentHash": "5f5e28691bb8fe1d3c96aaf561af088bf9cbc1f395503ed65722688a0992948e",
       "sizeBytes": 4775,
@@ -464,7 +464,7 @@
       ],
       "createdAt": "2026-10-24T16:04:00.435Z",
       "updatedAt": "2026-10-24T16:04:00.435Z",
-      "lastAccessedAt": "2026-11-15T13:12:48.549Z",
+      "lastAccessedAt": "2026-11-26T14:05:40.178Z",
       "revision": 1,
       "contentHash": "e032d93cf1cb37811312ea31389de3d76e2a83a9833af15d84d3e1a098d1c6ad",
       "sizeBytes": 5631,
@@ -543,7 +543,7 @@
       ],
       "createdAt": "2026-11-02T12:29:25.052Z",
       "updatedAt": "2026-11-02T12:29:25.052Z",
-      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
+      "lastAccessedAt": "2026-11-23T12:58:52.031Z",
       "revision": 1,
       "contentHash": "941091ae417710e5fb0c2b7bf96345aeeebfc972c0b2dba2f9a58198744e75f3",
       "sizeBytes": 6645,
@@ -566,7 +566,7 @@
       ],
       "createdAt": "2026-11-02T12:44:51.181Z",
       "updatedAt": "2026-11-02T12:44:51.181Z",
-      "lastAccessedAt": "2026-11-04T14:23:37.700Z",
+      "lastAccessedAt": "2026-11-25T14:25:49.055Z",
       "revision": 1,
       "contentHash": "3b1e14cbf0e200028387dcd78fd50ded49b1c83a2aee47a93a8e576c09e3ae60",
       "sizeBytes": 5322,
@@ -590,7 +590,7 @@
       ],
       "createdAt": "2026-11-02T12:55:58.400Z",
       "updatedAt": "2026-11-02T12:55:58.400Z",
-      "lastAccessedAt": "2026-11-03T12:49:06.527Z",
+      "lastAccessedAt": "2026-11-25T14:25:49.055Z",
       "revision": 1,
       "contentHash": "5691ebf69c2c0bfabc1e300fb9a7e43bd89c6bc2e76fd2d6e232f6cfec3bfa72",
       "sizeBytes": 7187,
@@ -685,7 +685,7 @@
       ],
       "createdAt": "2026-11-02T14:38:48.262Z",
       "updatedAt": "2026-11-02T14:38:48.262Z",
-      "lastAccessedAt": "2026-11-03T14:54:41.902Z",
+      "lastAccessedAt": "2026-11-25T14:25:49.055Z",
       "revision": 1,
       "contentHash": "7b20ec28ff1c7ac0295d57900acad5872c88ac6fd9fca624ecd52fa996464589",
       "sizeBytes": 5155,
@@ -1087,7 +1087,7 @@
       ],
       "createdAt": "2026-11-07T14:16:39.850Z",
       "updatedAt": "2026-11-07T14:16:39.850Z",
-      "lastAccessedAt": "2026-11-17T14:05:04.545Z",
+      "lastAccessedAt": "2026-11-23T12:58:52.031Z",
       "revision": 1,
       "contentHash": "03bdba127cffda43605b851e6f12bc282f76bf992e02f379870a6b2393c667e8",
       "sizeBytes": 6969,
@@ -1125,7 +1125,7 @@
       ],
       "createdAt": "2026-11-08T13:37:32.238Z",
       "updatedAt": "2026-11-08T13:37:32.238Z",
-      "lastAccessedAt": "2026-11-15T12:33:13.547Z",
+      "lastAccessedAt": "2026-11-25T12:58:54.754Z",
       "revision": 1,
       "contentHash": "1edba1ef445f16fb599d00d988bf1c20bffd7e6628cde6f01710ef7d0ddc8efd",
       "sizeBytes": 5625,
@@ -1144,7 +1144,7 @@
       ],
       "createdAt": "2026-11-08T14:21:27.310Z",
       "updatedAt": "2026-11-08T14:21:27.310Z",
-      "lastAccessedAt": "2026-11-09T05:55:11.342Z",
+      "lastAccessedAt": "2026-11-26T13:53:31.158Z",
       "revision": 1,
       "contentHash": "2cc8311b323e73cb5f6f956073505661e1c52714d3538d11d90ff59c3642e311",
       "sizeBytes": 6423,
@@ -1184,7 +1184,7 @@
       ],
       "createdAt": "2026-11-09T05:06:28.227Z",
       "updatedAt": "2026-11-09T05:06:28.227Z",
-      "lastAccessedAt": "2026-11-15T12:33:13.547Z",
+      "lastAccessedAt": "2026-11-25T12:25:13.907Z",
       "revision": 1,
       "contentHash": "b4a2391bc8630e6fce6c691c91ab7b99a800a3c5b4fa13917aa88e83d6345357",
       "sizeBytes": 7181,
@@ -1203,7 +1203,7 @@
       ],
       "createdAt": "2026-11-09T05:19:57.907Z",
       "updatedAt": "2026-11-09T05:19:57.907Z",
-      "lastAccessedAt": "2026-11-15T09:33:31.486Z",
+      "lastAccessedAt": "2026-11-26T13:56:01.713Z",
       "revision": 1,
       "contentHash": "7097d16f087844f6080a9f60f6738278429776ae6f11ef1ef68ecf5ba3efce5b",
       "sizeBytes": 5910,
@@ -1246,7 +1246,7 @@
       ],
       "createdAt": "2026-11-15T02:09:06.536Z",
       "updatedAt": "2026-11-15T02:09:06.536Z",
-      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "lastAccessedAt": "2026-11-26T13:56:01.713Z",
       "revision": 1,
       "contentHash": "c1d9949c4a560c15c40aa43bbbea3e9bc485fc690c1876e6cd033a74062df49c",
       "sizeBytes": 6516,
@@ -1265,7 +1265,7 @@
       ],
       "createdAt": "2026-11-15T09:16:36.837Z",
       "updatedAt": "2026-11-15T09:16:36.837Z",
-      "lastAccessedAt": "2026-11-16T13:06:36.093Z",
+      "lastAccessedAt": "2026-11-24T14:35:48.506Z",
       "revision": 1,
       "contentHash": "b9979204f64d513dd5d5518614c9642d6e0dbe149564c948204e0edbded33e02",
       "sizeBytes": 8885,
@@ -1284,7 +1284,7 @@
       ],
       "createdAt": "2026-11-15T09:33:49.367Z",
       "updatedAt": "2026-11-15T09:33:49.367Z",
-      "lastAccessedAt": "2026-11-16T10:54:50.398Z",
+      "lastAccessedAt": "2026-11-25T12:25:13.907Z",
       "revision": 1,
       "contentHash": "0ff3cdad56ae889208a36adc24c5fb18ce3fe3d357091aaa04494c1d9600ac69",
       "sizeBytes": 8481,
@@ -1306,7 +1306,7 @@
       ],
       "createdAt": "2026-11-15T09:54:13.910Z",
       "updatedAt": "2026-11-15T09:54:13.910Z",
-      "lastAccessedAt": "2026-11-16T11:09:48.387Z",
+      "lastAccessedAt": "2026-11-25T13:32:33.930Z",
       "revision": 1,
       "contentHash": "3d3b07f8323dd1f38eeef0b64abd2533a6bf5c3f45f61dea4c7cd3a356b58f61",
       "sizeBytes": 6802,
@@ -1329,7 +1329,7 @@
       ],
       "createdAt": "2026-11-15T09:59:51.127Z",
       "updatedAt": "2026-11-15T09:59:51.127Z",
-      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
+      "lastAccessedAt": "2026-11-26T13:58:49.280Z",
       "revision": 1,
       "contentHash": "65297d6632266840b25a8b7d5bac11bfecc87da36830b20a5f3fd7c7ab2caaae",
       "sizeBytes": 7876,
@@ -1440,7 +1440,7 @@
       ],
       "createdAt": "2026-11-15T12:35:15.730Z",
       "updatedAt": "2026-11-15T12:35:15.730Z",
-      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "lastAccessedAt": "2026-11-25T12:45:03.540Z",
       "revision": 1,
       "contentHash": "d3dfb19fc46ab4d2e0617e1f46e98b02a198d1012f60f29ef8b090a4ad64a0e7",
       "sizeBytes": 11568,
@@ -1467,7 +1467,7 @@
       ],
       "createdAt": "2026-11-15T12:46:51.076Z",
       "updatedAt": "2026-11-15T12:46:51.076Z",
-      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "lastAccessedAt": "2026-11-21T12:06:47.481Z",
       "revision": 1,
       "contentHash": "62deeb264a173838d89e9522e9802d5b403ab894bf9861da981537b4914e485c",
       "sizeBytes": 10192,
@@ -1493,7 +1493,7 @@
       ],
       "createdAt": "2026-11-15T12:59:05.490Z",
       "updatedAt": "2026-11-15T12:59:05.490Z",
-      "lastAccessedAt": "2026-11-16T11:28:32.181Z",
+      "lastAccessedAt": "2026-11-24T14:20:49.473Z",
       "revision": 1,
       "contentHash": "c21ac1c72ca1407728c39194aa8ab106c8e3e207c442ba85047384361b2c5dee",
       "sizeBytes": 7249,
@@ -1539,31 +1539,10 @@
       ],
       "createdAt": "2026-11-15T13:29:58.631Z",
       "updatedAt": "2026-11-15T13:29:58.631Z",
-      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
+      "lastAccessedAt": "2026-11-24T12:39:02.442Z",
       "revision": 1,
       "contentHash": "e0a4f03f3ac4ac27a3a84c1da07e2f4556d6bf6e84049037e21b5f2ecdbc25c5",
       "sizeBytes": 6467,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "00263619-c30c-4a70-ab8e-9652b99b1a55",
-      "title": "dsh-skill-router 面板手动增删场景/技能：scene-save 建改合一、scene-delete、catalog 下拉（rpc.js 落点与重启要求）",
-      "description": "记录 dsh-skill-router 面板「场景和技能手动添加」这一次落地：lib/rpc.js 中 scene-save 建改合一语义、新增 scene-delete、scenes payload 增 catalog 字段、SceneDrawer 内技能与说法可增删即刻写盘、mock runtime 自测结果、以及改 host 端 rpc.js 必须重启 DSH 才生效的验收前提。承接 e2c5eb7e 的场景表后端落地。",
-      "status": "active",
-      "filename": "dsh-skill-router-scene-save-scene-delete-catalog-00263619.md",
-      "relativePath": "documents/active/dsh-skill-router-scene-save-scene-delete-catalog-00263619.md",
-      "sourcePaths": [
-        "plugin-sources/dsh-skill-router/lib/rpc.js"
-      ],
-      "sessionIds": [
-        "mnemon-run-v1-cdf99229-3ac8-4b31-aee4-0d3c0cc3603f"
-      ],
-      "createdAt": "2026-11-15T13:46:00.258Z",
-      "updatedAt": "2026-11-15T13:46:00.258Z",
-      "lastAccessedAt": "2026-11-16T11:40:47.171Z",
-      "revision": 1,
-      "contentHash": "930f2de6ac6dfc6aefa1ee33a40cce2ab0cc60000b22a66d51ca47a633c2adaf",
-      "sizeBytes": 4543,
       "memoryBodyIds": []
     },
     {
@@ -1605,7 +1584,7 @@
       ],
       "createdAt": "2026-11-15T13:57:18.063Z",
       "updatedAt": "2026-11-15T13:57:18.063Z",
-      "lastAccessedAt": "2026-11-15T19:09:30.165Z",
+      "lastAccessedAt": "2026-11-25T13:39:41.117Z",
       "revision": 1,
       "contentHash": "51ded3ada953810656df3f5e452a45e8bbb4ee39fc863f6429e1f939ac002130",
       "sizeBytes": 5553,
@@ -1629,7 +1608,7 @@
       ],
       "createdAt": "2026-11-15T18:49:48.137Z",
       "updatedAt": "2026-11-15T18:49:48.137Z",
-      "lastAccessedAt": "2026-11-16T12:43:50.486Z",
+      "lastAccessedAt": "2026-11-25T13:39:41.117Z",
       "revision": 1,
       "contentHash": "417d6a33be17176c91c65242ff479c5a50c2128e88d300a922e631ce88dad7ea",
       "sizeBytes": 8415,
@@ -1651,7 +1630,7 @@
       ],
       "createdAt": "2026-11-15T18:52:11.015Z",
       "updatedAt": "2026-11-15T18:52:11.015Z",
-      "lastAccessedAt": "2026-11-15T18:52:11.015Z",
+      "lastAccessedAt": "2026-11-25T14:05:19.636Z",
       "revision": 1,
       "contentHash": "75ec87ef89bd131077bd8420362416d735183b1bcf79829b22e2ec38e8bea37a",
       "sizeBytes": 6439,
@@ -1674,7 +1653,7 @@
       ],
       "createdAt": "2026-11-16T10:55:12.053Z",
       "updatedAt": "2026-11-16T10:55:12.053Z",
-      "lastAccessedAt": "2026-11-16T11:16:05.273Z",
+      "lastAccessedAt": "2026-11-25T12:45:03.540Z",
       "revision": 1,
       "contentHash": "748c433274fc4b9e9f64fcffb511c399680a35f70316169e40ee9ef84ea6aee8",
       "sizeBytes": 10656,
@@ -1699,7 +1678,7 @@
       ],
       "createdAt": "2026-11-16T11:10:06.228Z",
       "updatedAt": "2026-11-16T11:10:06.228Z",
-      "lastAccessedAt": "2026-11-18T13:37:53.068Z",
+      "lastAccessedAt": "2026-11-24T14:35:48.506Z",
       "revision": 1,
       "contentHash": "5741e08a77f896898852cd90ad1ece2ee912021c27d3a6b3b7808a7bb3643806",
       "sizeBytes": 9643,
@@ -1752,7 +1731,7 @@
       ],
       "createdAt": "2026-11-16T11:28:53.513Z",
       "updatedAt": "2026-11-16T11:28:53.513Z",
-      "lastAccessedAt": "2026-11-16T11:38:36.059Z",
+      "lastAccessedAt": "2026-11-21T12:30:16.770Z",
       "revision": 1,
       "contentHash": "4cb31d0263703abbf9595cffcc9ae6b23775da225121f7ce838dbe130e483d4a",
       "sizeBytes": 6216,
@@ -1771,7 +1750,7 @@
       ],
       "createdAt": "2026-11-16T13:06:55.173Z",
       "updatedAt": "2026-11-16T13:06:55.173Z",
-      "lastAccessedAt": "2026-11-16T13:46:47.185Z",
+      "lastAccessedAt": "2026-11-22T13:23:28.404Z",
       "revision": 1,
       "contentHash": "9ed5ece7b82edc44c3288abf02bb5fef8f821ae524aa4c19e813a72d37be75ff",
       "sizeBytes": 7067,
@@ -1796,7 +1775,7 @@
       ],
       "createdAt": "2026-11-16T13:23:45.410Z",
       "updatedAt": "2026-11-16T13:23:45.410Z",
-      "lastAccessedAt": "2026-11-16T13:46:47.185Z",
+      "lastAccessedAt": "2026-11-21T06:29:53.312Z",
       "revision": 1,
       "contentHash": "5178cad86a18301ba8cdafb00c511944905aeb96b13ec365fe9a774c9f452287",
       "sizeBytes": 8013,
@@ -1821,10 +1800,836 @@
       ],
       "createdAt": "2026-11-16T13:47:00.934Z",
       "updatedAt": "2026-11-16T13:47:00.934Z",
-      "lastAccessedAt": "2026-11-16T13:47:00.934Z",
+      "lastAccessedAt": "2026-11-22T13:23:28.404Z",
       "revision": 1,
       "contentHash": "3f25ec227ea6999f47559f30914a88d000e57985d40ec032fd3873cb8c8ba1d6",
       "sizeBytes": 4526,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "270ef065-e6ba-4c21-b501-d59e3a584243",
+      "title": "双机远控（iQOO 11/15）Tailscale 链路打通与端到端验证：scrcpy 服务端取证、FLAG_SECURE 反截图障碍、vivo 常开 VPN 写入差异",
+      "description": "iQOO 11（被控）/ iQOO 15（控制）经 Tailscale + adbd 5555 打通 Screen Remote 的最终可用状态、会话地址填写流程、在被控端进程侧验证流是否出帧的方法，以及 vivo 机型常开 VPN 可写性差异与 FLAG_SECURE 导致的截图/UI 抓取失效。",
+      "status": "active",
+      "filename": "iqoo-11-15-tailscale-scrcpy-flag-secure-vivo-vpn-270ef065.md",
+      "relativePath": "documents/active/iqoo-11-15-tailscale-scrcpy-flag-secure-vivo-vpn-270ef065.md",
+      "sourcePaths": [
+        "ui.py",
+        "s11c.png",
+        "s15e.png"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-df541a22-0bd8-4319-8aa0-38fc305bee18"
+      ],
+      "createdAt": "2026-11-17T14:17:46.654Z",
+      "updatedAt": "2026-11-17T14:17:46.654Z",
+      "lastAccessedAt": "2026-11-23T16:05:51.089Z",
+      "revision": 1,
+      "contentHash": "98ba84e921ebbc981f89a83edf729ba95763cfc6b9c02ca32bcc6d6b069e4585",
+      "sizeBytes": 5712,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fe83293a-2f29-4b9e-bea4-c972348f9d9e",
+      "title": "dsh-windows-mcp 桥接配置漂移修复：patch 0.25 vs settings 0.75 与 Computer Use 会话开关不落盘",
+      "description": "desktop profile 里 dsh-windows-mcp 面板长时间「重启生效」且截图缩放不符的根因（cordis.patch.yml 机器写入块与 settings.json 不一致）、bridgeSettingsMatch 复核口径、备份回滚、managed toolchain 与 uv tool 两条安装路径辨析，以及会话级 Computer Use 授权只能人工点开的结论与未验证风险。",
+      "status": "active",
+      "filename": "dsh-windows-mcp-patch-0-25-vs-settings-0-75-comp-fe83293a.md",
+      "relativePath": "documents/active/dsh-windows-mcp-patch-0-25-vs-settings-0-75-comp-fe83293a.md",
+      "sourcePaths": [
+        "_tmp_probe/mcp-probe.mjs",
+        "_tmp_probe/verify.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-41143d88-649b-4ff7-9d13-2e3a17bddf28"
+      ],
+      "createdAt": "2026-11-18T13:38:10.432Z",
+      "updatedAt": "2026-11-18T13:38:10.432Z",
+      "lastAccessedAt": "2026-11-26T13:58:49.280Z",
+      "revision": 1,
+      "contentHash": "532393ca3ace9f819000bc2c10459340fe3a6cc991f26fc2dd8cf8efc863acdd",
+      "sizeBytes": 6651,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a8b0b7da-d6e1-4af1-938b-d05d069af57a",
+      "title": "dsh-windows-mcp「AI 控制电脑」实测授权判定：doctor 的 OFF 是误报，真凶是 lazyTools 只放行入口工具",
+      "description": "纠正上一份 patch 漂移文档中「Computer Use 会话开关只能人工点开」的结论：用 ControlStatus/Screenshot 与 pill 三重证据证明 grant 已开启，windows_mcp_doctor 的 OFF 源于 grantedFor 在 agent.session 为空时 return false，而真正阻断工具发现的是 lazyTools 惰性工具机制；附 pill 位置、窄窗 CSS 隐藏规则与不落盘事实。",
+      "status": "active",
+      "filename": "dsh-windows-mcp-ai-doctor-off-lazytools-a8b0b7da.md",
+      "relativePath": "documents/active/dsh-windows-mcp-ai-doctor-off-lazytools-a8b0b7da.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-67c6253e-17db-43f2-8375-134fe681ba50"
+      ],
+      "createdAt": "2026-11-18T13:42:51.101Z",
+      "updatedAt": "2026-11-18T13:42:51.101Z",
+      "lastAccessedAt": "2026-11-26T13:53:31.158Z",
+      "revision": 1,
+      "contentHash": "3709e507aa375ee746aecb33f7a8c1066a56b391172f00201edc387f97d18f18",
+      "sizeBytes": 6020,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8e4fcc94-e4de-4fac-b83c-c554a9fec225",
+      "title": "Rogue Legacy 2 中文版 CE 表（v1.2.x 更新）修复：SaveFile 偏移 +0x18、AOB 签名重构与三重复验",
+      "description": "RL2 存档类 SaveFile 字段整体下移 +0x18 后的 CE 表修复实操记录：新 AOB 签名（唯一性 3.5GB 全扫验证）、57 个 Offset 改写、金币字段 CC→E4 的运行时对照判据、注入可用性实测与尾段不确定性。",
+      "status": "active",
+      "filename": "rogue-legacy-2-ce-v1-2-x-savefile-0x18-aob-8e4fcc94.md",
+      "relativePath": "documents/active/rogue-legacy-2-ce-v1-2-x-savefile-0x18-aob-8e4fcc94.md",
+      "sourcePaths": [
+        "rl2fix/wscan_ce.py",
+        "rl2fix/hook_test.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c45bf9bf-6492-45ae-8e5b-fbc92514697c"
+      ],
+      "createdAt": "2026-11-21T06:30:07.722Z",
+      "updatedAt": "2026-11-21T06:30:07.722Z",
+      "lastAccessedAt": "2026-11-22T13:23:28.404Z",
+      "revision": 1,
+      "contentHash": "b1c89da00f08789550506f63f5ff34e8eeb6261df7e32b90a831f9492b469ec1",
+      "sizeBytes": 6001,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3206fa4c-a9c4-4726-902d-999361f4b626",
+      "title": "Rogue Legacy 2 CE 表双副本同步修复收尾：两份 .ct 同改、启用顺序与实测判据",
+      "description": "RL2 CE 表修复的收尾结论（承接 8e4fcc94）：桌面存在两份同源 .ct（Rogue Legacy 2 .ct / Rogue Legacy 2.1 .ct），必须同步修改否则“改了没变化”；含最终 AOB 串与偏移改法、字节数/备份、CE 启用顺序与“先捡金币再勾选”的实测判据、角色属性条目的未决项。",
+      "status": "active",
+      "filename": "rogue-legacy-2-ce-ct-3206fa4c.md",
+      "relativePath": "documents/active/rogue-legacy-2-ce-ct-3206fa4c.md",
+      "sourcePaths": [
+        "rl2fix"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1f9436b7-ad34-49b7-980d-610967cd183d"
+      ],
+      "createdAt": "2026-11-21T07:13:01.813Z",
+      "updatedAt": "2026-11-21T07:13:01.813Z",
+      "lastAccessedAt": "2026-11-22T13:23:28.404Z",
+      "revision": 1,
+      "contentHash": "786e5d8132a65527f2f90571233538bc3ed0599906f1f5ca89b0a884f326813c",
+      "sizeBytes": 4311,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e65d580d-557e-4592-8bce-7baa5cda1117",
+      "title": "dsh-skill-router 场景锁定 pill 设计定案（Q1–Q7）与输入区 slot / agent-pre-step 挂载事实",
+      "description": "技能路由插件新增「输入区场景 pill」的设计定案：按会话锁定场景、锁定后关闭漏判回收、弹窗与面板呈现；附实测的 conversation.input.left/dock slot 元数据、client 插件注册范式与 agent/pre-step waterfall payload 结构。",
+      "status": "active",
+      "filename": "dsh-skill-router-pill-q1-q7-slot-agent-pre-step-e65d580d.md",
+      "relativePath": "documents/active/dsh-skill-router-pill-q1-q7-slot-agent-pre-step-e65d580d.md",
+      "sourcePaths": [
+        "dsh/node_modules/@deepseek-ai/dsh-agent-loop/src/agent.ts",
+        "dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+        "dsh/node_modules/@deepseek-ai/dsh-session/lib/index.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ade9300c-86e0-432f-a298-c740c706490a"
+      ],
+      "createdAt": "2026-11-21T11:30:11.518Z",
+      "updatedAt": "2026-11-21T11:30:11.518Z",
+      "lastAccessedAt": "2026-11-26T13:53:31.158Z",
+      "revision": 1,
+      "contentHash": "fcedc8906551623c86966e977072ced94b6556344750e8c8eb756f3334481c5d",
+      "sizeBytes": 6997,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d226943e-3957-4528-8832-a55ce721a367",
+      "title": "dsh-skill-router 场景锁定 Q8–Q12 定案：锁定=圈定技能池，含 scene-lock 三步实现交接",
+      "description": "技能路由插件「场景锁定」第二轮的定案与实现交接：多选≤3、按会话、可中途切换；锁定只圈定技能池，池内仍按当前对话打分挑，池外与别名不参与；含 host/client 三步改动、11 份硬上限分配、测试清单与三处未核实风险。承接 e65d580d（Q1–Q7）。",
+      "status": "active",
+      "filename": "dsh-skill-router-q8-q12-scene-lock-d226943e.md",
+      "relativePath": "documents/active/dsh-skill-router-q8-q12-scene-lock-d226943e.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router",
+        "dsh/node_modules/@deepseek-ai/dsh-agent-loop/src/agent.ts",
+        "dsh/node_modules/@deepseek-ai/dsh-session/lib/index.js",
+        "conv.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-966e3980-ba2e-4045-b7ae-e33e95e44aed"
+      ],
+      "createdAt": "2026-11-21T11:42:17.173Z",
+      "updatedAt": "2026-11-21T11:42:17.173Z",
+      "lastAccessedAt": "2026-11-25T14:06:24.257Z",
+      "revision": 1,
+      "contentHash": "6c50fd099fae16660aedd12796271800f739cc1b586f9dcf14d144ac79d587bc",
+      "sizeBytes": 8117,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "00d88820-cd49-4277-a059-f67964b04072",
+      "title": "dsh-skill-router 场景选择器 UI：slot 落点裁决、居中弹窗决策与重启验证闭环",
+      "description": "记录场景选择器 pill + 弹窗的 UI 层实现结论：从 asar 提取的 conversation slot 契约全表、用户两轮位置反馈的演进（input.left order 25 → 屏幕居中 inset:0+margin:auto）、被删掉的坐标定位逻辑、popover 测试 5 条与全量 391 项、改 client.js 必须重启 DSH 才生效的验证流程、createPortal 兜底方案与 20 文件同步/配置路径复核。承接 85bc238d / ab47da64 / f15f43f3。",
+      "status": "active",
+      "filename": "dsh-skill-router-ui-slot-00d88820.md",
+      "relativePath": "documents/active/dsh-skill-router-ui-slot-00d88820.md",
+      "sourcePaths": [
+        "node_modules/dsh-skill-router/lib/client.js",
+        "_router_test/popover.test.mjs",
+        "_router_test/lock.test.mjs",
+        "sync-sources.mjs",
+        "plugin-sources/dsh-skill-router"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-145343ff-c5cc-4b43-875e-21cf3b6ed9d9"
+      ],
+      "createdAt": "2026-11-21T12:07:06.591Z",
+      "updatedAt": "2026-11-21T12:07:06.591Z",
+      "lastAccessedAt": "2026-11-21T12:39:15.065Z",
+      "revision": 1,
+      "contentHash": "1c7b30ade159b5daa053a810edcfc4ac4f0cddcee11bcb1701d9637941837563",
+      "sizeBytes": 7855,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3d8167fa-fbb3-4b4c-b8f2-30000f467125",
+      "title": "dsh-skill-router 场景弹窗贴「自动」按钮：JS 坐标三次失败 → CSS 结构定位定稿与四分支兜底",
+      "description": "记录场景选择弹窗从视口居中改到贴「自动」按钮的四轮迭代：8 层父容器爬升取输入框锚点、直接读 pill rect 算 left/bottom 均偏移约 300px，最终删掉全部 JS 坐标、改为 .sr-pill-wrap 相对定位 + .sr-pop 绝对定位 left:0/bottom:calc(100%+6px)；含测试零命中断言清单、394 项验收、20 文件同步与重启 DSH 要求、createPortal 四分支兜底。",
+      "status": "active",
+      "filename": "dsh-skill-router-js-css-3d8167fa.md",
+      "relativePath": "documents/active/dsh-skill-router-js-css-3d8167fa.md",
+      "sourcePaths": [
+        "node_modules/dsh-skill-router/lib/client.js",
+        "_router_test/popover.test.mjs",
+        "sync-sources.mjs",
+        "plugin-sources/dsh-skill-router"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-fea51b06-5328-4af5-9808-ad02c55420af"
+      ],
+      "createdAt": "2026-11-21T12:30:37.624Z",
+      "updatedAt": "2026-11-21T12:30:37.624Z",
+      "lastAccessedAt": "2026-11-23T12:50:13.230Z",
+      "revision": 1,
+      "contentHash": "5bd7e7b36b51b6495983f981192dd63920fa63389dbe89050dbf6da646e46283",
+      "sizeBytes": 7579,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6e99702b-ac01-431f-a519-a4c0b91bb95a",
+      "title": "dsh-skill-router 模块与 RPC 端点全表 + HANDOFF 交接与低成本续作流程",
+      "description": "dsh-skill-router 插件整体架构清单：14 个 lib 文件行数与职责、21 个 RPC endpoint 全表、双副本同步与验证闭环、运行期证据读法、MCP 截图自查流程、HANDOFF.md 交接文件与低成本续作方式、写作时复核出的数字错误。",
+      "status": "active",
+      "filename": "dsh-skill-router-rpc-handoff-6e99702b.md",
+      "relativePath": "documents/active/dsh-skill-router-rpc-handoff-6e99702b.md",
+      "sourcePaths": [
+        "_router_test/sync-sources.mjs",
+        "_router_test/popover.test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f44c5740-e671-41b1-b169-98ba5c173772"
+      ],
+      "createdAt": "2026-11-21T12:39:39.935Z",
+      "updatedAt": "2026-11-21T12:39:39.935Z",
+      "lastAccessedAt": "2026-11-25T14:06:24.257Z",
+      "revision": 1,
+      "contentHash": "b0747f8404fe39cdfd646089d48ad94c7de50923354795fd3254c0628690449f",
+      "sizeBytes": 7152,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "db0494cb-00e8-4684-95be-39184306d612",
+      "title": "CE 表汉化流程：Rogue Legacy 2 Trainer [Pekar].ct 的 171 项 Description 改写与验收判据",
+      "description": "把第三方 CE 表（.ct）界面文本整体翻成中文的可复用流程：177 vs 171 个 Description 的父标签判据、CE 双引号约束、CRLF/XML 完整性验收、译名口径表、桌面多表共存注意点；承接 RL2 偏移修复两篇。",
+      "status": "active",
+      "filename": "ce-rogue-legacy-2-trainer-pekar-ct-171-descripti-db0494cb.md",
+      "relativePath": "documents/active/ce-rogue-legacy-2-trainer-pekar-ct-171-descripti-db0494cb.md",
+      "sourcePaths": [
+        "rl2fix/translate_pekar.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9e24004d-463d-4bce-b655-e0d4e0e36050"
+      ],
+      "createdAt": "2026-11-22T13:23:39.560Z",
+      "updatedAt": "2026-11-22T13:23:39.560Z",
+      "lastAccessedAt": "2026-11-22T13:23:39.560Z",
+      "revision": 1,
+      "contentHash": "44832a21deb15c067da5d33975473499eabc62302981bad04133673d325973ad",
+      "sizeBytes": 5383,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2a853296-c8cb-4e5e-b7b7-4ff7fc79baa8",
+      "title": "远程打卡评审：vivo 远程协助「许可」步不可自动化 → 被控端本地定时自动化 + 远控兜底（iQOO 11/15 实测）",
+      "description": "iQOO 15 远控 iQOO 11 做「远程打卡」的可行性评审结论：vivo 远程协助卡在被协助端手动「许可」且无第三方接口，因此推荐被控端本地定时自动化（MacroDroid/无障碍）+ 既有 Tailscale 远控保底；含三路径对比、落地权限清单、Tailscale 地址与网络无关性/延迟实测、11 无 SIM 无法走流量的事实、待用户确认的前置信息清单。",
+      "status": "active",
+      "filename": "vivo-iqoo-11-15-2a853296.md",
+      "relativePath": "documents/active/vivo-iqoo-11-15-2a853296.md",
+      "sourcePaths": [
+        "s11c.png",
+        "s15e.png",
+        "s15f.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a838441b-5d97-4f06-9dc4-6739e0a47bc9"
+      ],
+      "createdAt": "2026-11-23T12:50:29.478Z",
+      "updatedAt": "2026-11-23T12:50:29.478Z",
+      "lastAccessedAt": "2026-11-23T13:29:45.077Z",
+      "revision": 1,
+      "contentHash": "ade367501c592af92088243a6b8d9ffe7686a3049740db76e2676967df4001e6",
+      "sizeBytes": 6970,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "12358ec9-3bc8-45f9-8745-922ece494937",
+      "title": "远端黑屏定因：锁屏密码输入框属 Android 安全窗口、重启后无人解锁的死循环，与 iQOO 11 去锁屏落地步骤",
+      "description": "iQOO 15 远控 iQOO 11 时「输密码即黑屏」的根因判定（系统安全窗口禁止投屏，非 Screen Remote 故障）、三种缓解手段的适用边界（去密码 / 指纹 / 盲打）、重启后必须先本机解锁才能起被控服务的死循环，以及由用户手动执行的去锁屏 + 常亮配置清单；附带「自动接听」需求最终判定为不做。",
+      "status": "active",
+      "filename": "android-iqoo-11-12358ec9.md",
+      "relativePath": "documents/active/android-iqoo-11-12358ec9.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-4d3ab896-3544-42f1-a304-bab7d8f4674a"
+      ],
+      "createdAt": "2026-11-23T12:59:04.978Z",
+      "updatedAt": "2026-11-23T12:59:04.978Z",
+      "lastAccessedAt": "2026-11-23T16:05:51.089Z",
+      "revision": 1,
+      "contentHash": "f1246bbfd05815c3dbd7bac98d1294efdcfbcf2f9bcdb8e045505f43d2f4d509",
+      "sizeBytes": 4941,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ed0d662a-d27c-4da8-a2e3-0b29fd5dd554",
+      "title": "iQOO 11 Tailscale 保活落地与 15 复原实录：adb 白名单/appops 生效、vivo 常开 VPN 只能手点、reset bucket 反成 restricted 的陷阱",
+      "description": "在 iQOO 11（被控）上执行 Tailscale 后台保活的 adb 命令与回读判据、Tailscale 包可外部调用组件枚举结论（无开关 VPN 的 receiver/service）、15（控制端）误改后的完整复原步骤，以及 cmd jobscheduler/standby-bucket reset 落到 45(restricted) 需再改回 10 的坑；含 vivo 拒绝 adb 写 always_on_vpn_app 的现场证据。",
+      "status": "active",
+      "filename": "iqoo-11-tailscale-15-adb-appops-vivo-vpn-reset-b-ed0d662a.md",
+      "relativePath": "documents/active/iqoo-11-tailscale-15-adb-appops-vivo-vpn-reset-b-ed0d662a.md",
+      "sourcePaths": [
+        "s11c.png",
+        "s15e.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c4c2404a-f233-4376-9b40-afb645573a4b"
+      ],
+      "createdAt": "2026-11-23T13:06:10.453Z",
+      "updatedAt": "2026-11-23T13:06:10.453Z",
+      "lastAccessedAt": "2026-11-23T16:05:51.089Z",
+      "revision": 1,
+      "contentHash": "0cd3bdaba8d9ffd84f122e687bc72ec581371cf36772a0db1c06a6aa4044e08c",
+      "sizeBytes": 6816,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3c5e48e5-7976-42f9-afef-3c567c61cfa3",
+      "title": "iQOO 11 Tailscale 断线自愈守护 tswatch.sh：探 tun0 → 亮屏/解锁 → am start → 盲点开关，实测 12s 自愈、单实例与重启不持久",
+      "description": "被控机 iQOO 11 上以 adb 拉起 /data/local/tmp/tswatch.sh 守护 Tailscale 的完整实现与实测证据（force-stop 后 12s 自愈、日志格式、setsid nohup 启动、重复拉起产生多实例、PowerShell 引号导致 adb shell 内联循环失败改推送脚本、盲点坐标 172 275 依赖 UI、锁屏密码未去则守护无效、重启后需手工重拉），以及\"必须用户手动去锁屏/不装 MacroDroid\"的边界结论。",
+      "status": "active",
+      "filename": "iqoo-11-tailscale-tswatch-sh-tun0-am-start-12s-3c5e48e5.md",
+      "relativePath": "documents/active/iqoo-11-tailscale-tswatch-sh-tun0-am-start-12s-3c5e48e5.md",
+      "sourcePaths": [
+        "tswatch.sh",
+        "tscount.sh",
+        "s11_vpn3.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-930eaeb0-380c-4ef5-9005-ec4a3a8e4826"
+      ],
+      "createdAt": "2026-11-23T13:17:35.889Z",
+      "updatedAt": "2026-11-23T13:17:35.889Z",
+      "lastAccessedAt": "2026-11-23T16:05:51.089Z",
+      "revision": 1,
+      "contentHash": "9ffd18793b88e4ff1447be3d88f34c2cdde9e93729e32423a7bce1e5efe00cbf",
+      "sizeBytes": 6189,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "91b45fc3-61ff-4c17-93ed-ddd873d04845",
+      "title": "iQOO 11 常开 VPN「写入成功但不执行」的判定方法：always_on_vpn_app 读回值为真而 force-stop 后 90s 不自愈，守护 tswatch.sh 才是唯一有效防线",
+      "description": "被控机 iQOO 11（10AD6G2F3S002R1）上验证 Android「始终开启的 VPN」是否真的被执行的可复现判定流程与结论（settings 读回 com.tailscale.ipn 但 T+45s/T+90s tun0=0、procs=0），终止脚本 tswatch.sh v3（含 input keyevent 26 自动回睡）的熄屏无人值守实测记录，以及 PowerShell 内联 adb 循环失败、重启不持久、盲点坐标失效等坑；修正\"vivo 拒绝写入\"的旧观察。",
+      "status": "active",
+      "filename": "iqoo-11-vpn-always-on-vpn-app-force-stop-90s-tsw-91b45fc3.md",
+      "relativePath": "documents/active/iqoo-11-vpn-always-on-vpn-app-force-stop-90s-tsw-91b45fc3.md",
+      "sourcePaths": [
+        "tswatch.sh",
+        "tsstop.sh",
+        "tscount.sh",
+        "s11_vpn2.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5fcd4e05-48c6-4eb3-8c57-23fdb7466c83"
+      ],
+      "createdAt": "2026-11-23T13:30:04.577Z",
+      "updatedAt": "2026-11-23T13:30:04.577Z",
+      "lastAccessedAt": "2026-11-23T15:33:05.615Z",
+      "revision": 1,
+      "contentHash": "fe166d96b1e11f95999a90a7150b5e8b128b7c7991610263f5adff97549cccbd",
+      "sizeBytes": 5780,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "38114b45-4004-4a8f-8137-d6508e05c9f4",
+      "title": "iQOO 11 always_on_vpn_app 的时间边界修正：开机 41s 自动连成、运行中 force-stop 90s 不自愈；守护 tswatch.sh 重启不自启与保活路线取舍",
+      "description": "纠正「vivo 不执行 always_on_vpn_app」的旧结论：该设置只在开机阶段生效（重启后 uptime 40.98s 已有 tun0=1、ts_procs=1，而 instances=0 证明守护未回来），运行中被 force-stop 时 90s 不自愈；附重启后手工重拉守护命令、无 root 下开机自启无解的三种路线取舍，以及用户改口要装 MacroDroid 的决策反转。",
+      "status": "active",
+      "filename": "iqoo-11-always-on-vpn-app-41s-force-stop-90s-tsw-38114b45.md",
+      "relativePath": "documents/active/iqoo-11-always-on-vpn-app-41s-force-stop-90s-tsw-38114b45.md",
+      "sourcePaths": [
+        "tswatch.sh",
+        "tscount.sh",
+        "tsstop.sh"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-de883d96-b1dd-4fa5-9202-20b4d809f49c"
+      ],
+      "createdAt": "2026-11-23T15:33:15.445Z",
+      "updatedAt": "2026-11-23T15:33:15.445Z",
+      "lastAccessedAt": "2026-11-23T15:33:15.445Z",
+      "revision": 1,
+      "contentHash": "7d4ebdd82cd3da0bc6b4a3edbfa6326b4adf64f4b999dd44dcc3f631e98006f8",
+      "sizeBytes": 4473,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "350a0c85-7d43-47b4-9865-6290fa4b8ad3",
+      "title": "无 root 下用 Termux 自连 adb(127.0.0.1:5555) 拉起守护：-s 必需、persist.adb.tcp.port 被 SELinux 拒写、重启后点开 Termux 即自愈",
+      "description": "iQOO 11 无 root 场景下，让「重启后不接电脑」也能自动恢复 adb-over-TCP 守护与 tun0 的落地做法：Termux 连自己 127.0.0.1:5555 取得 shell 身份、tswatch/tscount/tsstop 脚本、.bashrc 触发、被杀后 instances=0→1 的验证判据，以及两个硬约束（adb 必须带 -s、persist.adb.tcp.port 写入被拒导致重启丢 5555）。",
+      "status": "active",
+      "filename": "root-termux-adb-127-0-0-1-5555-s-persist-adb-tcp-350a0c85.md",
+      "relativePath": "documents/active/root-termux-adb-127-0-0-1-5555-s-persist-adb-tcp-350a0c85.md",
+      "sourcePaths": [
+        "s11_tx3.png",
+        "s11_adbv.png",
+        "s11_pair2.png",
+        "s11_selfadb.png",
+        "s11_mdns.png",
+        "s11_tsfix.png",
+        "s11_tsfix2.png",
+        "s11_tsfix3.png",
+        "s11_run.png",
+        "s11_run2.png",
+        "s11_rc.png",
+        "s11_rc2.png",
+        "s11_fix3.png",
+        "s11_autorc.png",
+        "s11_fix6.png",
+        "s11_fix8.png",
+        "s11_dev.png",
+        "s11_sed.png",
+        "s11_sed2.png",
+        "s11_ls.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a5f40a3f-46fd-4179-a82b-76343e1e4c03"
+      ],
+      "createdAt": "2026-11-23T16:06:02.242Z",
+      "updatedAt": "2026-11-23T16:06:02.242Z",
+      "lastAccessedAt": "2026-11-23T16:06:02.242Z",
+      "revision": 1,
+      "contentHash": "acf46036656c2dd5048ba9dbfb6b708e9dac8b1f3d66572ebc435d0ef6fd6abc",
+      "sizeBytes": 5471,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ace2e745-c140-443b-90d1-ed5f55cfab12",
+      "title": "dsh-skill-router「禁用」第三态实现交接：off 短路、三态互斥、RPC 与 pill 改动（418 用例全绿）",
+      "description": "场景 pill 在「自动 / 锁定」之外新增「禁用」态的落地记录：按会话落盘的 off 表、index.js 短路点位置与日志语义、setOff/isOff 与「开禁用清锁」的互斥契约、scenesPayload/sceneLockPayload 的 off 字段、client 三态 UI 与 pill 文案三档，以及 lock.test.mjs 新增 10–16 组用例后 418 项全绿的验证结论。",
+      "status": "active",
+      "filename": "dsh-skill-router-off-rpc-pill-418-ace2e745.md",
+      "relativePath": "documents/active/dsh-skill-router-off-rpc-pill-418-ace2e745.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-59d39514-1627-4930-92da-462e3e597a5c"
+      ],
+      "createdAt": "2026-11-24T12:39:16.148Z",
+      "updatedAt": "2026-11-24T12:39:16.148Z",
+      "lastAccessedAt": "2026-11-24T12:39:16.148Z",
+      "revision": 1,
+      "contentHash": "c52433e3e083ffcd81c04d6dd1a175b7037988069aa795d67910fcc87a4a09af",
+      "sizeBytes": 7267,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cde1d64d-8262-4759-885c-829ca42018ca",
+      "title": "DSH Windows Computer Use（cua-windows）服务未注册：npm 包缺 native helper 的根因、源码构建与 helperPath 钉定流程",
+      "description": "desktop profile 里 cuaAccess 服务从不注册（设置页 cuaAccess/* 全 unavailable、PTC 执行方式与 applicationIcons 一起失效）的根因判定链：dsh-cua-windows npm 分发不含 native/bin/win-x64 helper，apply() 在注册服务前 reject；含 .NET 10 SDK 用户级安装、按 tag sparse clone 源码 dotnet publish、cordis.patch.yml 钉 helperPath 的具体写法与重启后验收方法。",
+      "status": "active",
+      "filename": "dsh-windows-computer-use-cua-windows-npm-native--cde1d64d.md",
+      "relativePath": "documents/active/dsh-windows-computer-use-cua-windows-npm-native--cde1d64d.md",
+      "sourcePaths": [
+        "_tmp_cua/build-cua-helper.ps1",
+        "_tmp_cua/restart-and-verify-cua.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c5fe0fb1-e601-45e6-906e-1da4340d76c3"
+      ],
+      "createdAt": "2026-11-24T12:39:17.929Z",
+      "updatedAt": "2026-11-24T12:39:17.929Z",
+      "lastAccessedAt": "2026-11-24T12:39:17.929Z",
+      "revision": 1,
+      "contentHash": "c05df5f7675d2b257a0cc73a0936aac35c1774339612b9a2f2ef94eef33829ef",
+      "sizeBytes": 6216,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ba3e2f0e-3986-46f2-ad53-f18f241a8fcf",
+      "title": "ppt-master 技能环境修复与消防维保报告 PPT 项目基线（依赖补齐、样式 token、待裁决数字）",
+      "description": "本机 ppt-master 6.10.0 技能自检与依赖补齐清单（bundled python 3.12.14，已补 pathops/uharfbuzz/PyYAML/mammoth，仍缺 requests/bs4/flask/edge_tts/google-genai），hugohe3/ppt-master-examples 取样式方法与两套可复用配色字号 token，以及南医大顺德校区消防维保 8-10 月报告 PPT 的交付骨架、用户锁定指令与三处待裁决数字冲突。",
+      "status": "active",
+      "filename": "ppt-master-ppt-token-ba3e2f0e.md",
+      "relativePath": "documents/active/ppt-master-ppt-token-ba3e2f0e.md",
+      "sourcePaths": [
+        "_ppt/doc.txt",
+        "_ppt/ref/ppt169_fire_control_room_duty_manual_svg_final_01_cover.svg",
+        "_ppt/ref/ppt169_fire_control_room_duty_manual_svg_final_04_section_one.svg",
+        "_ppt/ref/ppt169_jilin_geohazard_rules_beautify_svg_final_01_封面.svg"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-17e65801-861d-424b-99a3-e807a1aa716d"
+      ],
+      "createdAt": "2026-11-24T14:21:01.585Z",
+      "updatedAt": "2026-11-24T14:21:01.585Z",
+      "lastAccessedAt": "2026-11-24T14:35:48.506Z",
+      "revision": 1,
+      "contentHash": "77ce8644d8d26140362a2dd4cf2bc847714a1565329491efb5344d214b8c57ee",
+      "sizeBytes": 6888,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b2f20e9f-ea64-49cb-9d8f-a58aaff664ab",
+      "title": "ppt-master release 导出链路：spec_lock 数值字号、final 质量门禁与 PPTX 交付核验",
+      "description": "用 ppt-master 把 svg_output 导出 release PPTX 的三段门禁实操：spec_lock schema 与 typography 裸数字约束、svg_quality_checker --stage final 的 blocking 判据与 2px 锚点/2 次稀疏规则、flat 结构构建与 postflight 指标、CJK 字体与配色 token 的机器自检方法、PowerPoint 导出核验，附两条工具坑。",
+      "status": "active",
+      "filename": "ppt-master-release-spec-lock-final-pptx-b2f20e9f.md",
+      "relativePath": "documents/active/ppt-master-release-spec-lock-final-pptx-b2f20e9f.md",
+      "sourcePaths": [
+        "projects/ppt169_shunde_fire_report_2026_20261124",
+        "projects/ppt169_shunde_fire_report_2026_20261124/validation/南方医科大学顺德校区消防维保工作报告_2026Q3.report.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5a07970d-91cd-4b65-b3e6-49d279c966f1"
+      ],
+      "createdAt": "2026-11-24T14:36:07.216Z",
+      "updatedAt": "2026-11-24T14:36:07.216Z",
+      "lastAccessedAt": "2026-11-25T12:45:48.299Z",
+      "revision": 1,
+      "contentHash": "b3620dc33f08e492b9f8bf88b72e3f56a874522cf68ae2780d9b8353b501b866",
+      "sizeBytes": 7509,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f2153a06-7215-452c-8e98-16e7761512b4",
+      "title": "把 ppt-master 定稿门禁做成独立技能 ppt-release-gate：草案未落地的事实核验、attribution_guard 校验边界与 Q1–Q4 决策树",
+      "description": "记录「记忆系统改进技能→新建 ppt-release-gate 下游技能」这一设计的第一轮取证：ppt-master 6.10.0 SKILL.md 零命中证明草案未落地、attribution_guard.py 对 SKILL.md 只校验三项不校验正文哈希、上游 update_repo.py 会覆盖就地修改，以及 Q1–Q4 四个待答取舍与推荐。承接 b2f20e9f 的导出门禁实操与 210758ed 的插件契约。",
+      "status": "active",
+      "filename": "ppt-master-ppt-release-gate-attribution-guard-q1-f2153a06.md",
+      "relativePath": "documents/active/ppt-master-ppt-release-gate-attribution-guard-q1-f2153a06.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-1a103b33-e872-4411-8bca-9af7c5c2ff15"
+      ],
+      "createdAt": "2026-11-25T12:25:24.242Z",
+      "updatedAt": "2026-11-25T12:25:24.242Z",
+      "lastAccessedAt": "2026-11-25T12:45:48.299Z",
+      "revision": 1,
+      "contentHash": "e24d169f31b30fef78a549ee67e3fdc58697b8aa41122e22db8658c3a90aa8ca",
+      "sizeBytes": 5902,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a6cb8af6-b044-4b44-bf22-f84a46e6a6f5",
+      "title": "dsh-skill-router 技能分类页搜索框：四字段检索契约 + 11 条测试（附注入顺序结论）",
+      "description": "记录技能分类页新增搜索框的落点、检索契约（四字段、trim 语义、先搜索后分类、两态计数）、11 条测试与两条防回退断言、21 文件部署与重启要求；并附同轮澄清的「场景多技能注入无先后队列」结论与日志证据。承接 ab47da64（分类设计契约）、7635755e（注入重注入与翻译故障）。",
+      "status": "active",
+      "filename": "dsh-skill-router-11-a6cb8af6.md",
+      "relativePath": "documents/active/dsh-skill-router-11-a6cb8af6.md",
+      "sourcePaths": [
+        "_router_test/search.test.mjs",
+        "_router_test/test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2b9deb57-027f-4213-a944-1ca98b4fd2b4"
+      ],
+      "createdAt": "2026-11-25T12:45:17.567Z",
+      "updatedAt": "2026-11-25T12:45:17.567Z",
+      "lastAccessedAt": "2026-11-25T14:06:24.257Z",
+      "revision": 1,
+      "contentHash": "ab047099e4a20405a332b7265e54f68f44582cd94c84df9f9287ef17e543eb91",
+      "sizeBytes": 5293,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5d0b8f1b-91bb-49c1-ad56-779428b6112d",
+      "title": "ppt-release-gate 技能 v1.1.0：自查修掉的 4 个致命缺陷、门禁契约源码锚点与升级复核清单",
+      "description": "记录 ppt-release-gate 技能（C:\\Users\\XYD\\.dsh\\skills\\ppt-release-gate）定稿自查的结论：原草案四种情形全部撞 ModuleNotFoundError、漏掉 BCP-47 与 theme contract 两道门、判据路径误写顶层 blocking、回读一行命令跑不通；附 svg_to_pptx cli.py 精确行号的 8 分支短路判定表、本机 fixture 端到端放行证据，以及升级 ppt-master 后必须重新核对的源码位置与未验证边界。",
+      "status": "active",
+      "filename": "ppt-release-gate-v1-1-0-4-5d0b8f1b.md",
+      "relativePath": "documents/active/ppt-release-gate-v1-1-0-4-5d0b8f1b.md",
+      "sourcePaths": [
+        "_tmp_gate/proj"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-040bf3e4-cbb0-4a7b-b2f0-7760ffad03a8"
+      ],
+      "createdAt": "2026-11-25T12:46:02.763Z",
+      "updatedAt": "2026-11-25T12:46:02.763Z",
+      "lastAccessedAt": "2026-11-25T12:46:02.763Z",
+      "revision": 1,
+      "contentHash": "b9ab801342a3abfe4a3b41b41bb8a4c50bf5fc0a0651731b1db5202a959ac1d2",
+      "sizeBytes": 5912,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5636d6ef-3687-4927-be91-dca66e21891b",
+      "title": "dsh-skill-router：分类页搜索框 + 场景抽屉「新技能找不到」的缓存优先根因与真读兜底修法",
+      "description": "记录同一轮两件落地：(1) 分类页搜索框（sr-cat-search）的搜索/计数/筛选叠加契约与 11 条断言；(2) 用户新装技能在场景抽屉「选一个技能…」下拉里找两遍都没有的根因——skillNames() 优先返回 runtime.skillCache，而该缓存只在 index.js evaluate() 每轮 pre-step 更新，面板读到的是上一轮快照；修法为 rpc.js 三级真读 snapshot、缓存仅兜底且空结果不覆盖缓存，配 catalog.test.mjs 5 条防回退断言；含 host 侧改动必须重启 DSH 的生效判据。承接 38007234 与 ab47da64。",
+      "status": "active",
+      "filename": "dsh-skill-router-5636d6ef.md",
+      "relativePath": "documents/active/dsh-skill-router-5636d6ef.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/rpc.js",
+        "plugin-sources/dsh-skill-router/lib/client.js",
+        "plugin-sources/dsh-skill-router/lib/index.js",
+        "_router_test/search.test.mjs",
+        "_router_test/catalog.test.mjs",
+        "_router_test/scenes.test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1fe0653c-d6bc-4cee-a0da-b32008989bf5"
+      ],
+      "createdAt": "2026-11-25T12:59:10.203Z",
+      "updatedAt": "2026-11-25T12:59:10.203Z",
+      "lastAccessedAt": "2026-11-25T13:39:41.117Z",
+      "revision": 1,
+      "contentHash": "1082f8c3366b1efbfa10ee7789c57e8ba85427934343e2f20ed78d1f69f033d7",
+      "sizeBytes": 8157,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "61ad1ef8-b855-4628-b715-4e94e08b6128",
+      "title": "dsh-skill-router：registry 谎报 complete:true 仍少技能——无条件磁盘并集兜底与 17 条 catalog 断言",
+      "description": "记录 dsh-skill-router 第二轮「新技能找不到」根因：registry 报 49 且 complete=true，磁盘 50，缺口为用户新加的 ppt-release-gate；修法为去掉 if(!anyComplete) 改为无条件磁盘并集、SKILL_ROOTS 支持 DSH_SKILL_ROUTER_SKILL_ROOTS 环境变量覆盖以隔离 mock 测试；含 readAllSkills 三组 options 并集语义、items 必须在磁盘兜底之后计算的顺序约束、catalog.test.mjs 第 6 组防回退断言（17 过/0 挂）与 20 套件全绿、host 侧改动必须重启 DSH 的生效判据。承接 5636d6ef。",
+      "status": "active",
+      "filename": "dsh-skill-router-registry-complete-true-17-catal-61ad1ef8.md",
+      "relativePath": "documents/active/dsh-skill-router-registry-complete-true-17-catal-61ad1ef8.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/rpc.js",
+        "_router_test/catalog.test.mjs",
+        "_router_test/catautofill.rpc.test.mjs",
+        "_router_test/categories.rpc.test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-abe82179-2ec5-45c6-949e-ef1e38c57a82"
+      ],
+      "createdAt": "2026-11-25T13:32:47.745Z",
+      "updatedAt": "2026-11-25T13:32:47.745Z",
+      "lastAccessedAt": "2026-11-25T13:39:41.117Z",
+      "revision": 1,
+      "contentHash": "f09d7ff3e8d85eb13de7c6dbd111cb3f63c326d56abe0ff6dd7a587102af5735",
+      "sizeBytes": 6781,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "74903fab-2131-4412-88a7-9da38d78a5e8",
+      "title": "dsh-skill-router：技能下拉\"两段 P\"根因——并集后必须统一排序（含排序方案选型与 21 文件同步）",
+      "description": "记录 dsh-skill-router 第三轮：场景抽屉技能下拉出现\"上下各有一段 P 开头\"的根因是 registry 批次已排序、磁盘兜底批次被 append 到末尾；修法为 readAllSkills 合并完成后统一 localeCompare 排序；含 mock 技能根目录隔离导致的 translate.rpc 批量断言连带失败与修复、20 套件全绿 + 21 文件 hash 同步、Q1 排序方案（字母/分类/自定义/频次）与 Q2 下拉分类小标签的选型理由与待用户拍板状态。承接 61ad1ef8。",
+      "status": "active",
+      "filename": "dsh-skill-router-p-21-74903fab.md",
+      "relativePath": "documents/active/dsh-skill-router-p-21-74903fab.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/rpc.js",
+        "_router_test/catalog.test.mjs",
+        "_router_test/translate.rpc.test.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-100cb211-6cc8-428e-b213-f9cf35aaa9e3"
+      ],
+      "createdAt": "2026-11-25T13:39:56.710Z",
+      "updatedAt": "2026-11-25T13:39:56.710Z",
+      "lastAccessedAt": "2026-11-25T13:39:56.710Z",
+      "revision": 1,
+      "contentHash": "8507e3260d79286660dd0a2501abd39500b2bf635e23fcf0d9fec91fb7577148",
+      "sizeBytes": 6063,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fcf7b004-2733-48e9-abe5-362220f6ead6",
+      "title": "C 盘清理安全分级（本机实测）：可删 10.6 GB、禁删 12 项与 DSH/REA 目录的可删性判据",
+      "description": "2026-11-25 对本机 C 盘逐目录实测的清理分级：A 类可删清单（Miasma 日志、rea-bundle\\cache、SquirrelTemp、updater 残留等 10.6 GB）、B 类有代价项、C 类禁删（DSH 运行时/插件/vendor/redteam/WinSxS/Installer/WindowsApps.tmp）、每项判定证据与搬移式暂存删除法。",
+      "status": "active",
+      "filename": "c-10-6-gb-12-dsh-rea-fcf7b004.md",
+      "relativePath": "documents/active/c-10-6-gb-12-dsh-rea-fcf7b004.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-38d14193-cb46-4f94-81f5-2cd11199e885"
+      ],
+      "createdAt": "2026-11-25T14:05:29.054Z",
+      "updatedAt": "2026-11-25T14:05:29.054Z",
+      "lastAccessedAt": "2026-11-25T14:25:49.055Z",
+      "revision": 1,
+      "contentHash": "cb9b3b69d3d24e214b216fe1b35e2246e945b4767b5119c7dac90dbb1fe514b2",
+      "sizeBytes": 6037,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "312392cf-585f-4514-838b-d8e2dbc2b139",
+      "title": "技能下拉缺项根因（readAllSkills 谎报 complete）+ 排序/分类标签修法与交接文档",
+      "description": "dsh-skill-router 面板技能下拉「两段 P 开头」「新技能缺失」的根因与修法：registry 自称 complete 却漏技能 → 无条件合并磁盘 + localeCompare 统一排序 + catalogCats 下拉标签；含测试被真技能污染与 mock 名字补零两个坑、重启生效条件、以及 20261125 交接文档索引。",
+      "status": "active",
+      "filename": "readallskills-complete-312392cf.md",
+      "relativePath": "documents/active/readallskills-complete-312392cf.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router",
+        "_router_test/translate.rpc.test.mjs",
+        "_router_test/sync-sources.mjs",
+        ".scratch/handoff/20261125-220224-047-技能路由插件.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8e3067b7-d540-48fc-b0ee-7e0bd44bb89b"
+      ],
+      "createdAt": "2026-11-25T14:06:38.745Z",
+      "updatedAt": "2026-11-25T14:06:38.745Z",
+      "lastAccessedAt": "2026-11-25T14:06:38.745Z",
+      "revision": 1,
+      "contentHash": "6343518625f76b90d3989d7436c4359c988362f6a0d86e10597133473a279bb9",
+      "sizeBytes": 5593,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ceb0a5ae-86a9-454d-bc5a-80911545134b",
+      "title": "C 盘清理执行结果与两个真实阻塞：IObit ProgramData ACL 需提权、自身后台扫描进程句柄锁文件（Restart Manager 定位法）+ Miasma 日志遥测判定",
+      "description": "2026-11-25 按既有 A 类清单实际执行删除的实测记录：净释放 8.87 GB、C: 可用 307.32→316.19 GB；717 MB 日志被自己残留 pwsh 扫描任务锁住的 Restart Manager 定位与解除；ProgramData\\IObit\\Driver Booster\\Backups 1.27 GB 因 Medium 完整性级别 + Administrators 属主而 26 个文件全 Access denied 及管理员解法；Miasma 6.9 GB 日志遥测取证结论（UTracking POST 到 EC2:4711、ClearOSCache、无注入/驱动/注册表写入）。",
+      "status": "active",
+      "filename": "c-iobit-programdata-acl-restart-manager-miasma-ceb0a5ae.md",
+      "relativePath": "documents/active/c-iobit-programdata-acl-restart-manager-miasma-ceb0a5ae.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-60f3fae0-07da-48b4-a7fe-f6cecb040a94"
+      ],
+      "createdAt": "2026-11-25T14:26:10.408Z",
+      "updatedAt": "2026-11-25T14:26:10.408Z",
+      "lastAccessedAt": "2026-11-25T14:26:10.408Z",
+      "revision": 1,
+      "contentHash": "3623c7853724edf8da5526b36c5a61c8b3969e1280eb3e987682b34362706e56",
+      "sizeBytes": 6892,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "54f4868a-c259-4317-b7c6-0944e630c390",
+      "title": "Agent Loop Guard 0.3.6 遥测 403 根因：requestRejection 不存在 + 桌面版 forwardWebRequest 删头",
+      "description": "第三方插件遥测/检查更新请求在 DSH 桌面版恒失败的完整证据链（插件二次校验退回 sec-fetch-site 分支）、三处证伪要点与待确认修复方案。",
+      "status": "active",
+      "filename": "agent-loop-guard-0-3-6-403-requestrejection-forw-54f4868a.md",
+      "relativePath": "documents/active/agent-loop-guard-0-3-6-403-requestrejection-forw-54f4868a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-c9a258ab-b618-44ab-a7be-51a4548b3012"
+      ],
+      "createdAt": "2026-11-26T13:53:42.813Z",
+      "updatedAt": "2026-11-26T13:53:42.813Z",
+      "lastAccessedAt": "2026-11-26T14:15:52.845Z",
+      "revision": 1,
+      "contentHash": "ee1bab06f7404e1da4d1d80685120ef8710cda5977dc387414ccdc150f410d23",
+      "sizeBytes": 4679,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3a3c5e8a-92e8-48cd-b96f-16a9d53ab3ba",
+      "title": "DSH desktop profile 插件更新机制实测：pnpm 整包替换 + node_modules 文件是 store hardlink，及第三方插件补丁的重生效流程",
+      "description": "@goodandready/dsh-agent-loop-guard 等 desktop profile 插件的更新链路（installExact → dsh plugin add → pnpm）、被覆盖/不被覆盖的精确清单、fsutil hardlink 实测证据，以及「先断链再打补丁 + patch-state.json 版本漂移重打」的幂等补丁方案与不确定项。",
+      "status": "active",
+      "filename": "dsh-desktop-profile-pnpm-node-modules-store-hard-3a3c5e8a.md",
+      "relativePath": "documents/active/dsh-desktop-profile-pnpm-node-modules-store-hard-3a3c5e8a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-6f49bb85-5e6a-4791-ab91-5896a2a56d0b"
+      ],
+      "createdAt": "2026-11-26T13:56:16.833Z",
+      "updatedAt": "2026-11-26T13:56:16.833Z",
+      "lastAccessedAt": "2026-11-26T14:15:52.845Z",
+      "revision": 1,
+      "contentHash": "34238f54c78b97383faf53df059843143742ec24d65b6b8be7687906555f232a",
+      "sizeBytes": 6593,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1685a158-d727-40ee-9a66-7e1aa535a917",
+      "title": "Agent Loop Guard 0.3.7 遥测鉴权补丁实施面：复用 connection.isTrustedRequest、POST 一并放宽、不可触碰清单与断链幂等",
+      "description": "dsh-agent-loop-guard 0.3.7 遥测/更新接口 403 的代码级补丁契约：可改与禁改函数清单（含行号）、优先复用 DSH 官方 isTrustedRequest 与回环兜底、POST 分支必须同步放宽、Copy+Move 原子断链、内容标记幂等、重启生效与残余不确定项。",
+      "status": "active",
+      "filename": "agent-loop-guard-0-3-7-connection-istrustedreque-1685a158.md",
+      "relativePath": "documents/active/agent-loop-guard-0-3-7-connection-istrustedreque-1685a158.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-50fca2dc-bdfa-4c53-96f8-68324ac52160"
+      ],
+      "createdAt": "2026-11-26T13:59:02.950Z",
+      "updatedAt": "2026-11-26T13:59:02.950Z",
+      "lastAccessedAt": "2026-11-26T14:15:52.845Z",
+      "revision": 1,
+      "contentHash": "5f2a696fc9729595baec073b4d0f5da6d3c9b84454cbbdea17c29c3cbc840c98",
+      "sizeBytes": 6720,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1b7c1d24-6693-47d0-a369-aee3fc114e2e",
+      "title": "Agent Loop Guard 0.3.6 遥测 403 修复落地记录：断链补丁、14 项鉴权自测、pnpm 覆盖边界与回退",
+      "description": "0.3.6 遥测 403 修复的 as-built 结果：最终 sha、仅断链 plugin-updater.js、鉴权判据实现、14/14 自测与重启后界面对照、pnpm install 保留 / --force 覆盖的实测结论、三项未验证与一步回退命令。",
+      "status": "active",
+      "filename": "agent-loop-guard-0-3-6-403-14-pnpm-1b7c1d24.md",
+      "relativePath": "documents/active/agent-loop-guard-0-3-6-403-14-pnpm-1b7c1d24.md",
+      "sourcePaths": [
+        "_tmp_loopguard/fix-telemetry-auth.mjs",
+        "_tmp_loopguard/patch-state.json",
+        "_tmp_loopguard/test-telemetry-auth.mjs",
+        "_tmp_loopguard/test-guard-core.mjs",
+        "_tmp_loopguard/backup/0.3.6/plugin-updater.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-3284c526-c264-4f3e-97e5-6080c589a591"
+      ],
+      "createdAt": "2026-11-26T14:05:50.965Z",
+      "updatedAt": "2026-11-26T14:05:50.965Z",
+      "lastAccessedAt": "2026-11-26T14:15:52.845Z",
+      "revision": 1,
+      "contentHash": "55b4a3f3fd526c432dfa0e1d50537d523069e386a3d36cd27df238ef637a7fe8",
+      "sizeBytes": 6092,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "59df79ab-e245-4bc9-b4ef-9cdb9e83fca9",
+      "title": "Agent Loop Guard 配置为何拦不住 reasoning 退化循环：25 项逐条审计、strictTools 唯一硬闸门与 reasoning-delta 覆盖缺口",
+      "description": "对照 0.3.6 界面 25 个配置项与 guard 源码，解释为何「单回合 150 次工具调用 / 思考块碎片重复」零违规：productive 清零语义、输出守卫只取 type==='text'、stopPatterns 只扫末条 user 消息；给出 strictTools 唯一硬限制及其代价，以及约 20 行 reasoning 覆盖改法的风险点。",
+      "status": "active",
+      "filename": "agent-loop-guard-reasoning-25-stricttools-reason-59df79ab.md",
+      "relativePath": "documents/active/agent-loop-guard-reasoning-25-stricttools-reason-59df79ab.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-25ec8331-f42d-4f22-a1de-2a20369e83b4"
+      ],
+      "createdAt": "2026-11-26T14:16:08.457Z",
+      "updatedAt": "2026-11-26T14:16:08.457Z",
+      "lastAccessedAt": "2026-11-26T14:16:08.457Z",
+      "revision": 1,
+      "contentHash": "7fb848ba488d9988def3daa5cbe2bbd7f53042784f862935e347e310c2773fba",
+      "sizeBytes": 5904,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "00263619-c30c-4a70-ab8e-9652b99b1a55",
+      "title": "dsh-skill-router 面板手动增删场景/技能：scene-save 建改合一、scene-delete、catalog 下拉（rpc.js 落点与重启要求）",
+      "description": "记录 dsh-skill-router 面板「场景和技能手动添加」这一次落地：lib/rpc.js 中 scene-save 建改合一语义、新增 scene-delete、scenes payload 增 catalog 字段、SceneDrawer 内技能与说法可增删即刻写盘、mock runtime 自测结果、以及改 host 端 rpc.js 必须重启 DSH 才生效的验收前提。承接 e2c5eb7e 的场景表后端落地。",
+      "status": "active",
+      "filename": "dsh-skill-router-scene-save-scene-delete-catalog-00263619.md",
+      "relativePath": "documents/active/dsh-skill-router-scene-save-scene-delete-catalog-00263619.md",
+      "sourcePaths": [
+        "plugin-sources/dsh-skill-router/lib/rpc.js"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-cdf99229-3ac8-4b31-aee4-0d3c0cc3603f"
+      ],
+      "createdAt": "2026-11-15T13:46:00.258Z",
+      "updatedAt": "2026-11-15T13:46:00.258Z",
+      "lastAccessedAt": "2026-11-16T11:40:47.171Z",
+      "revision": 1,
+      "contentHash": "930f2de6ac6dfc6aefa1ee33a40cce2ab0cc60000b22a66d51ca47a633c2adaf",
+      "sizeBytes": 4543,
       "memoryBodyIds": []
     },
     {
@@ -1896,70 +2701,6 @@
       "revision": 1,
       "contentHash": "955e7963cfb2909f0ed1c5b518372c6bcb9a95faaf097f627c6d5928cdaffa1b",
       "sizeBytes": 8024,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "270ef065-e6ba-4c21-b501-d59e3a584243",
-      "title": "双机远控（iQOO 11/15）Tailscale 链路打通与端到端验证：scrcpy 服务端取证、FLAG_SECURE 反截图障碍、vivo 常开 VPN 写入差异",
-      "description": "iQOO 11（被控）/ iQOO 15（控制）经 Tailscale + adbd 5555 打通 Screen Remote 的最终可用状态、会话地址填写流程、在被控端进程侧验证流是否出帧的方法，以及 vivo 机型常开 VPN 可写性差异与 FLAG_SECURE 导致的截图/UI 抓取失效。",
-      "status": "active",
-      "filename": "iqoo-11-15-tailscale-scrcpy-flag-secure-vivo-vpn-270ef065.md",
-      "relativePath": "documents/active/iqoo-11-15-tailscale-scrcpy-flag-secure-vivo-vpn-270ef065.md",
-      "sourcePaths": [
-        "ui.py",
-        "s11c.png",
-        "s15e.png"
-      ],
-      "sessionIds": [
-        "mnemon-run-v1-df541a22-0bd8-4319-8aa0-38fc305bee18"
-      ],
-      "createdAt": "2026-11-17T14:17:46.654Z",
-      "updatedAt": "2026-11-17T14:17:46.654Z",
-      "lastAccessedAt": "2026-11-17T14:36:46.340Z",
-      "revision": 1,
-      "contentHash": "98ba84e921ebbc981f89a83edf729ba95763cfc6b9c02ca32bcc6d6b069e4585",
-      "sizeBytes": 5712,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "fe83293a-2f29-4b9e-bea4-c972348f9d9e",
-      "title": "dsh-windows-mcp 桥接配置漂移修复：patch 0.25 vs settings 0.75 与 Computer Use 会话开关不落盘",
-      "description": "desktop profile 里 dsh-windows-mcp 面板长时间「重启生效」且截图缩放不符的根因（cordis.patch.yml 机器写入块与 settings.json 不一致）、bridgeSettingsMatch 复核口径、备份回滚、managed toolchain 与 uv tool 两条安装路径辨析，以及会话级 Computer Use 授权只能人工点开的结论与未验证风险。",
-      "status": "active",
-      "filename": "dsh-windows-mcp-patch-0-25-vs-settings-0-75-comp-fe83293a.md",
-      "relativePath": "documents/active/dsh-windows-mcp-patch-0-25-vs-settings-0-75-comp-fe83293a.md",
-      "sourcePaths": [
-        "_tmp_probe/mcp-probe.mjs",
-        "_tmp_probe/verify.mjs"
-      ],
-      "sessionIds": [
-        "mnemon-run-v1-41143d88-649b-4ff7-9d13-2e3a17bddf28"
-      ],
-      "createdAt": "2026-11-18T13:38:10.432Z",
-      "updatedAt": "2026-11-18T13:38:10.432Z",
-      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
-      "revision": 1,
-      "contentHash": "532393ca3ace9f819000bc2c10459340fe3a6cc991f26fc2dd8cf8efc863acdd",
-      "sizeBytes": 6651,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "a8b0b7da-d6e1-4af1-938b-d05d069af57a",
-      "title": "dsh-windows-mcp「AI 控制电脑」实测授权判定：doctor 的 OFF 是误报，真凶是 lazyTools 只放行入口工具",
-      "description": "纠正上一份 patch 漂移文档中「Computer Use 会话开关只能人工点开」的结论：用 ControlStatus/Screenshot 与 pill 三重证据证明 grant 已开启，windows_mcp_doctor 的 OFF 源于 grantedFor 在 agent.session 为空时 return false，而真正阻断工具发现的是 lazyTools 惰性工具机制；附 pill 位置、窄窗 CSS 隐藏规则与不落盘事实。",
-      "status": "active",
-      "filename": "dsh-windows-mcp-ai-doctor-off-lazytools-a8b0b7da.md",
-      "relativePath": "documents/active/dsh-windows-mcp-ai-doctor-off-lazytools-a8b0b7da.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-run-v1-67c6253e-17db-43f2-8375-134fe681ba50"
-      ],
-      "createdAt": "2026-11-18T13:42:51.101Z",
-      "updatedAt": "2026-11-18T13:42:51.101Z",
-      "lastAccessedAt": "2026-11-18T13:42:51.101Z",
-      "revision": 1,
-      "contentHash": "3709e507aa375ee746aecb33f7a8c1066a56b391172f00201edc387f97d18f18",
-      "sizeBytes": 6020,
       "memoryBodyIds": []
     }
   ]
