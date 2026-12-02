@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "68a2face57c24fc275fa96e4df2b5db75f21dc9db1dba728c739cdf577ef6059",
+    "payload/runtime/memories.json": "756a40715bbed68709105f4ee310ee2275c0014bfee35321d859b25585504697",
     "payload/runtime/USER.md": "9d5336d826ce369cea0351acdd7a0ec49c0aeec6908bc852f731da886860ab59",
-    "payload/runtime/MEMORY.md": "71ae3fe099057f2cf0ca19343e6b0a24ac7ff93edf422e2d163df3de0bc8f376",
-    "payload/documents/index.json": "4118fcd09e84f6618c17c18d533f8ee361c51ae53f7e61fefd539622d0facd8c",
+    "payload/runtime/MEMORY.md": "0e6a7e5a5ca9be31b1650362248c69d4a585a930ccb15b621a750ec7d8af5491",
+    "payload/documents/index.json": "c8e3844bc051df074b758425c62df3bbbfc79783fb44b971bf3f862ff6ddaf0b",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -126,6 +126,10 @@
     "payload/documents/active/com-xlfd-gongwangtong-lsftp-site-31b1a18f.md": "885283a838b4d0b0a077c146b4835676d8ca94138a2f2023e6237291482cbfa3",
     "payload/documents/active/1-3-x-api-adbtunnel-trial-expired-frp-zerotier-259cdc0b.md": "a6383905859af8a2fb224ff2764ac43008e58e7128778cfadc5edbb895ff0f2a",
     "payload/documents/active/zerotier-tailscale-github-vivo-adb-ipv6-screen-r-7971ba2b.md": "6cc345414ad476afbbc1b509ba9a5ddaf6c1266981efb9f32a5f751a8882dc0a",
+    "payload/documents/active/dsh-skill-router-manual-guessed-muted-5fa1463a.md": "6d6db26024dc0b912bff7b7a4d3f3ddefed89aca3ebd9a0bf985c1eec522c2a2",
+    "payload/documents/active/dsh-skill-router-categories-json-d97f287e.md": "c4264d34d11650d0134313555c3236b13aff9bc112f4ed4e696bcda8b1c1075b",
+    "payload/documents/active/dsh-skill-router-q1-unmute-38-q2-q4-905d74e8.md": "38de0a44b73295233c98a35c08f86cea5bd19d127c93920b85e82dbbe4593243",
+    "payload/documents/active/dsh-skill-router-skill-delete-js-49-23-1109c4e1.md": "b2a5085cf0a9e09746c487657f92210442b42e74aeeffc8f861abe5e615d2e6d",
     "payload/data/.dsh-memory-bodies.json": "9adbc6f2ac2f46d33ef7ca300fe77703588b6b7c446ced913c15dadc7608145a",
     "payload/data/default/mnemon.db": "913aa785b30bdfe1a8a385022de16536ba4f4cda04cc2e436796b6232176ced0"
   }
