@@ -1823,7 +1823,7 @@
       ],
       "createdAt": "2026-11-17T14:17:46.654Z",
       "updatedAt": "2026-11-17T14:17:46.654Z",
-      "lastAccessedAt": "2026-11-23T16:05:51.089Z",
+      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
       "revision": 1,
       "contentHash": "98ba84e921ebbc981f89a83edf729ba95763cfc6b9c02ca32bcc6d6b069e4585",
       "sizeBytes": 5712,
@@ -2220,7 +2220,7 @@
       ],
       "createdAt": "2026-11-23T16:06:02.242Z",
       "updatedAt": "2026-11-23T16:06:02.242Z",
-      "lastAccessedAt": "2026-11-23T16:06:02.242Z",
+      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
       "revision": 1,
       "contentHash": "acf46036656c2dd5048ba9dbfb6b708e9dac8b1f3d66572ebc435d0ef6fd6abc",
       "sizeBytes": 5471,
@@ -2649,7 +2649,7 @@
       ],
       "createdAt": "2026-11-17T13:17:37.945Z",
       "updatedAt": "2026-11-17T13:17:37.945Z",
-      "lastAccessedAt": "2026-11-17T14:36:46.340Z",
+      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
       "revision": 1,
       "contentHash": "06a9f376ca2d8447659d7de27016cc963e7694af1d651d614c1b63708f6d4b58",
       "sizeBytes": 6209,
@@ -2697,7 +2697,7 @@
       ],
       "createdAt": "2026-11-17T14:05:21.389Z",
       "updatedAt": "2026-11-17T14:05:21.389Z",
-      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
       "revision": 1,
       "contentHash": "955e7963cfb2909f0ed1c5b518372c6bcb9a95faaf097f627c6d5928cdaffa1b",
       "sizeBytes": 8024,
@@ -2800,6 +2800,27 @@
       "revision": 1,
       "contentHash": "f206111c4e73a7317c52610ea3122df11b964393015057a3ef140eb38b8f11df",
       "sizeBytes": 5267,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e0f94ef5-1f72-4e51-9934-c51289bea4bf",
+      "title": "Screen Remote 连接失败根因：被控端 adb 5555 未监听（Tailscale 直连排障手册）",
+      "description": "双机远控实测：Screen Remote 连接失败 = 被控端 adb 5555 未监听导致 RST，含三层判定、修复命令与 30 秒复发自检",
+      "status": "active",
+      "filename": "screen-remote-adb-5555-tailscale-e0f94ef5.md",
+      "relativePath": "documents/active/screen-remote-adb-5555-tailscale-e0f94ef5.md",
+      "sourcePaths": [
+        "20261203-204336-821-双机远控保活.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d0741cb7-35ac-4c99-850e-09f94e0afc11"
+      ],
+      "createdAt": "2026-12-03T12:58:51.280Z",
+      "updatedAt": "2026-12-03T12:58:51.280Z",
+      "lastAccessedAt": "2026-12-03T12:58:51.280Z",
+      "revision": 1,
+      "contentHash": "be1a95b35d84c6f19c1f540bada274f546a150c0256c4d74cae8f560083f7d4b",
+      "sizeBytes": 4432,
       "memoryBodyIds": []
     }
   ]

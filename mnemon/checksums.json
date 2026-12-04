@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "756a40715bbed68709105f4ee310ee2275c0014bfee35321d859b25585504697",
+    "payload/runtime/memories.json": "c54ea5da8b4283e9e26ad776d9599dac6f60985ab99258b2444f7a32124b62a6",
     "payload/runtime/USER.md": "9d5336d826ce369cea0351acdd7a0ec49c0aeec6908bc852f731da886860ab59",
-    "payload/runtime/MEMORY.md": "0e6a7e5a5ca9be31b1650362248c69d4a585a930ccb15b621a750ec7d8af5491",
-    "payload/documents/index.json": "c8e3844bc051df074b758425c62df3bbbfc79783fb44b971bf3f862ff6ddaf0b",
+    "payload/runtime/MEMORY.md": "9412c7899288853713d91515b6919b6e34b669610abd4106ccece0e2186279b1",
+    "payload/documents/index.json": "8d74feccffde9acdf3a4bf308eb0ce2853941a5f95bd48b33d8207af9ca3ed53",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -130,6 +130,7 @@
     "payload/documents/active/dsh-skill-router-categories-json-d97f287e.md": "c4264d34d11650d0134313555c3236b13aff9bc112f4ed4e696bcda8b1c1075b",
     "payload/documents/active/dsh-skill-router-q1-unmute-38-q2-q4-905d74e8.md": "38de0a44b73295233c98a35c08f86cea5bd19d127c93920b85e82dbbe4593243",
     "payload/documents/active/dsh-skill-router-skill-delete-js-49-23-1109c4e1.md": "b2a5085cf0a9e09746c487657f92210442b42e74aeeffc8f861abe5e615d2e6d",
+    "payload/documents/active/screen-remote-adb-5555-tailscale-e0f94ef5.md": "9fb4fcb7b54837455c2b7fd255f6427b368e014377b3744cb001bf1b08bf80a8",
     "payload/data/.dsh-memory-bodies.json": "9adbc6f2ac2f46d33ef7ca300fe77703588b6b7c446ced913c15dadc7608145a",
     "payload/data/default/mnemon.db": "913aa785b30bdfe1a8a385022de16536ba4f4cda04cc2e436796b6232176ced0"
   }
