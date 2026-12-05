@@ -19,11 +19,12 @@
       "target": "user",
       "importance": "critical",
       "created_at": "2026-10-24T08:27:02.050Z",
-      "updated_at": "2026-10-24T08:27:02.050Z",
+      "updated_at": "2026-12-04T09:33:18.042Z",
+      "pinned": true,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-10-24T08:27:02.050Z"
+        "at": "2026-12-04T09:33:18.042Z"
       }
     },
     {
@@ -114,26 +115,26 @@
     {
       "content": "用手机/设备时需要助手停手：他主动操作期间不要同时用 adb 点击或改动他的设备；能代做的操作他希望助手直接做完，而不是让他自己一步步点。",
       "target": "user",
-      "importance": "normal",
+      "importance": "critical",
       "created_at": "2026-11-17T14:05:22.896Z",
-      "updated_at": "2026-11-17T14:05:22.896Z",
+      "updated_at": "2026-12-04T09:32:58.363Z",
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-11-17T14:05:22.896Z"
+        "at": "2026-12-04T09:32:58.363Z"
       }
     },
     {
-      "content": "用命令时，优先用PowerShell 7",
+      "content": "当你要编辑命令、写命令或者输入指令的时候，优先用PowerShell 7",
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-12-03T12:43:19.485Z",
-      "updated_at": "2026-12-03T12:43:22.875Z",
+      "updated_at": "2026-12-04T13:33:54.302Z",
       "pinned": true,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-12-03T12:43:22.875Z"
+        "at": "2026-12-04T13:33:54.302Z"
       }
     }
   ]

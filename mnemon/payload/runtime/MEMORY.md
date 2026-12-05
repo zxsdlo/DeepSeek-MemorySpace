@@ -14,4 +14,4 @@ DSH 的 workspace-write 沙箱把 pwsh 降为 Low 完整性级别（S-1-16-4096 
 §
 在开新对话和做任务时首轮必须要调用/grilling
 §
-用命令时，优先用PowerShell 7
+当你要编辑命令、写命令或者输入指令的时候，优先用PowerShell 7
