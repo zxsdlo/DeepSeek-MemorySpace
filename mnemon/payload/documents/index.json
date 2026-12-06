@@ -1823,7 +1823,7 @@
       ],
       "createdAt": "2026-11-17T14:17:46.654Z",
       "updatedAt": "2026-11-17T14:17:46.654Z",
-      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
+      "lastAccessedAt": "2026-12-05T15:08:53.238Z",
       "revision": 1,
       "contentHash": "98ba84e921ebbc981f89a83edf729ba95763cfc6b9c02ca32bcc6d6b069e4585",
       "sizeBytes": 5712,
@@ -2069,7 +2069,7 @@
       ],
       "createdAt": "2026-11-23T12:50:29.478Z",
       "updatedAt": "2026-11-23T12:50:29.478Z",
-      "lastAccessedAt": "2026-11-23T13:29:45.077Z",
+      "lastAccessedAt": "2026-12-05T15:08:53.238Z",
       "revision": 1,
       "contentHash": "ade367501c592af92088243a6b8d9ffe7686a3049740db76e2676967df4001e6",
       "sizeBytes": 6970,
@@ -2697,7 +2697,7 @@
       ],
       "createdAt": "2026-11-17T14:05:21.389Z",
       "updatedAt": "2026-11-17T14:05:21.389Z",
-      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
+      "lastAccessedAt": "2026-12-05T15:08:53.238Z",
       "revision": 1,
       "contentHash": "955e7963cfb2909f0ed1c5b518372c6bcb9a95faaf097f627c6d5928cdaffa1b",
       "sizeBytes": 8024,
@@ -2817,10 +2817,31 @@
       ],
       "createdAt": "2026-12-03T12:58:51.280Z",
       "updatedAt": "2026-12-03T12:58:51.280Z",
-      "lastAccessedAt": "2026-12-03T12:58:51.280Z",
+      "lastAccessedAt": "2026-12-05T15:08:53.238Z",
       "revision": 1,
       "contentHash": "be1a95b35d84c6f19c1f540bada274f546a150c0256c4d74cae8f560083f7d4b",
       "sizeBytes": 4432,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6f024488-95b7-4a3d-9921-6630f5ecaa58",
+      "title": "RustDesk Android 被控端「连接错误」根因与 PC 自建 hbbs/hbbr 方案",
+      "description": "RustDesk 1.5.3 在 15 控 11 时报「Access to mobile devices is restricted in your country」的服务端封锁根因与 APK 检索证据；PC 自建 hbbs/hbbr + Tailscale 方案、端口与带宽结论、输入控制 InputService 未绑定故障、root GhostLock 阻塞现状。",
+      "status": "active",
+      "filename": "rustdesk-android-pc-hbbs-hbbr-6f024488.md",
+      "relativePath": "documents/active/rustdesk-android-pc-hbbs-hbbr-6f024488.md",
+      "sourcePaths": [
+        "20261205-225402-双机远控-5555与RustDesk.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f645c5a9-de0d-4577-8f0a-932ba0414682"
+      ],
+      "createdAt": "2026-12-05T15:09:13.150Z",
+      "updatedAt": "2026-12-05T15:09:13.150Z",
+      "lastAccessedAt": "2026-12-05T15:09:13.150Z",
+      "revision": 1,
+      "contentHash": "bacbc2c496d3f7d78cc3455196ca0bfe028951f0c6903c9463d4ce45ac73f6a5",
+      "sizeBytes": 8798,
       "memoryBodyIds": []
     }
   ]
