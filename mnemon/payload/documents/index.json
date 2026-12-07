@@ -1246,7 +1246,7 @@
       ],
       "createdAt": "2026-11-15T02:09:06.536Z",
       "updatedAt": "2026-11-15T02:09:06.536Z",
-      "lastAccessedAt": "2026-11-26T13:56:01.713Z",
+      "lastAccessedAt": "2026-12-06T13:33:35.969Z",
       "revision": 1,
       "contentHash": "c1d9949c4a560c15c40aa43bbbea3e9bc485fc690c1876e6cd033a74062df49c",
       "sizeBytes": 6516,
@@ -1823,7 +1823,7 @@
       ],
       "createdAt": "2026-11-17T14:17:46.654Z",
       "updatedAt": "2026-11-17T14:17:46.654Z",
-      "lastAccessedAt": "2026-12-05T15:08:53.238Z",
+      "lastAccessedAt": "2026-12-06T13:05:35.867Z",
       "revision": 1,
       "contentHash": "98ba84e921ebbc981f89a83edf729ba95763cfc6b9c02ca32bcc6d6b069e4585",
       "sizeBytes": 5712,
@@ -2649,7 +2649,7 @@
       ],
       "createdAt": "2026-11-17T13:17:37.945Z",
       "updatedAt": "2026-11-17T13:17:37.945Z",
-      "lastAccessedAt": "2026-12-03T12:58:36.771Z",
+      "lastAccessedAt": "2026-12-06T13:03:52.293Z",
       "revision": 1,
       "contentHash": "06a9f376ca2d8447659d7de27016cc963e7694af1d651d614c1b63708f6d4b58",
       "sizeBytes": 6209,
@@ -2675,7 +2675,7 @@
       ],
       "createdAt": "2026-11-17T13:38:12.629Z",
       "updatedAt": "2026-11-17T13:38:12.629Z",
-      "lastAccessedAt": "2026-11-18T13:42:38.037Z",
+      "lastAccessedAt": "2026-12-06T13:05:35.867Z",
       "revision": 1,
       "contentHash": "6257edb8310f0b3fd50a3ef576cf58062c03c54f649fce4bcde95fcdecf4c302",
       "sizeBytes": 6640,
@@ -2697,7 +2697,7 @@
       ],
       "createdAt": "2026-11-17T14:05:21.389Z",
       "updatedAt": "2026-11-17T14:05:21.389Z",
-      "lastAccessedAt": "2026-12-05T15:08:53.238Z",
+      "lastAccessedAt": "2026-12-06T13:33:35.969Z",
       "revision": 1,
       "contentHash": "955e7963cfb2909f0ed1c5b518372c6bcb9a95faaf097f627c6d5928cdaffa1b",
       "sizeBytes": 8024,
@@ -2838,10 +2838,58 @@
       ],
       "createdAt": "2026-12-05T15:09:13.150Z",
       "updatedAt": "2026-12-05T15:09:13.150Z",
-      "lastAccessedAt": "2026-12-05T15:09:13.150Z",
+      "lastAccessedAt": "2026-12-06T13:33:35.969Z",
       "revision": 1,
       "contentHash": "bacbc2c496d3f7d78cc3455196ca0bfe028951f0c6903c9463d4ce45ac73f6a5",
       "sizeBytes": 8798,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6b43fc76-36bc-4b19-8087-80e5ed6d6d0a",
+      "title": "RustDesk 自建服务器 Windows 部署脚本包：批处理实测坑与操作 runbook",
+      "description": "hbtest/hbboot/hbstatus 三脚本交付物清单；timeout /t 在重定向 stdin 下零等待的致命 bug 与 ping 延时修法；官方 zip 内 x86_64/ 子目录结构；schtasks 单引号带空格路径与 if...& 短路实测；四步部署 runbook 与 Tailscale 同 tailnet / 真重启依赖。",
+      "status": "active",
+      "filename": "rustdesk-windows-runbook-6b43fc76.md",
+      "relativePath": "documents/active/rustdesk-windows-runbook-6b43fc76.md",
+      "sourcePaths": [
+        "rustdesk-server-deploy/hbboot.bat",
+        "rustdesk-server-deploy/hbstatus.bat",
+        "rustdesk-server-deploy/hbtest.bat",
+        "rustdesk-server-deploy/README.md",
+        "rustdesk-server-deploy/明天操作清单.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-24a5860d-5bf6-4558-a7a5-08b30f92f6da"
+      ],
+      "createdAt": "2026-12-06T13:05:49.554Z",
+      "updatedAt": "2026-12-06T13:05:49.554Z",
+      "lastAccessedAt": "2026-12-06T13:33:35.969Z",
+      "revision": 1,
+      "contentHash": "7f3d7caa1489870a37519c651f1bae92d6fcca8f3c274fc8f91c2fa474bca72c",
+      "sizeBytes": 6098,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "aa88e80d-e671-41db-aa5b-d2175b434882",
+      "title": "RustDesk 自建服务器《Windows 纯手工部署手册》成品结构与真机界面事实",
+      "description": "33 页手工施工手册的章节/图位布局、RustDesk 1.5.3 手机端真实设置入口与四框填法（API 留空、Key、四个 P2P 开关）、双手机 Tailscale IP、docx 代码块溢出与图注校验的修复手法。",
+      "status": "active",
+      "filename": "rustdesk-windows-aa88e80d.md",
+      "relativePath": "documents/active/rustdesk-windows-aa88e80d.md",
+      "sourcePaths": [
+        "rustdesk-server-deploy/RustDesk自建服务器-手工部署手册.docx",
+        "rustdesk-server-deploy/figures/图4-tailnet设备列表.png",
+        "rustdesk-server-deploy/figures/图6-真实弹窗.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-28902d28-0d60-484f-ab6f-d36c1c420f31"
+      ],
+      "createdAt": "2026-12-06T13:34:06.043Z",
+      "updatedAt": "2026-12-06T13:34:06.043Z",
+      "lastAccessedAt": "2026-12-06T13:34:06.043Z",
+      "revision": 1,
+      "contentHash": "59f48c52a26cc75cc32b22ee8002197e51c153f7d809ffad265a81f103faba2b",
+      "sizeBytes": 6073,
       "memoryBodyIds": []
     }
   ]
