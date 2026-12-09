@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "f44b14c885dc631b4e4a5e5917fc751b595817f240154d8e4d1c12dc98700c41",
     "payload/runtime/USER.md": "9d5336d826ce369cea0351acdd7a0ec49c0aeec6908bc852f731da886860ab59",
     "payload/runtime/MEMORY.md": "a688678032b2992d01c70e954d8adf7225ad04ef77f20aaa01e83fdf0c9bfe09",
-    "payload/documents/index.json": "bfc4295e05f3f5eb8da5029dde0c64748bd6a5a6201e3c0fc6ed46fdd05bfe29",
+    "payload/documents/index.json": "7b52e4d56d17e16ea6d7dcdf0a0e15cc8b7ede8bdf9587df26f2b0a539059b35",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -134,6 +134,8 @@
     "payload/documents/active/rustdesk-android-pc-hbbs-hbbr-6f024488.md": "e66c87a1c9a238b9a6aa33fe17337993e152175c1de3565d2ce4eace6a78cef4",
     "payload/documents/active/rustdesk-windows-runbook-6b43fc76.md": "af022a9a2b614fd0c329ec8d4047144b4826f6af296fd18e5bdefa03477bf2c8",
     "payload/documents/active/rustdesk-windows-aa88e80d.md": "5e9f1bccb965abf7df525f348f1ff557ab6549823b88b72f31a1052196b48323",
+    "payload/documents/active/33-dsh-c1-c12-6a222360.md": "7742a2e6a4e269942b223ef38780bb843170596aedab6c770ecad63affbcba64",
+    "payload/documents/active/dsh-c1-c4-save-token-bili-27-anysearch-f8c7c7f9.md": "c98c4f2762d5fc8d7d43e00bb3336ba7f93de08a2fae9235cd18b8de6bc1ea5e",
     "payload/data/.dsh-memory-bodies.json": "9adbc6f2ac2f46d33ef7ca300fe77703588b6b7c446ced913c15dadc7608145a",
     "payload/data/default/mnemon.db": "913aa785b30bdfe1a8a385022de16536ba4f4cda04cc2e436796b6232176ced0"
   }
