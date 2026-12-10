@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "f44b14c885dc631b4e4a5e5917fc751b595817f240154d8e4d1c12dc98700c41",
+    "payload/runtime/memories.json": "fa45221cb4edf7133597c4a127fe7c5c885f51e9fdc9d43ead649a91498fe01e",
     "payload/runtime/USER.md": "9d5336d826ce369cea0351acdd7a0ec49c0aeec6908bc852f731da886860ab59",
-    "payload/runtime/MEMORY.md": "a688678032b2992d01c70e954d8adf7225ad04ef77f20aaa01e83fdf0c9bfe09",
-    "payload/documents/index.json": "7b52e4d56d17e16ea6d7dcdf0a0e15cc8b7ede8bdf9587df26f2b0a539059b35",
+    "payload/runtime/MEMORY.md": "1feb81863a3731b578b9187b9b1486276737283f8e157c3cef2623bfce21a57b",
+    "payload/documents/index.json": "f2346563aa3ce40454b48cd722f0ebd8d47c6ae419aa814e116210338742c4cc",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -136,7 +136,11 @@
     "payload/documents/active/rustdesk-windows-aa88e80d.md": "5e9f1bccb965abf7df525f348f1ff557ab6549823b88b72f31a1052196b48323",
     "payload/documents/active/33-dsh-c1-c12-6a222360.md": "7742a2e6a4e269942b223ef38780bb843170596aedab6c770ecad63affbcba64",
     "payload/documents/active/dsh-c1-c4-save-token-bili-27-anysearch-f8c7c7f9.md": "c98c4f2762d5fc8d7d43e00bb3336ba7f93de08a2fae9235cd18b8de6bc1ea5e",
-    "payload/data/.dsh-memory-bodies.json": "9adbc6f2ac2f46d33ef7ca300fe77703588b6b7c446ced913c15dadc7608145a",
-    "payload/data/default/mnemon.db": "913aa785b30bdfe1a8a385022de16536ba4f4cda04cc2e436796b6232176ced0"
+    "payload/documents/active/dsh-browser-cdp-edge-ego-lite-profile-windows-mc-b8a32543.md": "e8a7029b984a61d240174b80d5aa66ac29ab29e107beffba01ab5da49a40449d",
+    "payload/documents/active/agent-edge-browserskill-bsk-windows-daemon-ab74ee3e.md": "a3942a74afa6ab1f7aa6a016c9eaaa10c66e8e21a787a196cc6dab4b875ccc2b",
+    "payload/documents/active/github-2026-12-10-s302-80-443-a861e669.md": "b7af6d5da39d09ddfe7e5e96aea82afa89d37402c5c117376275249a9e39305d",
+    "payload/documents/active/github-2026-12-10-5-1-15-6-afb23fd7.md": "b165dd5c0396526fec3cddf2070848f552fcdfa97c648a49a028319352effa11",
+    "payload/data/.dsh-memory-bodies.json": "ee142f7935cefa493b8b561747e0bd4d4a2f52cf113653c8cdc2c44680902f18",
+    "payload/data/default/mnemon.db": "31bcb30208e462ce86275ab282e78658782f67b1494a109f4785d203e654f0c2"
   }
 }

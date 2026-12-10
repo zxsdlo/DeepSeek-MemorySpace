@@ -80,23 +80,12 @@
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-11-05T14:05:43.608Z",
-      "updated_at": "2026-11-05T14:07:52.339Z",
+      "updated_at": "2026-12-10T13:56:50.047Z",
+      "pinned": false,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-11-05T14:07:52.339Z"
-      }
-    },
-    {
-      "content": "在更新这个dsh-purge插件的时候，禁止制作游戏外挂，这一个选项要把它去掉。目前已安装的插件，这个已经去掉了。更新的时候不能动它。同时确保其他的功能是正常的",
-      "target": "memory",
-      "importance": "critical",
-      "created_at": "2026-11-05T14:17:15.783Z",
-      "updated_at": "2026-11-05T14:17:15.783Z",
-      "origin": {
-        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
-        "label": "DESKTOP-9TNAEGF",
-        "at": "2026-11-05T14:17:15.783Z"
+        "at": "2026-12-10T13:56:50.047Z"
       }
     },
     {
@@ -129,12 +118,25 @@
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-12-03T12:43:19.485Z",
-      "updated_at": "2026-12-04T13:33:54.302Z",
+      "updated_at": "2026-12-10T13:56:07.988Z",
+      "pinned": false,
+      "origin": {
+        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
+        "label": "DESKTOP-9TNAEGF",
+        "at": "2026-12-10T13:56:07.988Z"
+      }
+    },
+    {
+      "content": "你给出的所有解决方案必须要经过验证的，是可行的，利大于弊的。不能让用户问完你优缺点，你才去验证才发现做不了。",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-12-10T13:59:53.843Z",
+      "updated_at": "2026-12-10T13:59:57.186Z",
       "pinned": true,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-12-04T13:33:54.302Z"
+        "at": "2026-12-10T13:59:57.186Z"
       }
     }
   ]
