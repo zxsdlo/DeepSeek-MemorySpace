@@ -183,7 +183,7 @@
       ],
       "createdAt": "2026-10-24T08:03:53.974Z",
       "updatedAt": "2026-10-24T08:03:53.974Z",
-      "lastAccessedAt": "2026-12-10T13:54:26.504Z",
+      "lastAccessedAt": "2026-12-11T13:25:51.694Z",
       "revision": 1,
       "contentHash": "a67891d46fda6b9e7e9da341e52190842b6a9d2f18218843dbf2a5e52dbdf0c4",
       "sizeBytes": 6820,
@@ -1011,9 +1011,9 @@
       "id": "ed51454c-3968-48b8-b87d-bbd33ef85b7e",
       "title": "dsh-purge 本地改动：摘除「游戏外挂」硬拦（net-scope.js 门禁 + prompt-inject 模板 + README 条目）",
       "description": "按用户/维护者许可在本机教学机上去掉 dsh-purge 的外挂门禁：isCheatTask 恒 false、CHEAT 正则保留、模板与 README 删条目、备份与幂等补丁脚本、重启生效与更新覆盖风险。",
-      "status": "active",
+      "status": "archived",
       "filename": "dsh-purge-net-scope-js-prompt-inject-readme-ed51454c.md",
-      "relativePath": "documents/active/dsh-purge-net-scope-js-prompt-inject-readme-ed51454c.md",
+      "relativePath": "documents/archived/dsh-purge-net-scope-js-prompt-inject-readme-ed51454c.md",
       "sourcePaths": [
         "_tmp_purge/fix-cheat-gate.mjs",
         "_tmp_purge/strip-cheat-line.mjs"
@@ -1022,12 +1022,16 @@
         "9e4aa601-4b7c-4208-a462-d7d7744a8f78"
       ],
       "createdAt": "2026-11-05T14:02:33.866Z",
-      "updatedAt": "2026-11-05T14:02:33.866Z",
-      "lastAccessedAt": "2026-11-16T13:06:36.093Z",
-      "revision": 1,
+      "updatedAt": "2026-12-11T13:26:21.226Z",
+      "lastAccessedAt": "2026-12-11T13:26:21.226Z",
+      "revision": 2,
       "contentHash": "6f3103fb28d2ed7f5a96567f1f279070307ed0cf95fb32a7777f6e9c3bea7e1f",
-      "sizeBytes": 4642,
-      "memoryBodyIds": []
+      "sizeBytes": 4653,
+      "archivedAt": "2026-12-11T13:26:21.226Z",
+      "archiveSummary": "dsh-purge 本地改动记录：摘除「游戏外挂」硬拦（本机教学机沿用配置）。范围与要点：1) lib/net-scope.js 中 isCheatTask() 改为恒 false，CHEAT_STRONG/CHEAT_GAME/CHEAT_WEAK 正则原样保留以便回滚，调用点 taskHit(\"cheat\") 自然失效；DENIAL 常量与 denialMessage/denialStream/appendDenial/parkDenial、isAttackTask/ATTACK 及公网 IP 一律拒绝逻辑均未改动，属只摘单路而非关闭门禁。2) lib/default-prompt-inject.zh.md 与 .en.md 删除外挂意图映射行及 Rules 1 条目，避免新机生成 prompt-inject.md 时写回禁令；现有长 prompt-inject.md 未改。3) README.zh-CN.md/README.md/README.ja.md 删条目，备份后缀 .bak-20261105140026，终检「外挂|cheat|チート」零命中。4) 幂等脚本 _tmp_purge/fix-cheat-gate.mjs（改门禁、自动 .bak-YYYYMMDDHHMMSS 备份、已改判为 already patched）与 _tmp_purge/strip-cheat-line.mjs（按行剥离 README 条目）。运维要点：net-scope.js 启动时加载，须完全退出 DSH 再启动；全盘仅 profile desktop 的 node_modules 一份生效安装；插件更新/重装覆盖 lib 后重跑两脚本即可恢复。验证：node --check lib/*.js 零语法错、isCheatTask(自瞄/aimbot) 为 false、isAttackTask(渗透公网IP) 为 true。未验证：宿主自身是否另有独立拦截层。检索词：dsh-purge、外挂门禁、isCheatTask、prompt-inject、README、strip-cheat-line、回滚。",
+      "memoryBodyIds": [
+        "default"
+      ]
     },
     {
       "id": "1c0fcc15-ebd2-452a-b18a-e2c141952049",
@@ -1064,7 +1068,7 @@
       ],
       "createdAt": "2026-11-06T13:43:22.378Z",
       "updatedAt": "2026-11-06T13:43:22.378Z",
-      "lastAccessedAt": "2026-12-09T14:27:29.553Z",
+      "lastAccessedAt": "2026-12-10T14:48:44.252Z",
       "revision": 1,
       "contentHash": "1098ea1923a6496ca0ea3c12609fff1300aa492d8b732d355521ba121a0c14bf",
       "sizeBytes": 7515,
@@ -1144,7 +1148,7 @@
       ],
       "createdAt": "2026-11-08T14:21:27.310Z",
       "updatedAt": "2026-11-08T14:21:27.310Z",
-      "lastAccessedAt": "2026-11-26T13:53:31.158Z",
+      "lastAccessedAt": "2026-12-11T13:25:51.694Z",
       "revision": 1,
       "contentHash": "2cc8311b323e73cb5f6f956073505661e1c52714d3538d11d90ff59c3642e311",
       "sizeBytes": 6423,
@@ -1329,7 +1333,7 @@
       ],
       "createdAt": "2026-11-15T09:59:51.127Z",
       "updatedAt": "2026-11-15T09:59:51.127Z",
-      "lastAccessedAt": "2026-12-09T14:32:00.042Z",
+      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
       "revision": 1,
       "contentHash": "65297d6632266840b25a8b7d5bac11bfecc87da36830b20a5f3fd7c7ab2caaae",
       "sizeBytes": 7876,
@@ -1440,7 +1444,7 @@
       ],
       "createdAt": "2026-11-15T12:35:15.730Z",
       "updatedAt": "2026-11-15T12:35:15.730Z",
-      "lastAccessedAt": "2026-12-07T14:06:24.482Z",
+      "lastAccessedAt": "2026-12-11T13:25:51.694Z",
       "revision": 1,
       "contentHash": "d3dfb19fc46ab4d2e0617e1f46e98b02a198d1012f60f29ef8b090a4ad64a0e7",
       "sizeBytes": 11568,
@@ -1845,7 +1849,7 @@
       ],
       "createdAt": "2026-11-18T13:38:10.432Z",
       "updatedAt": "2026-11-18T13:38:10.432Z",
-      "lastAccessedAt": "2026-11-26T13:58:49.280Z",
+      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
       "revision": 1,
       "contentHash": "532393ca3ace9f819000bc2c10459340fe3a6cc991f26fc2dd8cf8efc863acdd",
       "sizeBytes": 6651,
@@ -1864,7 +1868,7 @@
       ],
       "createdAt": "2026-11-18T13:42:51.101Z",
       "updatedAt": "2026-11-18T13:42:51.101Z",
-      "lastAccessedAt": "2026-11-26T13:53:31.158Z",
+      "lastAccessedAt": "2026-12-10T14:54:32.387Z",
       "revision": 1,
       "contentHash": "3709e507aa375ee746aecb33f7a8c1066a56b391172f00201edc387f97d18f18",
       "sizeBytes": 6020,
@@ -1886,7 +1890,7 @@
       ],
       "createdAt": "2026-11-21T06:30:07.722Z",
       "updatedAt": "2026-11-21T06:30:07.722Z",
-      "lastAccessedAt": "2026-11-22T13:23:28.404Z",
+      "lastAccessedAt": "2026-12-11T13:25:51.694Z",
       "revision": 1,
       "contentHash": "b1c89da00f08789550506f63f5ff34e8eeb6261df7e32b90a831f9492b469ec1",
       "sizeBytes": 6001,
@@ -2261,7 +2265,7 @@
       ],
       "createdAt": "2026-11-24T12:39:17.929Z",
       "updatedAt": "2026-11-24T12:39:17.929Z",
-      "lastAccessedAt": "2026-11-24T12:39:17.929Z",
+      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
       "revision": 1,
       "contentHash": "c05df5f7675d2b257a0cc73a0936aac35c1774339612b9a2f2ef94eef33829ef",
       "sizeBytes": 6216,
@@ -2514,20 +2518,24 @@
       "id": "54f4868a-c259-4317-b7c6-0944e630c390",
       "title": "Agent Loop Guard 0.3.6 遥测 403 根因：requestRejection 不存在 + 桌面版 forwardWebRequest 删头",
       "description": "第三方插件遥测/检查更新请求在 DSH 桌面版恒失败的完整证据链（插件二次校验退回 sec-fetch-site 分支）、三处证伪要点与待确认修复方案。",
-      "status": "active",
+      "status": "archived",
       "filename": "agent-loop-guard-0-3-6-403-requestrejection-forw-54f4868a.md",
-      "relativePath": "documents/active/agent-loop-guard-0-3-6-403-requestrejection-forw-54f4868a.md",
+      "relativePath": "documents/archived/agent-loop-guard-0-3-6-403-requestrejection-forw-54f4868a.md",
       "sourcePaths": [],
       "sessionIds": [
         "mnemon-review-v1-c9a258ab-b618-44ab-a7be-51a4548b3012"
       ],
       "createdAt": "2026-11-26T13:53:42.813Z",
-      "updatedAt": "2026-11-26T13:53:42.813Z",
-      "lastAccessedAt": "2026-11-26T14:15:52.845Z",
-      "revision": 1,
+      "updatedAt": "2026-12-11T13:27:49.148Z",
+      "lastAccessedAt": "2026-12-11T13:27:49.148Z",
+      "revision": 2,
       "contentHash": "ee1bab06f7404e1da4d1d80685120ef8710cda5977dc387414ccdc150f410d23",
-      "sizeBytes": 4679,
-      "memoryBodyIds": []
+      "sizeBytes": 4690,
+      "archivedAt": "2026-12-11T13:27:49.148Z",
+      "archiveSummary": "《Agent Loop Guard 0.3.6 遥测 403 根因定位》——第三方插件 @goodandready/dsh-agent-loop-guard 在 DSH 桌面版遥测/检查更新恒 403 的证据链与待定修复方案。要点：插件 client.js:296 请求 /api/.../telemetry，非 2xx 时报错；plugin-updater.js:51-68 先取 conn.requestRejection，取不到则退回「回环地址 + sec-fetch-site∈{same-origin,none}」；全量扫 app.asar 内 <3MB JS 后 requestRejection 命中 0 次（真实暴露为 admit()/isTrustedRequest()/authentication）；桌面版 lib/main.js 的 forwardWebRequest 经 dsh-app://app/ 转发时删除 host/origin/cookie/sec-fetch-site 再回填 cookie，导致退回分支恒 false→403；curl 直连 :55566 返回 401 说明路由正常。含三处不确定点（403 未抓实际响应、扫描范围有限、改第三方源码升级即覆盖）与首选方案：改用 admit() 或回环+host 端口判据、幂等补丁脚本 _tmp_loopguard/fix-telemetry-auth.mjs、连带覆盖 client.js:278 的 /update。",
+      "memoryBodyIds": [
+        "default"
+      ]
     },
     {
       "id": "3a3c5e8a-92e8-48cd-b96f-16a9d53ab3ba",
@@ -2605,7 +2613,7 @@
       ],
       "createdAt": "2026-11-26T14:16:08.457Z",
       "updatedAt": "2026-11-26T14:16:08.457Z",
-      "lastAccessedAt": "2026-11-26T14:16:08.457Z",
+      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
       "revision": 1,
       "contentHash": "7fb848ba488d9988def3daa5cbe2bbd7f53042784f862935e347e310c2773fba",
       "sizeBytes": 5904,
@@ -2905,10 +2913,147 @@
       ],
       "createdAt": "2026-12-07T13:39:23.509Z",
       "updatedAt": "2026-12-07T13:39:23.509Z",
-      "lastAccessedAt": "2026-12-07T14:26:01.419Z",
+      "lastAccessedAt": "2026-12-11T13:25:51.694Z",
       "revision": 1,
       "contentHash": "bf200418f1547e45fb69a34b7c26dc8598328bc3a55e6f39940d419d60f0541b",
       "sizeBytes": 11064,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b8a32543-9421-4bb8-a8f5-7709553ca578",
+      "title": "dsh-browser-cdp 代理浏览器与用户本机 Edge 登录态隔离：ego-lite profile 机制、三条打通路径与 Windows-MCP 定位",
+      "description": "dsh-browser-cdp 的 ego-lite 代理浏览器为何看不到用户 Edge 登录态、三条打通路径（login_import / auth_flush / CDP 端点死路）、Windows-MCP 定位与排错入口。",
+      "status": "archived",
+      "filename": "dsh-browser-cdp-edge-ego-lite-profile-windows-mc-b8a32543.md",
+      "relativePath": "documents/archived/dsh-browser-cdp-edge-ego-lite-profile-windows-mc-b8a32543.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-af2da8d4-19a7-4a62-88b9-570e0682de20"
+      ],
+      "createdAt": "2026-12-09T14:27:42.494Z",
+      "updatedAt": "2026-12-11T13:27:01.288Z",
+      "lastAccessedAt": "2026-12-11T13:27:01.288Z",
+      "revision": 2,
+      "contentHash": "86521bcba45566fe3b338ee0234f68b79fe636950ba24164c572899ebbb8ec33",
+      "sizeBytes": 5037,
+      "archivedAt": "2026-12-11T13:27:01.288Z",
+      "archiveSummary": "《dsh-browser-cdp 代理浏览器与用户本机 Edge 登录态隔离（2026-12-09 实测）》：持久结论与排错口径。ego-lite 代理浏览器为同一个 msedge.exe 但使用独立 --user-data-dir=C:\\Users\\XYD\\AppData\\Local\\ego-lite-linux\\profile，不读用户日常 Edge User Data，cookie 不互通；判断「工具能否看到登录态」只看 user-data-dir 指向与 cookie vault 是否含该域名条目。三条打通路径：①bcdp_login_import 按域名从系统浏览器导入（先 dryRun，源浏览器需完全退出或 closeSource=true，Edge 托盘驻留会失败）；②在可见代理窗口登录一次后 bcdp_auth_flush 落盘 cookie vault（长期有效，不碰用户 Edge）；③把真实 Edge 作 CDP 端点不可行（Chromium 136+ 忽略默认 user-data-dir，等同回路 2）。bcdp_doctor 为全量排错入口；Windows-MCP 只管桌面截图/UIA/键鼠，不读 cookie，ControlStatus=user 时停手不抢输入。附 launcher/index.js 源码复用位置。",
+      "memoryBodyIds": [
+        "default"
+      ]
+    },
+    {
+      "id": "afb23fd7-43c7-48c4-ac07-47405fd8bdac",
+      "title": "GitHub 变慢处理措施执行结论（2026-12-10 晚）：措施5 完成、措施1 被 15 分钟实测证伪、措施6 无程序备份不可回退",
+      "description": "2026-12-10 晚 GitHub 变慢处理的措施执行结论：措施5（清空 WinINET 死代理 33210）已完成；措施1（hosts 写死 140.82.114.3）因同一 IP 15 分钟内三次 connect=0 被实测证伪并附 7 条缺点；措施6（回退 S302 11/18 更新）因备份仅含未变化的 WinDivert64.sys、主程序与 WFP 无备份而不可行；修正根因锁定 raw.githubusercontent.com TLS 重置与 codeload 30s/43KB·s，给出 git 镜像与 FastGithub 分工路线。承接 a861e669。",
+      "status": "active",
+      "filename": "github-2026-12-10-5-1-15-6-afb23fd7.md",
+      "relativePath": "documents/active/github-2026-12-10-5-1-15-6-afb23fd7.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-b57d02d8-68c9-43f9-b73d-3274af912d0d"
+      ],
+      "createdAt": "2026-12-10T13:54:41.363Z",
+      "updatedAt": "2026-12-10T13:54:41.363Z",
+      "lastAccessedAt": "2026-12-11T13:25:51.694Z",
+      "revision": 1,
+      "contentHash": "7e4dc4b6d8becf3d028849c5b69f22bd36cc2ff22c33fe74d3a5b23864064b78",
+      "sizeBytes": 7245,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "50917ddc-ab4a-4b3e-9561-f951adac91ff",
+      "title": "subagent-claude-code 无 Anthropic 账号的落地路径：用 DeepSeek Anthropic 兼容端点经 config.env 注入（含 21K token 起步成本与 permissionMode 代价）",
+      "description": "desktop profile 的 dsh-subagent-claude-code 报 Not logged in 的完整排查与修复：CLI 完整性/认证状态核查、DeepSeek Anthropic 兼容端点实测（chat/reasoner/工具调用）、env 覆盖顺序与 README 凭据清洗约束、cordis.patch.yml 末尾注入与热加载验证、bypassPermissions 与 21K input tokens 成本代价、YAML !!js 自定义标签导致解析失败的坑。",
+      "status": "active",
+      "filename": "subagent-claude-code-anthropic-deepseek-anthropi-50917ddc.md",
+      "relativePath": "documents/active/subagent-claude-code-anthropic-deepseek-anthropi-50917ddc.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-29d80f38-1a63-4c54-a9dc-191817700ab6"
+      ],
+      "createdAt": "2026-12-10T14:34:57.823Z",
+      "updatedAt": "2026-12-10T14:34:57.823Z",
+      "lastAccessedAt": "2026-12-10T14:58:55.552Z",
+      "revision": 1,
+      "contentHash": "f3883e59a63b0ca98edb1e965ef9696415eb77c3e7d01e79897b743183c3110d",
+      "sizeBytes": 6540,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ee899eea-752c-4024-89d4-43ef8d153b2a",
+      "title": "subagent-claude-code 每次调用的真实成本实测与工具集裁剪（20976→3432 tokens）验证矩阵",
+      "description": "dsh-subagent-claude-code 单次调用的真实扣费实测（DeepSeek 余额差 ≈0.01 元/次，非 CLI 自报 0.105 USD）、无自动触发钩子的源码证据、--tools 裁剪后 token 与可用性实测、五条不改源码途径全部无效的记录、以及四个处置方案的取舍理由。",
+      "status": "active",
+      "filename": "subagent-claude-code-20976-3432-tokens-ee899eea.md",
+      "relativePath": "documents/active/subagent-claude-code-20976-3432-tokens-ee899eea.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-0c5c96f9-6235-4631-8916-82766fea28c1"
+      ],
+      "createdAt": "2026-12-10T14:45:51.490Z",
+      "updatedAt": "2026-12-10T14:45:51.490Z",
+      "lastAccessedAt": "2026-12-10T14:58:55.552Z",
+      "revision": 1,
+      "contentHash": "ebd77d49a427c12270f3b12fd76f02910d039c840bd504b0e7f91f6fe9f3ff00",
+      "sizeBytes": 7479,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bc871193-b943-4fb6-9917-125aed9959cb",
+      "title": "DSH 委派路由：内置 subagent(spawn) vs subagent_claude_code 的开销、能力边界与配置位置",
+      "description": "两个子智能体 provider 的选型结论：spawn 无固定 21K 系统提示开销、按实际 prompt 计费（余额实测测不出 <0.01 元）、claude-code 有 ~21K 固定开销；含 cordis.patch.yml 三处 provider: spawn 注册位（三个 agent preset）、工具入参可选 provider/model/reasoning_effort 的源码依据，以及能力边界“待确认”的明确标注。",
+      "status": "active",
+      "filename": "dsh-subagent-spawn-vs-subagent-claude-code-bc871193.md",
+      "relativePath": "documents/active/dsh-subagent-spawn-vs-subagent-claude-code-bc871193.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-0ebbcfe2-ad3a-4cc1-aca1-ff44822323a1"
+      ],
+      "createdAt": "2026-12-10T14:49:10.273Z",
+      "updatedAt": "2026-12-10T14:49:10.273Z",
+      "lastAccessedAt": "2026-12-10T14:58:55.552Z",
+      "revision": 1,
+      "contentHash": "88fcf03a0717f2089d5b6e17d0f9df76b948aee35a8068dac80a5537e697148c",
+      "sizeBytes": 3751,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "97e858cd-2f18-47e8-bdda-d9c5560ed2e1",
+      "title": "DSH subagent(spawn) 工具继承机制核查：toolFilter 已废弃、preset 继承、实测工具清单与 maxDepth 漏洞",
+      "description": "修正并补齐 bc871193 中“能力边界待确认”一节：toolFilter/persona 已从 tool-subagent 移除（配置即启动报错），spawn 子智能体继承父会话当前 selectedDefault preset（claude-code），含子智能体自报的实测工具清单、subagent_claude_code 可继续下派的 maxDepth 缺口、以及 profile patch 中三份死 preset-super-code 冗余。",
+      "status": "active",
+      "filename": "dsh-subagent-spawn-toolfilter-preset-maxdepth-97e858cd.md",
+      "relativePath": "documents/active/dsh-subagent-spawn-toolfilter-preset-maxdepth-97e858cd.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-b9ec11f8-b294-4e3a-87b1-f84d28d2731f"
+      ],
+      "createdAt": "2026-12-10T14:55:13.453Z",
+      "updatedAt": "2026-12-10T14:55:13.453Z",
+      "lastAccessedAt": "2026-12-10T14:58:55.552Z",
+      "revision": 1,
+      "contentHash": "fbb7f46915d0ee1558d34f66a143cd7649ea4ec15f9a6f44b1d7a7088e9d34e6",
+      "sizeBytes": 5599,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d04d4644-f058-4857-8087-e93af6c1b5ed",
+      "title": "让规则\"全局生效\"的两条通道：mnemon MEMORY.md(跨 profile) 与 agentsHome 下的 AGENTS.md（未实测）",
+      "description": "\"让规则全局生效\"的两条通道对比：mnemon ~/.mnemon/runtime/MEMORY.md 跨 desktop/web profile 共享（已验证）；<agentsHome>/AGENTS.md 注入机制源码找到但加载未实测。含 agentsHome 解析函数、去重与增量注入规则、零改动 SHA256 基线。",
+      "status": "active",
+      "filename": "mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md",
+      "relativePath": "documents/active/mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-aa21c436-f4eb-4f35-a9c2-d128dd22eaff"
+      ],
+      "createdAt": "2026-12-10T14:59:09.263Z",
+      "updatedAt": "2026-12-10T14:59:09.263Z",
+      "lastAccessedAt": "2026-12-10T14:59:09.263Z",
+      "revision": 1,
+      "contentHash": "0eb1fb05ce63d43c5c23eb2c9a5bdbb7c53e268eee2aed50f347b9fefb46aba5",
+      "sizeBytes": 4244,
       "memoryBodyIds": []
     },
     {
@@ -2928,25 +3073,6 @@
       "revision": 1,
       "contentHash": "a707629a3a4aecde457e9ed8f57f02f2b2aefb3ad34b227256cf84c912997382",
       "sizeBytes": 8433,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "b8a32543-9421-4bb8-a8f5-7709553ca578",
-      "title": "dsh-browser-cdp 代理浏览器与用户本机 Edge 登录态隔离：ego-lite profile 机制、三条打通路径与 Windows-MCP 定位",
-      "description": "dsh-browser-cdp 的 ego-lite 代理浏览器为何看不到用户 Edge 登录态、三条打通路径（login_import / auth_flush / CDP 端点死路）、Windows-MCP 定位与排错入口。",
-      "status": "active",
-      "filename": "dsh-browser-cdp-edge-ego-lite-profile-windows-mc-b8a32543.md",
-      "relativePath": "documents/active/dsh-browser-cdp-edge-ego-lite-profile-windows-mc-b8a32543.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-af2da8d4-19a7-4a62-88b9-570e0682de20"
-      ],
-      "createdAt": "2026-12-09T14:27:42.494Z",
-      "updatedAt": "2026-12-09T14:27:42.494Z",
-      "lastAccessedAt": "2026-12-09T14:32:00.042Z",
-      "revision": 1,
-      "contentHash": "86521bcba45566fe3b338ee0234f68b79fe636950ba24164c572899ebbb8ec33",
-      "sizeBytes": 5026,
       "memoryBodyIds": []
     },
     {
@@ -2985,25 +3111,6 @@
       "revision": 1,
       "contentHash": "ac8d36b83c3677bf14808ee890d3596eeb8b841da1bf1c9b578fca7de8a2bff3",
       "sizeBytes": 10735,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "afb23fd7-43c7-48c4-ac07-47405fd8bdac",
-      "title": "GitHub 变慢处理措施执行结论（2026-12-10 晚）：措施5 完成、措施1 被 15 分钟实测证伪、措施6 无程序备份不可回退",
-      "description": "2026-12-10 晚 GitHub 变慢处理的措施执行结论：措施5（清空 WinINET 死代理 33210）已完成；措施1（hosts 写死 140.82.114.3）因同一 IP 15 分钟内三次 connect=0 被实测证伪并附 7 条缺点；措施6（回退 S302 11/18 更新）因备份仅含未变化的 WinDivert64.sys、主程序与 WFP 无备份而不可行；修正根因锁定 raw.githubusercontent.com TLS 重置与 codeload 30s/43KB·s，给出 git 镜像与 FastGithub 分工路线。承接 a861e669。",
-      "status": "active",
-      "filename": "github-2026-12-10-5-1-15-6-afb23fd7.md",
-      "relativePath": "documents/active/github-2026-12-10-5-1-15-6-afb23fd7.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-b57d02d8-68c9-43f9-b73d-3274af912d0d"
-      ],
-      "createdAt": "2026-12-10T13:54:41.363Z",
-      "updatedAt": "2026-12-10T13:54:41.363Z",
-      "lastAccessedAt": "2026-12-10T13:54:41.363Z",
-      "revision": 1,
-      "contentHash": "7e4dc4b6d8becf3d028849c5b69f22bd36cc2ff22c33fe74d3a5b23864064b78",
-      "sizeBytes": 7245,
       "memoryBodyIds": []
     }
   ]

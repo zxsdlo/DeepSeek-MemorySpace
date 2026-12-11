@@ -2,9 +2,9 @@
 id: "ed51454c-3968-48b8-b87d-bbd33ef85b7e"
 title: "dsh-purge 本地改动：摘除「游戏外挂」硬拦（net-scope.js 门禁 + prompt-inject 模板 + README 条目）"
 description: "按用户/维护者许可在本机教学机上去掉 dsh-purge 的外挂门禁：isCheatTask 恒 false、CHEAT 正则保留、模板与 README 删条目、备份与幂等补丁脚本、重启生效与更新覆盖风险。"
-status: "active"
+status: "archived"
 created_at: "2026-11-05T14:02:33.866Z"
-updated_at: "2026-11-05T14:02:33.866Z"
+updated_at: "2026-12-11T13:26:21.226Z"
 content_hash: "6f3103fb28d2ed7f5a96567f1f279070307ed0cf95fb32a7777f6e9c3bea7e1f"
 source_paths:
   - "_tmp_purge/fix-cheat-gate.mjs"
@@ -12,7 +12,7 @@ source_paths:
 session_ids:
   - "9e4aa601-4b7c-4208-a462-d7d7744a8f78"
 memory_body_ids:
-  []
+  - "default"
 ---
 
 # dsh-purge 本地改动：摘掉「禁止制作游戏外挂」这一层

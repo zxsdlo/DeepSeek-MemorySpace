@@ -2,16 +2,16 @@
 id: "54f4868a-c259-4317-b7c6-0944e630c390"
 title: "Agent Loop Guard 0.3.6 遥测 403 根因：requestRejection 不存在 + 桌面版 forwardWebRequest 删头"
 description: "第三方插件遥测/检查更新请求在 DSH 桌面版恒失败的完整证据链（插件二次校验退回 sec-fetch-site 分支）、三处证伪要点与待确认修复方案。"
-status: "active"
+status: "archived"
 created_at: "2026-11-26T13:53:42.813Z"
-updated_at: "2026-11-26T13:53:42.813Z"
+updated_at: "2026-12-11T13:27:49.148Z"
 content_hash: "ee1bab06f7404e1da4d1d80685120ef8710cda5977dc387414ccdc150f410d23"
 source_paths:
   []
 session_ids:
   - "mnemon-review-v1-c9a258ab-b618-44ab-a7be-51a4548b3012"
 memory_body_ids:
-  []
+  - "default"
 ---
 
 # Agent Loop Guard 0.3.6 遥测 403 根因定位

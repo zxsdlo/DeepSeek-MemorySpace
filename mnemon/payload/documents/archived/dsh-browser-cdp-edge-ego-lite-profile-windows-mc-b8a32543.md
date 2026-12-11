@@ -2,16 +2,16 @@
 id: "b8a32543-9421-4bb8-a8f5-7709553ca578"
 title: "dsh-browser-cdp 代理浏览器与用户本机 Edge 登录态隔离：ego-lite profile 机制、三条打通路径与 Windows-MCP 定位"
 description: "dsh-browser-cdp 的 ego-lite 代理浏览器为何看不到用户 Edge 登录态、三条打通路径（login_import / auth_flush / CDP 端点死路）、Windows-MCP 定位与排错入口。"
-status: "active"
+status: "archived"
 created_at: "2026-12-09T14:27:42.494Z"
-updated_at: "2026-12-09T14:27:42.494Z"
+updated_at: "2026-12-11T13:27:01.288Z"
 content_hash: "86521bcba45566fe3b338ee0234f68b79fe636950ba24164c572899ebbb8ec33"
 source_paths:
   []
 session_ids:
   - "mnemon-review-v1-af2da8d4-19a7-4a62-88b9-570e0682de20"
 memory_body_ids:
-  []
+  - "default"
 ---
 
 # dsh-browser-cdp 代理浏览器与用户 Edge 登录态的隔离关系（2026-12-09 实测）
