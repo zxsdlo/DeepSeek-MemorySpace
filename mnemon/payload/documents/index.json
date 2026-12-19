@@ -1333,7 +1333,7 @@
       ],
       "createdAt": "2026-11-15T09:59:51.127Z",
       "updatedAt": "2026-11-15T09:59:51.127Z",
-      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
+      "lastAccessedAt": "2026-12-19T00:26:24.782Z",
       "revision": 1,
       "contentHash": "65297d6632266840b25a8b7d5bac11bfecc87da36830b20a5f3fd7c7ab2caaae",
       "sizeBytes": 7876,
@@ -1849,7 +1849,7 @@
       ],
       "createdAt": "2026-11-18T13:38:10.432Z",
       "updatedAt": "2026-11-18T13:38:10.432Z",
-      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
+      "lastAccessedAt": "2026-12-19T00:26:24.782Z",
       "revision": 1,
       "contentHash": "532393ca3ace9f819000bc2c10459340fe3a6cc991f26fc2dd8cf8efc863acdd",
       "sizeBytes": 6651,
@@ -2265,7 +2265,7 @@
       ],
       "createdAt": "2026-11-24T12:39:17.929Z",
       "updatedAt": "2026-11-24T12:39:17.929Z",
-      "lastAccessedAt": "2026-12-10T14:34:44.571Z",
+      "lastAccessedAt": "2026-12-19T00:26:24.782Z",
       "revision": 1,
       "contentHash": "c05df5f7675d2b257a0cc73a0936aac35c1774339612b9a2f2ef94eef33829ef",
       "sizeBytes": 6216,
@@ -3031,7 +3031,7 @@
       ],
       "createdAt": "2026-12-10T14:55:13.453Z",
       "updatedAt": "2026-12-10T14:55:13.453Z",
-      "lastAccessedAt": "2026-12-10T14:58:55.552Z",
+      "lastAccessedAt": "2026-12-19T00:26:24.782Z",
       "revision": 1,
       "contentHash": "fbb7f46915d0ee1558d34f66a143cd7649ea4ec15f9a6f44b1d7a7088e9d34e6",
       "sizeBytes": 5599,
@@ -3111,6 +3111,25 @@
       "revision": 1,
       "contentHash": "ac8d36b83c3677bf14808ee890d3596eeb8b841da1bf1c9b578fca7de8a2bff3",
       "sizeBytes": 10735,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "dc0c56a8-6488-4bfb-bbce-abeb1a12c388",
+      "title": "DSH rc.4 CUA Windows：旧手工 helper 与内置 provider 握手失配的修复与验收边界",
+      "description": "DSH rc.4 Windows CUA 的旧 helperPath 与新内置 helper 握手失配：症状、根因证据、最小修复、验证边界与回滚。",
+      "status": "active",
+      "filename": "dsh-rc-4-cua-windows-helper-provider-dc0c56a8.md",
+      "relativePath": "documents/active/dsh-rc-4-cua-windows-helper-provider-dc0c56a8.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-3739395b-a589-44fb-8d54-268fd02f16ea"
+      ],
+      "createdAt": "2026-12-19T00:26:33.190Z",
+      "updatedAt": "2026-12-19T00:26:33.190Z",
+      "lastAccessedAt": "2026-12-19T00:26:33.190Z",
+      "revision": 1,
+      "contentHash": "4ce3b2374ec757152ce27ad1303ccf97956ce3c3f9fcef921fb0b991ac6b7dcd",
+      "sizeBytes": 4452,
       "memoryBodyIds": []
     }
   ]
