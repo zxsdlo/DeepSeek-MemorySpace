@@ -4,14 +4,14 @@
     {
       "content": "如果要用到联网查询，首先用Anysearch，如果超过1000次(含1000）就不能用",
       "target": "memory",
-      "importance": "critical",
+      "importance": "low",
       "created_at": "2026-10-23T14:28:44.031Z",
-      "updated_at": "2026-11-15T12:36:06.540Z",
-      "pinned": true,
+      "updated_at": "2026-12-19T13:20:36.871Z",
+      "pinned": false,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-11-15T12:36:06.540Z"
+        "at": "2026-12-19T13:20:36.871Z"
       }
     },
     {
@@ -40,40 +40,29 @@
       }
     },
     {
-      "content": "动手前的三步: 第一步做什么、第二步做什么、最后交给我什么。说完停下等我确认，我点头你再开始。 中间有你不确定的地方，直接问，不要自己猜。",
+      "content": "标题：按预算分阶段，触线就停下交接 定义：1.工具调用：每实际执行一次工具算 1 次；并行调用逐个计数。2.阶段：一个可独立验收的交付物。 长任务判定（任一满足）：1.预计单个交付物会超过 55次工具调用。2.预计要改动超过 8 个文件。 长任务分阶段 ：1. 同一任务拆成明确阶段，每阶段写清可验证的验收条件，不把数百步塞进一个 turn。 2. 每阶段结束先停下汇报：完成了什么、验收证据、关键文件路径、遗留问题。 3. 下一阶段新开会话，交接只带结论、关键文件路径和未完成事项，不把旧会话继续拖长。 4. 不靠反复 compress 硬撑长会话；发现反复重试、原地绕圈、重复做同一件事就停下。 预算硬线（所有任务适用）： 1. 单个 turn 到第 55 次工具调用时，停止展开新工作，只做收尾并告诉我进度。 2. 单个 turn 到第 80 次工具调用时，完成当前原子步骤后必须停下，交交接单。 3. 单个阶段改动到第 9 个文件时，列为下一阶段，不继续。 4. 同一检查或修复连续失败 2 次且没有新证据，停下。 5. 连续 5 次工具调用没有新增已核实事实和文件改动，停下。 6. 触线后不靠反复 compress 继续跑。7.满足开启新会话的条件，告诉我并调用/handoff ，并把交接文档保存在D盘的根目录（不用新建文件夹）",
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-10-24T08:50:35.028Z",
-      "updated_at": "2026-10-24T08:50:35.028Z",
+      "updated_at": "2026-12-19T13:24:59.759Z",
+      "pinned": false,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-10-24T08:50:35.028Z"
+        "at": "2026-12-19T13:24:59.759Z"
       }
     },
     {
-      "content": "交给我之前，你自己先检查一遍： 挑出三个最可能出错的地方，每个都说明依据—是原文哪一句、哪条规则、还是你算出来的结果。找不到依据的标成不确定，不要写成结论。发现最可能出现的错误时，尝试进行修复，但修复时间总共不能超过5分钟，如果进行了修复，请告诉我，你修复了什么，并做了什么，要用加粗",
+      "content": "交给我之前，你自己先检查一遍：1. 挑出三个最可能出错的地方。2.每个都说明依据—是原文哪一句、哪条规则、还是你算出来的结果。3.找不到依据的标成不确定，不要写成结论。4.发现最可能出现的错误时，尝试进行修复。5.修复时间总共不能超过6分钟，如果进行了修复，请告诉我，你修复了什么，并做了什么。 你给出的所有解决方案必须要经过验证的，是可行的，利大于弊的。不能让用户问完你优缺点，才去验证才发现做不了。",
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-10-24T08:51:48.750Z",
-      "updated_at": "2026-12-10T14:39:29.851Z",
+      "updated_at": "2026-12-19T13:19:53.776Z",
       "pinned": true,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-12-10T14:39:29.851Z"
-      }
-    },
-    {
-      "content": "合并/替换 DSH 技能时，用户要求直接删除被取代的旧技能目录（Remove-Item -Recurse -Force），不进回收站、不留备份（两次合并均如此指示）。",
-      "target": "memory",
-      "importance": "normal",
-      "created_at": "2026-10-24T10:30:19.741Z",
-      "updated_at": "2026-10-24T10:30:19.741Z",
-      "origin": {
-        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
-        "label": "DESKTOP-9TNAEGF",
-        "at": "2026-10-24T10:30:19.741Z"
+        "at": "2026-12-19T13:19:53.776Z"
       }
     },
     {
@@ -115,41 +104,28 @@
       }
     },
     {
-      "content": "你给出的所有解决方案必须要经过验证的，是可行的，利大于弊的。不能让用户问完你优缺点，你才去验证才发现做不了。",
-      "target": "memory",
-      "importance": "critical",
-      "created_at": "2026-12-10T13:59:53.843Z",
-      "updated_at": "2026-12-10T13:59:57.186Z",
-      "pinned": true,
-      "origin": {
-        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
-        "label": "DESKTOP-9TNAEGF",
-        "at": "2026-12-10T13:59:57.186Z"
-      }
-    },
-    {
-      "content": "子智能体分工（实测）：轻活（读文件、grep/glob、跑 pwsh、改一处）一律用 `subagent`（provider=spawn，用当前 preset 自己的系统提示）；只有需要 Claude Code 自身 Skill/MCP/子代理机制时才用 `subagent_claude_code`（启动 claude.exe 子进程，额外约 20976 tokens 固定系统提示，实测约 0.01 元/次）；需要继承本会话上下文时用 `subagent_fork`。不要拿 subagent_claude_code 做琐碎活。",
+      "content": "子智能体分工：轻活（读文件、grep/glob、跑 pwsh、改一处）一律用 `subagent`（provider=spawn，用当前 preset 自己的系统提示）；只有需要 Claude Code 自身 Skill/MCP/子代理机制时才用 `subagent_claude_code`（启动 claude.exe 子进程，额外约 20976 tokens 固定系统提示，实测约 0.01 元/次）；需要继承本会话上下文时用 `subagent_fork`。不要拿 subagent_claude_code 做琐碎活。",
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-12-10T14:56:32.446Z",
-      "updated_at": "2026-12-10T14:57:48.015Z",
+      "updated_at": "2026-12-19T13:20:12.047Z",
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-12-10T14:57:48.015Z"
+        "at": "2026-12-19T13:20:12.047Z"
       }
     },
     {
-      "content": "使用PowerShell时，首先用PowerShell7",
+      "content": "使用（运行）PowerShell或者pwsh时，首先用PowerShell7",
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-12-18T01:18:39.816Z",
-      "updated_at": "2026-12-18T01:21:23.896Z",
+      "updated_at": "2026-12-19T01:08:19.227Z",
       "pinned": true,
       "origin": {
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
         "label": "DESKTOP-9TNAEGF",
-        "at": "2026-12-18T01:21:23.896Z"
+        "at": "2026-12-19T01:08:19.227Z"
       }
     }
   ]
