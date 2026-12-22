@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "4a1f0f23858204ea742d37bf2ad8d407d6982705335f7042e779dbb418974c09",
     "payload/runtime/USER.md": "9d5336d826ce369cea0351acdd7a0ec49c0aeec6908bc852f731da886860ab59",
     "payload/runtime/MEMORY.md": "0c8033f1f852c8c39eba19fa0666156f0d9081fcbb3ac73e3245cf2f72b9d11d",
-    "payload/documents/index.json": "8ed1024632a76c079efee0e26e3e088a74b7b35af4e39776a480a59d558cd96a",
+    "payload/documents/index.json": "0e6d102af1aab84c741d78f0a4e4e398318a47aaaacc4ad110d74a3068662705",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -153,6 +153,9 @@
     "payload/documents/active/dsh-skill-router-pending-session-event-e41e5ef7.md": "13e22247b767939f8d3f772fe1be4cf39f55715f4a4fe0ac77c2d4e1ad6ead40",
     "payload/documents/active/dsh-skill-router-rpc-c520e64b.md": "eee9e3d177e4bdc1d18d05ae087b2df9d3785997edb043a5e86858e463ca1281",
     "payload/documents/active/mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md": "678d3bd7979d18607be204cd8bb029af8bf091ebdeff971de925de7a74113869",
+    "payload/documents/active/dsh-skill-router-ui-bf76939e.md": "90cd2035d8297a00201a00fb0a4632150cb9c93464a8e4bc8251f1bc9c7436af",
+    "payload/documents/active/lumen-relay-ui-ecea8ad6.md": "ab9adcca8e3621ff144d07813c55515358fe492581a5f180118b2b79474f3cd5",
+    "payload/documents/active/dsh-skill-router-lumen-relay-7f07e134.md": "e3eab0bd7053ef25c0649589247b9df84d836eee2365dca7f5e5cc12979bdb8a",
     "payload/data/.dsh-memory-bodies.json": "9d1c002dfdb460b79c9909244be3971995f76d2de7d29137d54dc5b11ce5da84",
     "payload/data/4664fe87-b9d6-4c24-ba1b-a5e5a27eff74/mnemon.db": "8f32cceac9a37939125ae08250c3e6c813a2ccc682bc310b6d1e5ed31e67a31e",
     "payload/data/default/mnemon.db": "676a99e5028da1abd39d16309af376090c0c3d046de0efcbc4b6985fa588a17e"
