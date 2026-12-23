@@ -749,7 +749,7 @@
       ],
       "createdAt": "2026-11-03T12:49:15.257Z",
       "updatedAt": "2026-11-03T12:49:15.257Z",
-      "lastAccessedAt": "2026-11-03T12:49:15.257Z",
+      "lastAccessedAt": "2026-12-22T10:53:39.834Z",
       "revision": 1,
       "contentHash": "9cb18f1c9ddcbbe4cda02c21dbd476dd45f8c36efb98c9d62237d44a69ce95a3",
       "sizeBytes": 4190,
@@ -1444,7 +1444,7 @@
       ],
       "createdAt": "2026-11-15T12:35:15.730Z",
       "updatedAt": "2026-11-15T12:35:15.730Z",
-      "lastAccessedAt": "2026-12-20T06:27:15.801Z",
+      "lastAccessedAt": "2026-12-22T11:15:14.750Z",
       "revision": 1,
       "contentHash": "d3dfb19fc46ab4d2e0617e1f46e98b02a198d1012f60f29ef8b090a4ad64a0e7",
       "sizeBytes": 11568,
@@ -1612,7 +1612,7 @@
       ],
       "createdAt": "2026-11-15T18:49:48.137Z",
       "updatedAt": "2026-11-15T18:49:48.137Z",
-      "lastAccessedAt": "2026-12-20T06:43:01.657Z",
+      "lastAccessedAt": "2026-12-22T11:23:06.683Z",
       "revision": 1,
       "contentHash": "417d6a33be17176c91c65242ff479c5a50c2128e88d300a922e631ce88dad7ea",
       "sizeBytes": 8415,
@@ -2029,7 +2029,7 @@
       ],
       "createdAt": "2026-11-21T12:39:39.935Z",
       "updatedAt": "2026-11-21T12:39:39.935Z",
-      "lastAccessedAt": "2026-12-19T18:41:03.957Z",
+      "lastAccessedAt": "2026-12-22T10:53:39.834Z",
       "revision": 1,
       "contentHash": "b0747f8404fe39cdfd646089d48ad94c7de50923354795fd3254c0628690449f",
       "sizeBytes": 7152,
@@ -2550,7 +2550,7 @@
       ],
       "createdAt": "2026-11-26T13:56:16.833Z",
       "updatedAt": "2026-11-26T13:56:16.833Z",
-      "lastAccessedAt": "2026-11-26T14:15:52.845Z",
+      "lastAccessedAt": "2026-12-22T10:53:39.834Z",
       "revision": 1,
       "contentHash": "34238f54c78b97383faf53df059843143742ec24d65b6b8be7687906555f232a",
       "sizeBytes": 6593,
@@ -3325,7 +3325,7 @@
       ],
       "createdAt": "2026-12-20T06:43:21.353Z",
       "updatedAt": "2026-12-20T06:43:21.353Z",
-      "lastAccessedAt": "2026-12-20T07:51:11.478Z",
+      "lastAccessedAt": "2026-12-22T11:15:14.750Z",
       "revision": 1,
       "contentHash": "4e3d35b126ec7bd00cefd4f20b0bc2027e52b40a6c010b289c562f6437aceb4d",
       "sizeBytes": 8583,
@@ -3352,6 +3352,172 @@
       "revision": 1,
       "contentHash": "5d86da749ee67aa797ba663882d3574cbda1877dfd3dc931e5ae7ddf0490671f",
       "sizeBytes": 7643,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2754ae0f-db9a-4965-9265-4bd199155628",
+      "title": "情绪插件调研：五仓库选型与首版方案",
+      "description": "五个 DSH 情绪插件的选型依据、首版手动情绪助手方案与调研证据边界。",
+      "status": "active",
+      "filename": "document-2754ae0f.md",
+      "relativePath": "documents/active/document-2754ae0f.md",
+      "sourcePaths": [
+        "情绪插件调研/情绪插件参考.html",
+        "情绪插件调研/情绪插件参考.pdf",
+        "情绪插件调研/原始资料/dsh-emotion-README.md",
+        "情绪插件调研/原始资料/dsh-fish-mood-README.md",
+        "情绪插件调研/原始资料/dsh-mood-README.md",
+        "情绪插件调研/原始资料/dsh-emotion-engine-README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ef48de20-f68b-4058-ab29-f6ed16502fab"
+      ],
+      "createdAt": "2026-12-22T10:16:40.322Z",
+      "updatedAt": "2026-12-22T10:16:40.322Z",
+      "lastAccessedAt": "2026-12-22T14:02:52.394Z",
+      "revision": 1,
+      "contentHash": "7238d156b454b3dca0656e554d9a0563179b0bc6378de157a3dda38df562b699",
+      "sizeBytes": 5397,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3d3027b1-f67d-4513-b1a9-089494a9acc7",
+      "title": "情绪插件方案：有温度的助手与 3D 蓝色大肥鱼",
+      "description": "情绪插件的多项目拟人方案：四层机制、偏好记忆、有限小脾气、原创 3D 蓝色大肥鱼及来源证据边界。",
+      "status": "active",
+      "filename": "3d-3d3027b1.md",
+      "relativePath": "documents/active/3d-3d3027b1.md",
+      "sourcePaths": [
+        "情绪插件调研/原始资料/dsh-emotion-README.md",
+        "情绪插件调研/原始资料/dsh-fish-mood-README.md",
+        "情绪插件调研/原始资料/dsh-mood-README.md",
+        "情绪插件调研/原始资料/dsh-emotion-engine-README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-49c86668-5d58-4fe6-91d7-825d9bfaa832"
+      ],
+      "createdAt": "2026-12-22T10:54:37.750Z",
+      "updatedAt": "2026-12-22T10:54:37.750Z",
+      "lastAccessedAt": "2026-12-23T14:45:30.503Z",
+      "revision": 1,
+      "contentHash": "21db403f160e631176017e152e83dac27087228d6a958cad4f845d743c6390b6",
+      "sizeBytes": 13167,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "75c8ee34-e711-456e-a434-2e4ff0970e35",
+      "title": "情绪插件文献提炼与蓝色大肥鱼两形态设计",
+      "description": "十项情绪与共情资料的核对范围、情绪插件状态与表达建议，以及蓝色大肥鱼 Q 版和成熟汉服形态的设计及切换路线。",
+      "status": "active",
+      "filename": "document-75c8ee34.md",
+      "relativePath": "documents/active/document-75c8ee34.md",
+      "sourcePaths": [
+        "情绪插件调研/原始资料/dsh-emotion-README.md",
+        "情绪插件调研/原始资料/dsh-fish-mood-README.md",
+        "情绪插件调研/原始资料/dsh-mood-README.md",
+        "情绪插件调研/原始资料/dsh-emotion-engine-README.md",
+        "情绪插件调研/情绪插件参考.html"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9a3fddfc-9e65-4e49-a509-c8801233105b"
+      ],
+      "createdAt": "2026-12-22T11:16:02.842Z",
+      "updatedAt": "2026-12-22T11:16:02.842Z",
+      "lastAccessedAt": "2026-12-23T14:45:30.503Z",
+      "revision": 1,
+      "contentHash": "e8cbf0eec5ca7f2e150bb93483d7a7158867faac05ad61395090a86db3475609",
+      "sizeBytes": 16355,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "39720985-3acd-42bc-85e3-da7ab8715a3f",
+      "title": "情绪插件最终方案修订：简化首版与可撤销自学习",
+      "description": "最终修订：简化情绪插件；不另建偏好记忆，以现有记忆为底座，自学习只保留可追溯、需确认、可撤销的偏好调整闭环。",
+      "status": "active",
+      "filename": "document-39720985.md",
+      "relativePath": "documents/active/document-39720985.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-a57ee146-45e0-4cb7-a01a-157c5383bdc5"
+      ],
+      "createdAt": "2026-12-22T11:23:22.593Z",
+      "updatedAt": "2026-12-22T11:23:22.593Z",
+      "lastAccessedAt": "2026-12-22T12:40:52.740Z",
+      "revision": 1,
+      "contentHash": "439d8ad80306ab84df7b8600d7bac90b07c3ee461b80fc5755168f95268e3602",
+      "sizeBytes": 4229,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3cfe2e74-ad9e-4f16-8ab8-1f9d4390f452",
+      "title": "大肥鱼情绪首版实现与验证交接",
+      "description": "大肥鱼情绪首版插件、三份交付入口、隔离验证与调研证据边界。",
+      "status": "active",
+      "filename": "document-3cfe2e74.md",
+      "relativePath": "documents/active/document-3cfe2e74.md",
+      "sourcePaths": [
+        "大肥鱼情绪插件/README.md",
+        "大肥鱼情绪插件/VERIFICATION.md",
+        "大肥鱼情绪插件/src",
+        "大肥鱼情绪插件/test",
+        "情绪插件调研/情绪插件参考.pdf",
+        "情绪插件调研/情绪插件参考.html",
+        "情绪插件调研/交付包/大肥鱼情绪参考与样例.zip"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-38ad35c9-1f4b-48bd-a557-c8f44d8860fa"
+      ],
+      "createdAt": "2026-12-22T12:41:01.429Z",
+      "updatedAt": "2026-12-22T12:41:01.429Z",
+      "lastAccessedAt": "2026-12-23T14:45:30.503Z",
+      "revision": 1,
+      "contentHash": "0a99e96680a61181fb686ff376f74602235781079fd454fc17a3eabeaa7fc4f4",
+      "sizeBytes": 5215,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "736a548f-e2c6-4c07-a0be-d4fc3452861c",
+      "title": "大肥鱼情绪 V2 重写交接：文字情感内核与人设演化",
+      "description": "大肥鱼情绪插件 V2 重写：未实施状态、文字情感内核与人设演化方向、源码与验收入口。",
+      "status": "active",
+      "filename": "v2-736a548f.md",
+      "relativePath": "documents/active/v2-736a548f.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-4e547e46-a4a3-4502-9219-3e8a137024bc"
+      ],
+      "createdAt": "2026-12-22T14:03:00.895Z",
+      "updatedAt": "2026-12-22T14:03:00.895Z",
+      "lastAccessedAt": "2026-12-23T14:45:30.503Z",
+      "revision": 1,
+      "contentHash": "5a50e6dcafedc39f48bf0d336bfd02c4930146a9d15a4b9b0b4c3eee60a78b56",
+      "sizeBytes": 4516,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e71a775f-214f-4eaa-9357-054604e2992e",
+      "title": "大肥鱼情绪插件 V3（0.3.0）实施与验收交接",
+      "description": "大肥鱼情绪插件 V3（0.3.0）已完成实施、验收证据、交付包与验证边界。",
+      "status": "active",
+      "filename": "v3-0-3-0-e71a775f.md",
+      "relativePath": "documents/active/v3-0-3-0-e71a775f.md",
+      "sourcePaths": [
+        "大肥鱼情绪插件/README.md",
+        "大肥鱼情绪插件/VERIFICATION.md",
+        "大肥鱼情绪插件/src",
+        "大肥鱼情绪插件/test",
+        "情绪插件调研/交付包/大肥鱼情绪插件-v0.3.0.zip",
+        ".scratch/v3-e2e-report-2026-12-23T14-37-45-764Z.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bd4725f4-0bfa-4bfb-b9de-a4c8ca1e7e13"
+      ],
+      "createdAt": "2026-12-23T14:46:01.029Z",
+      "updatedAt": "2026-12-23T14:46:01.029Z",
+      "lastAccessedAt": "2026-12-23T14:46:01.029Z",
+      "revision": 1,
+      "contentHash": "61972291d3f07e4d5ccf4e846fc23b491fb86af9172dc093be87a969f9350cc8",
+      "sizeBytes": 6919,
       "memoryBodyIds": []
     }
   ]
