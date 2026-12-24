@@ -10,6 +10,4 @@ DSH 的 workspace-write 沙箱把 pwsh 降为 Low 完整性级别（S-1-16-4096 
 §
 在开新对话和做任务时首轮必须要调用/grilling
 §
-子智能体分工：轻活（读文件、grep/glob、跑 pwsh、改一处）一律用 `subagent`（provider=spawn，用当前 preset 自己的系统提示）；只有需要 Claude Code 自身 Skill/MCP/子代理机制时才用 `subagent_claude_code`（启动 claude.exe 子进程，额外约 20976 tokens 固定系统提示，实测约 0.01 元/次）；需要继承本会话上下文时用 `subagent_fork`。不要拿 subagent_claude_code 做琐碎活。
-§
 使用（运行）PowerShell或者pwsh时，首先用PowerShell7

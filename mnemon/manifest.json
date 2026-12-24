@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-23T14:52:59.427Z",
+  "exportedAt": "2026-12-24T14:53:08.164Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.72"
+    "pluginVersion": "1.0.3"
   },
   "components": [
     "runtime",
@@ -16,8 +16,8 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 12757,
-      "items": 11
+      "bytes": 11491,
+      "items": 10
     },
     {
       "component": "documents",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-23T14:52:59.427Z",
+    "pushedAt": "2026-12-24T14:53:08.164Z",
     "machine": {
       "id": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
       "label": "DESKTOP-9TNAEGF",
@@ -113,6 +113,12 @@
         "target": "memory",
         "contentHash": "6b164932be866c64e4276f58505563659ae9c263c898e8a5c9769f00f1caba7f",
         "deletedAt": "2026-12-20T05:16:03.559Z",
+        "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11"
+      },
+      {
+        "target": "memory",
+        "contentHash": "60b326e5935750f2f8cd98a5b8d8d08c16975499a1dfee7bfa9c573462fd0142",
+        "deletedAt": "2026-12-24T14:53:07.252Z",
         "machine": "4afe742a-7de1-49b1-a67d-8dbe708eea11"
       }
     ]
