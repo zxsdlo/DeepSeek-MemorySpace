@@ -2,16 +2,16 @@
 id: "9ea01237-647f-4377-8105-324e7ae5e33f"
 title: "DSH credits 消耗归因：workbuddy、claude-code 工具前缀、缓存重算与输出（2026-12-19）"
 description: "12-19 workbuddy credits 消耗归因、实测用量、缓存压缩权衡与降耗建议，含不确定项和复查入口。"
-status: "active"
+status: "archived"
 created_at: "2026-12-19T12:22:27.605Z"
-updated_at: "2026-12-19T12:22:27.605Z"
+updated_at: "2026-12-27T14:16:50.806Z"
 content_hash: "5eb80e05976e6edab3df7c79ff6e4d1d224983f5989095f722fd6089f3245cdb"
 source_paths:
   []
 session_ids:
   - "mnemon-review-v1-37ffbc51-1d5d-4c82-ad89-5d809f7887c1"
 memory_body_ids:
-  []
+  - "default"
 ---
 
 # DSH 12-19 credits 消耗归因（workbuddy / claude-code）

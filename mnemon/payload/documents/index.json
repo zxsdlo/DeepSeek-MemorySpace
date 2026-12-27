@@ -3076,44 +3076,6 @@
       "memoryBodyIds": []
     },
     {
-      "id": "a861e669-5b24-4dca-a271-aceeffcbe428",
-      "title": "GitHub 变慢复现（2026-12-10）：S302 重新接管本机 80/443 与回源质量实测基线、只读排查与优化方案",
-      "description": "GitHub 首页/下载变慢的复发排查记录：S302（Watt Toolkit 内核）重新写入 300+ 条 hosts 并监听 127.0.0.1:80/443，直连 GitHub 443 全部超时、codeload 双路径仅 43–52 KB/s 的实测基线，含 DoH+curl --resolve 对照法、易误判点（114.114.114.114 全丢包属移动线路常态）与 A–H 优化措施优先级。用户要求先出方案不动手。",
-      "status": "active",
-      "filename": "github-2026-12-10-s302-80-443-a861e669.md",
-      "relativePath": "documents/active/github-2026-12-10-s302-80-443-a861e669.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-d321a67e-8f53-44cd-b938-05fe58f5e205"
-      ],
-      "createdAt": "2026-12-10T13:42:37.749Z",
-      "updatedAt": "2026-12-10T13:42:37.749Z",
-      "lastAccessedAt": "2026-12-10T13:54:26.504Z",
-      "revision": 1,
-      "contentHash": "ac8d36b83c3677bf14808ee890d3596eeb8b841da1bf1c9b578fca7de8a2bff3",
-      "sizeBytes": 10735,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "dc0c56a8-6488-4bfb-bbce-abeb1a12c388",
-      "title": "DSH rc.4 CUA Windows：旧手工 helper 与内置 provider 握手失配的修复与验收边界",
-      "description": "DSH rc.4 Windows CUA 的旧 helperPath 与新内置 helper 握手失配：症状、根因证据、最小修复、验证边界与回滚。",
-      "status": "active",
-      "filename": "dsh-rc-4-cua-windows-helper-provider-dc0c56a8.md",
-      "relativePath": "documents/active/dsh-rc-4-cua-windows-helper-provider-dc0c56a8.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-3739395b-a589-44fb-8d54-268fd02f16ea"
-      ],
-      "createdAt": "2026-12-19T00:26:33.190Z",
-      "updatedAt": "2026-12-19T00:26:33.190Z",
-      "lastAccessedAt": "2026-12-19T11:39:43.178Z",
-      "revision": 1,
-      "contentHash": "4ce3b2374ec757152ce27ad1303ccf97956ce3c3f9fcef921fb0b991ac6b7dcd",
-      "sizeBytes": 4452,
-      "memoryBodyIds": []
-    },
-    {
       "id": "7f0c972e-cb77-4180-ae4b-f9a8bdc34034",
       "title": "Windows DSH 隔日首次启动慢：已核实耗时、插件线索与复发取证计划",
       "description": "Windows DSH 隔日首次冷启变慢的已核实计时、插件线索、原因假设排序与单变量复发取证流程。",
@@ -3136,60 +3098,24 @@
       "id": "9ea01237-647f-4377-8105-324e7ae5e33f",
       "title": "DSH credits 消耗归因：workbuddy、claude-code 工具前缀、缓存重算与输出（2026-12-19）",
       "description": "12-19 workbuddy credits 消耗归因、实测用量、缓存压缩权衡与降耗建议，含不确定项和复查入口。",
-      "status": "active",
+      "status": "archived",
       "filename": "dsh-credits-workbuddy-claude-code-2026-12-19-9ea01237.md",
-      "relativePath": "documents/active/dsh-credits-workbuddy-claude-code-2026-12-19-9ea01237.md",
+      "relativePath": "documents/archived/dsh-credits-workbuddy-claude-code-2026-12-19-9ea01237.md",
       "sourcePaths": [],
       "sessionIds": [
         "mnemon-review-v1-37ffbc51-1d5d-4c82-ad89-5d809f7887c1"
       ],
       "createdAt": "2026-12-19T12:22:27.605Z",
-      "updatedAt": "2026-12-19T12:22:27.605Z",
-      "lastAccessedAt": "2026-12-19T13:06:32.887Z",
-      "revision": 1,
+      "updatedAt": "2026-12-27T14:16:50.806Z",
+      "lastAccessedAt": "2026-12-27T14:16:50.806Z",
+      "revision": 2,
       "contentHash": "5eb80e05976e6edab3df7c79ff6e4d1d224983f5989095f722fd6089f3245cdb",
-      "sizeBytes": 7665,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "5c63a30d-5a56-4795-93b0-c957d64953ad",
-      "title": "长任务判定校准：50/80 次调用阈值与阶段预算草案（2026-12-19）",
-      "description": "长任务判定的历史用量证据、50/80 次调用阈值与分阶段交接草案；明确待采纳、未验证落地。",
-      "status": "active",
-      "filename": "50-80-2026-12-19-5c63a30d.md",
-      "relativePath": "documents/active/50-80-2026-12-19-5c63a30d.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-98012979-5b44-4200-9cbf-793201fa1d40"
-      ],
-      "createdAt": "2026-12-19T13:06:46.119Z",
-      "updatedAt": "2026-12-19T13:06:46.119Z",
-      "lastAccessedAt": "2026-12-19T13:06:46.119Z",
-      "revision": 1,
-      "contentHash": "f392b0cc7cf5337e90d13decbf6b957b970929b4cff0de6a745169e805eb4938",
-      "sizeBytes": 4183,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "71b54280-2d91-42c3-a501-e4a9a820b1ca",
-      "title": "dsh-skill-router 竞品对比：7 个技能路由项目与补齐优先级（2026-12-19 快照）",
-      "description": "2026-12-19 技能路由竞品调研提炼：7 个项目的定位、dsh-skill-router 相对优势、评测与跟进率等补齐优先级及核验边界。",
-      "status": "active",
-      "filename": "dsh-skill-router-7-2026-12-19-71b54280.md",
-      "relativePath": "documents/active/dsh-skill-router-7-2026-12-19-71b54280.md",
-      "sourcePaths": [
-        "_research/skills-router-bench/对比报告.md"
-      ],
-      "sessionIds": [
-        "mnemon-review-v1-ecce1bc8-05f6-40e3-83dd-5fc07c1178f2"
-      ],
-      "createdAt": "2026-12-19T13:35:43.894Z",
-      "updatedAt": "2026-12-19T13:35:43.894Z",
-      "lastAccessedAt": "2026-12-20T07:15:48.033Z",
-      "revision": 1,
-      "contentHash": "1c6440e8cd272f940597e4c862e0e46f46706750b0940bfaba8c99175ad0910e",
-      "sizeBytes": 5179,
-      "memoryBodyIds": []
+      "sizeBytes": 7676,
+      "archivedAt": "2026-12-27T14:16:50.806Z",
+      "archiveSummary": "《DSH credits 消耗归因：workbuddy、claude-code 工具前缀、缓存重算与输出（2026-12-19）》：记录截至当日20:15的只读用量账本、会话实测、计费通道与工具前缀开销、缓存压缩权衡、输出权重及降耗复查入口；区分历史实测、回归估算与未证实推断，credits不作官方结算或人民币换算。",
+      "memoryBodyIds": [
+        "default"
+      ]
     },
     {
       "id": "8e1a2245-3cd9-4f38-a6bb-382017da3ca1",
@@ -3264,25 +3190,6 @@
       "revision": 1,
       "contentHash": "709168384f5a218c7b593c8f7d40ff4df665ba5479f20e38c9ce7ca3b7a88e15",
       "sizeBytes": 4392,
-      "memoryBodyIds": []
-    },
-    {
-      "id": "d04d4644-f058-4857-8087-e93af6c1b5ed",
-      "title": "让规则\"全局生效\"的两条通道：mnemon MEMORY.md(跨 profile) 与 agentsHome 下的 AGENTS.md（未实测）",
-      "description": "\"让规则全局生效\"的两条通道对比：mnemon ~/.mnemon/runtime/MEMORY.md 跨 desktop/web profile 共享（已验证）；<agentsHome>/AGENTS.md 注入机制源码找到但加载未实测。含 agentsHome 解析函数、去重与增量注入规则、零改动 SHA256 基线。",
-      "status": "active",
-      "filename": "mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md",
-      "relativePath": "documents/active/mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-aa21c436-f4eb-4f35-a9c2-d128dd22eaff"
-      ],
-      "createdAt": "2026-12-10T14:59:09.263Z",
-      "updatedAt": "2026-12-10T14:59:09.263Z",
-      "lastAccessedAt": "2026-12-10T14:59:09.263Z",
-      "revision": 1,
-      "contentHash": "0eb1fb05ce63d43c5c23eb2c9a5bdbb7c53e268eee2aed50f347b9fefb46aba5",
-      "sizeBytes": 4244,
       "memoryBodyIds": []
     },
     {
@@ -3476,25 +3383,6 @@
       "memoryBodyIds": []
     },
     {
-      "id": "736a548f-e2c6-4c07-a0be-d4fc3452861c",
-      "title": "大肥鱼情绪 V2 重写交接：文字情感内核与人设演化",
-      "description": "大肥鱼情绪插件 V2 重写：未实施状态、文字情感内核与人设演化方向、源码与验收入口。",
-      "status": "active",
-      "filename": "v2-736a548f.md",
-      "relativePath": "documents/active/v2-736a548f.md",
-      "sourcePaths": [],
-      "sessionIds": [
-        "mnemon-review-v1-4e547e46-a4a3-4502-9219-3e8a137024bc"
-      ],
-      "createdAt": "2026-12-22T14:03:00.895Z",
-      "updatedAt": "2026-12-22T14:03:00.895Z",
-      "lastAccessedAt": "2026-12-23T14:45:30.503Z",
-      "revision": 1,
-      "contentHash": "5a50e6dcafedc39f48bf0d336bfd02c4930146a9d15a4b9b0b4c3eee60a78b56",
-      "sizeBytes": 4516,
-      "memoryBodyIds": []
-    },
-    {
       "id": "e71a775f-214f-4eaa-9357-054604e2992e",
       "title": "大肥鱼情绪插件 V3（0.3.0）实施与验收交接",
       "description": "大肥鱼情绪插件 V3（0.3.0）已完成实施、验收证据、交付包与验证边界。",
@@ -3518,6 +3406,122 @@
       "revision": 1,
       "contentHash": "61972291d3f07e4d5ccf4e846fc23b491fb86af9172dc093be87a969f9350cc8",
       "sizeBytes": 6919,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a861e669-5b24-4dca-a271-aceeffcbe428",
+      "title": "GitHub 变慢复现（2026-12-10）：S302 重新接管本机 80/443 与回源质量实测基线、只读排查与优化方案",
+      "description": "GitHub 首页/下载变慢的复发排查记录：S302（Watt Toolkit 内核）重新写入 300+ 条 hosts 并监听 127.0.0.1:80/443，直连 GitHub 443 全部超时、codeload 双路径仅 43–52 KB/s 的实测基线，含 DoH+curl --resolve 对照法、易误判点（114.114.114.114 全丢包属移动线路常态）与 A–H 优化措施优先级。用户要求先出方案不动手。",
+      "status": "active",
+      "filename": "github-2026-12-10-s302-80-443-a861e669.md",
+      "relativePath": "documents/active/github-2026-12-10-s302-80-443-a861e669.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-d321a67e-8f53-44cd-b938-05fe58f5e205"
+      ],
+      "createdAt": "2026-12-10T13:42:37.749Z",
+      "updatedAt": "2026-12-10T13:42:37.749Z",
+      "lastAccessedAt": "2026-12-10T13:54:26.504Z",
+      "revision": 1,
+      "contentHash": "ac8d36b83c3677bf14808ee890d3596eeb8b841da1bf1c9b578fca7de8a2bff3",
+      "sizeBytes": 10735,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "dc0c56a8-6488-4bfb-bbce-abeb1a12c388",
+      "title": "DSH rc.4 CUA Windows：旧手工 helper 与内置 provider 握手失配的修复与验收边界",
+      "description": "DSH rc.4 Windows CUA 的旧 helperPath 与新内置 helper 握手失配：症状、根因证据、最小修复、验证边界与回滚。",
+      "status": "active",
+      "filename": "dsh-rc-4-cua-windows-helper-provider-dc0c56a8.md",
+      "relativePath": "documents/active/dsh-rc-4-cua-windows-helper-provider-dc0c56a8.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-3739395b-a589-44fb-8d54-268fd02f16ea"
+      ],
+      "createdAt": "2026-12-19T00:26:33.190Z",
+      "updatedAt": "2026-12-19T00:26:33.190Z",
+      "lastAccessedAt": "2026-12-19T11:39:43.178Z",
+      "revision": 1,
+      "contentHash": "4ce3b2374ec757152ce27ad1303ccf97956ce3c3f9fcef921fb0b991ac6b7dcd",
+      "sizeBytes": 4452,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5c63a30d-5a56-4795-93b0-c957d64953ad",
+      "title": "长任务判定校准：50/80 次调用阈值与阶段预算草案（2026-12-19）",
+      "description": "长任务判定的历史用量证据、50/80 次调用阈值与分阶段交接草案；明确待采纳、未验证落地。",
+      "status": "active",
+      "filename": "50-80-2026-12-19-5c63a30d.md",
+      "relativePath": "documents/active/50-80-2026-12-19-5c63a30d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-98012979-5b44-4200-9cbf-793201fa1d40"
+      ],
+      "createdAt": "2026-12-19T13:06:46.119Z",
+      "updatedAt": "2026-12-19T13:06:46.119Z",
+      "lastAccessedAt": "2026-12-19T13:06:46.119Z",
+      "revision": 1,
+      "contentHash": "f392b0cc7cf5337e90d13decbf6b957b970929b4cff0de6a745169e805eb4938",
+      "sizeBytes": 4183,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "71b54280-2d91-42c3-a501-e4a9a820b1ca",
+      "title": "dsh-skill-router 竞品对比：7 个技能路由项目与补齐优先级（2026-12-19 快照）",
+      "description": "2026-12-19 技能路由竞品调研提炼：7 个项目的定位、dsh-skill-router 相对优势、评测与跟进率等补齐优先级及核验边界。",
+      "status": "active",
+      "filename": "dsh-skill-router-7-2026-12-19-71b54280.md",
+      "relativePath": "documents/active/dsh-skill-router-7-2026-12-19-71b54280.md",
+      "sourcePaths": [
+        "_research/skills-router-bench/对比报告.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ecce1bc8-05f6-40e3-83dd-5fc07c1178f2"
+      ],
+      "createdAt": "2026-12-19T13:35:43.894Z",
+      "updatedAt": "2026-12-19T13:35:43.894Z",
+      "lastAccessedAt": "2026-12-20T07:15:48.033Z",
+      "revision": 1,
+      "contentHash": "1c6440e8cd272f940597e4c862e0e46f46706750b0940bfaba8c99175ad0910e",
+      "sizeBytes": 5179,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d04d4644-f058-4857-8087-e93af6c1b5ed",
+      "title": "让规则\"全局生效\"的两条通道：mnemon MEMORY.md(跨 profile) 与 agentsHome 下的 AGENTS.md（未实测）",
+      "description": "\"让规则全局生效\"的两条通道对比：mnemon ~/.mnemon/runtime/MEMORY.md 跨 desktop/web profile 共享（已验证）；<agentsHome>/AGENTS.md 注入机制源码找到但加载未实测。含 agentsHome 解析函数、去重与增量注入规则、零改动 SHA256 基线。",
+      "status": "active",
+      "filename": "mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md",
+      "relativePath": "documents/active/mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-aa21c436-f4eb-4f35-a9c2-d128dd22eaff"
+      ],
+      "createdAt": "2026-12-10T14:59:09.263Z",
+      "updatedAt": "2026-12-10T14:59:09.263Z",
+      "lastAccessedAt": "2026-12-10T14:59:09.263Z",
+      "revision": 1,
+      "contentHash": "0eb1fb05ce63d43c5c23eb2c9a5bdbb7c53e268eee2aed50f347b9fefb46aba5",
+      "sizeBytes": 4244,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "736a548f-e2c6-4c07-a0be-d4fc3452861c",
+      "title": "大肥鱼情绪 V2 重写交接：文字情感内核与人设演化",
+      "description": "大肥鱼情绪插件 V2 重写：未实施状态、文字情感内核与人设演化方向、源码与验收入口。",
+      "status": "active",
+      "filename": "v2-736a548f.md",
+      "relativePath": "documents/active/v2-736a548f.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-4e547e46-a4a3-4502-9219-3e8a137024bc"
+      ],
+      "createdAt": "2026-12-22T14:03:00.895Z",
+      "updatedAt": "2026-12-22T14:03:00.895Z",
+      "lastAccessedAt": "2026-12-23T14:45:30.503Z",
+      "revision": 1,
+      "contentHash": "5a50e6dcafedc39f48bf0d336bfd02c4930146a9d15a4b9b0b4c3eee60a78b56",
+      "sizeBytes": 4516,
       "memoryBodyIds": []
     }
   ]
