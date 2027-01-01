@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-31T12:57:31.409Z",
+  "exportedAt": "2027-01-01T12:57:41.061Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "1.0.11"
+    "pluginVersion": "1.0.12"
   },
   "components": [
     "runtime",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-31T12:57:31.409Z",
+    "pushedAt": "2027-01-01T12:57:41.061Z",
     "machine": {
       "id": "4afe742a-7de1-49b1-a67d-8dbe708eea11",
       "label": "DESKTOP-9TNAEGF",
