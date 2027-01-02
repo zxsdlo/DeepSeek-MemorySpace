@@ -1068,7 +1068,7 @@
       ],
       "createdAt": "2026-11-06T13:43:22.378Z",
       "updatedAt": "2026-11-06T13:43:22.378Z",
-      "lastAccessedAt": "2026-12-19T12:22:03.042Z",
+      "lastAccessedAt": "2027-01-01T15:13:58.614Z",
       "revision": 1,
       "contentHash": "1098ea1923a6496ca0ea3c12609fff1300aa492d8b732d355521ba121a0c14bf",
       "sizeBytes": 7515,
@@ -2913,7 +2913,7 @@
       ],
       "createdAt": "2026-12-07T13:39:23.509Z",
       "updatedAt": "2026-12-07T13:39:23.509Z",
-      "lastAccessedAt": "2026-12-19T12:22:03.042Z",
+      "lastAccessedAt": "2027-01-01T15:13:58.614Z",
       "revision": 1,
       "contentHash": "bf200418f1547e45fb69a34b7c26dc8598328bc3a55e6f39940d419d60f0541b",
       "sizeBytes": 11064,
@@ -3522,6 +3522,25 @@
       "revision": 1,
       "contentHash": "5a50e6dcafedc39f48bf0d336bfd02c4930146a9d15a4b9b0b4c3eee60a78b56",
       "sizeBytes": 4516,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "07072aa4-a37c-4325-9fed-9837dc923a93",
+      "title": "dsh-mattpocock-skills-deck 折叠条点击异常的根目录键取证记录",
+      "description": "dsh-mattpocock-skills-deck 折叠条点击仍收起的代码链路、离线复现及尚未确认的运行时分支",
+      "status": "active",
+      "filename": "dsh-mattpocock-skills-deck-07072aa4.md",
+      "relativePath": "documents/active/dsh-mattpocock-skills-deck-07072aa4.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-5f168d6c-d079-4c41-9a96-67556ba85916"
+      ],
+      "createdAt": "2027-01-01T15:14:06.654Z",
+      "updatedAt": "2027-01-01T15:14:06.654Z",
+      "lastAccessedAt": "2027-01-01T15:14:06.654Z",
+      "revision": 1,
+      "contentHash": "bbd27fa1d6253f3686e050d7dbfa379a2c5b310e60405b6763c7e05168520091",
+      "sizeBytes": 3432,
       "memoryBodyIds": []
     }
   ]

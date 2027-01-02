@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "b9c04bd70df940aa6f7c48d45ede318fcc3488e05dab555740ce3b3318bd074a",
     "payload/runtime/USER.md": "21bcb84c84053ba9b0275ffdbf330260c1d3f31247b78cb7bf97ff96ab5e3dd5",
     "payload/runtime/MEMORY.md": "bcbd0db4a8b861e717c40c688728a3aba29d43325420547da5ef3bad4336a614",
-    "payload/documents/index.json": "11e4aa25a1db3c2572cdc3af409209c0110fbb138e81ad528cffa0e2255d0202",
+    "payload/documents/index.json": "914c90bd33efa109f9ed336332734d04ecd55ad919a390b49c5a89ec4c4ceb6f",
     "payload/documents/active/agnes-dsh-agnes-image-dsh-57c4e049.md": "f68a191b5a3126adde3c45a8b09b52cded465324a907d719cf141ffaa152bebd",
     "payload/documents/active/agnes-dsh-agnes-video-dsh-fce68145.md": "78159d5d5691c3baebcbe5e7aa4bd6d773abb420d3e250db556aa7c8147d5607",
     "payload/documents/active/windows-10-docker-desktop-wsl-fix-wsl2-ps1-b0605396.md": "2e23f6330dae139b69d7b86b71ce4a7e42697d81a0319f4f1ca40557dd56ee3a",
@@ -163,6 +163,7 @@
     "payload/documents/active/dsh-skill-router-7-2026-12-19-71b54280.md": "826a565ec469889aa533e3f51523dc1c69ac9bd77c9707b44c7db2d0cba51d59",
     "payload/documents/active/mnemon-memory-md-profile-agentshome-agents-md-d04d4644.md": "678d3bd7979d18607be204cd8bb029af8bf091ebdeff971de925de7a74113869",
     "payload/documents/active/v2-736a548f.md": "c6912e5fa4f8ec009610e2af27b9eb219c4ef30cfe0b04f0ba7d5b021354b8b6",
+    "payload/documents/active/dsh-mattpocock-skills-deck-07072aa4.md": "ee8f7ec654542ecbccad7c1e6994d9255ab8d86432fae0343a85de409e916247",
     "payload/data/.dsh-memory-bodies.json": "df2eb88fcdf10ad6a0ae4cb6053a90b41ab16f598421305e01a5bb10e207f6c6",
     "payload/data/4664fe87-b9d6-4c24-ba1b-a5e5a27eff74/mnemon.db": "8f32cceac9a37939125ae08250c3e6c813a2ccc682bc310b6d1e5ed31e67a31e",
     "payload/data/default/mnemon.db": "51f385d908584e31a009afd5d7872bd05586dce4dabfa14aaafb63b37fa3f0e7"
